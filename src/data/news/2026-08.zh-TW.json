@@ -73736,5 +73736,73 @@
     "publishedAt": "2026-08-21T22:01:39.000Z",
     "fetchedAt": "2026-11-11T23:31:54.436Z",
     "body": "本次免費 Lighthouse 網路研討會說明盲人與低視力求職者如何利用 macOS 輔助功能，瀏覽 Indeed、LinkedIn 等求職網站、填寫線上申請，並管理求職過程。\n\n原文來源： [lhblind.org](https://lhblind.org/mac-job-search-blind-job-seekers)"
+  },
+  {
+    "title": "人力資源與社會發展部推出残障人士便利卡",
+    "slug": "ministry-of-human-resources-and-social-development-launches-convenience-card-for-zh-0bff8d22",
+    "lang": "zh-TW",
+    "summary": "沙特阿拉伯人力資源與社會發展部推出了「便利卡」，為殘障人士提供優先服務，並簡化他們獲取政府及民間部門基本福利的程序。",
+    "category": "laws-rights",
+    "tags": [
+      "Saudi Arabia",
+      "Disability Card",
+      "Government Policy",
+      "Rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.hrsd.gov.sa/media-center/media/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.hrsd.gov.sa/media-center/media/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0bff8d22",
+    "status": "published",
+    "translationOf": "ministry-of-human-resources-and-social-development-launches-convenience-card-for-0bff8d22",
+    "publishedAt": "2026-08-10T07:00:00.000Z",
+    "fetchedAt": "2026-11-29T18:51:56.877Z",
+    "body": "沙特阿拉伯人力資源與社會發展部推出了「便利卡」，為殘障人士提供優先服務，並簡化他們獲取政府及民間部門基本福利的程序。\n\n原文來源： [news.google.com](https://www.hrsd.gov.sa/media-center/media/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA)"
+  },
+  {
+    "title": "智能手套解讀患者意願，為癱瘓患者恢復運動功能",
+    "slug": "smart-glove-restores-movement-for-paralysis-patients-by-interpreting-patient-int-zh-4ce69892",
+    "lang": "zh-TW",
+    "summary": "一項新的智能手套技術已開發，旨在通過解讀患者的意願來幫助癱瘓患者恢復運動功能，這標誌著輔助技術的重大進展。",
+    "category": "assistive-tech",
+    "tags": [
+      "smart-glove",
+      "paralysis",
+      "assistive-tech",
+      "biomedical-engineering"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alarabiya.net/science/2026/08/13/%D9%82%D9%81%D8%A7%D8%B2-%D8%B0%D9%83%D9%8A-%D9%8A%D9%81%D9%87%D9%85-%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D9%8A%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%B4%D9%84%D9%84",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alarabiya.net/science/2026/08/13/%D9%82%D9%81%D8%A7%D8%B2-%D8%B0%D9%83%D9%8A-%D9%8A%D9%81%D9%87%D9%85-%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D9%8A%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%B4%D9%84%D9%84"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4ce69892",
+    "status": "published",
+    "translationOf": "smart-glove-restores-movement-for-paralysis-patients-by-interpreting-patient-int-4ce69892",
+    "publishedAt": "2026-08-13T07:00:00.000Z",
+    "fetchedAt": "2026-11-29T18:52:07.406Z",
+    "body": "一項新的智能手套技術已開發，旨在通過解讀患者的意願來幫助癱瘓患者恢復運動功能，這標誌著輔助技術的重大進展。\n\n原文來源： [news.google.com](https://www.alarabiya.net/science/2026/08/13/%D9%82%D9%81%D8%A7%D8%B2-%D8%B0%D9%83%D9%8A-%D9%8A%D9%81%D9%87%D9%85-%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D9%8A%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%B4%D9%84%D9%84)"
   }
 ]
