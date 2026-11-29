@@ -65207,5 +65207,69 @@
     "publishedAt": "2026-11-28T21:19:32.000Z",
     "fetchedAt": "2026-11-29T23:12:12.276Z",
     "body": "magnacoda 0.1.11 是一個 Python 套件，可掃描即時網頁的 WCAG 可及性問題，提供淺顯易懂的說明與修正建議。\n\n原文來源： [Pypi.org](https://pypi.org/project/magnacoda/0.1.11)"
+  },
+  {
+    "title": "2026年11月23日星期一的《Access Information News》 – 第1094期",
+    "slug": "access-information-news-for-monday-november-23-2026-volume-1094-zh-40a95804",
+    "lang": "zh-TW",
+    "summary": "這份每週通訊匯總了近期與殘障無障礙相關的新聞、法規更新、技術發展與最佳實踐。",
+    "category": "general",
+    "tags": [
+      "newsletter",
+      "accessibility news",
+      "updates"
+    ],
+    "sourceName": "accessinformationnews.com",
+    "sourceUrl": "https://accessinformationnews.com/newsletter-11-23-2026",
+    "relatedSources": [
+      {
+        "name": "accessinformationnews.com",
+        "url": "https://accessinformationnews.com/newsletter-11-23-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://accessinformationnews.com/feed",
+    "ingestProvider": "accessinformationnews.com",
+    "clusterId": "cluster-40a95804",
+    "status": "published",
+    "translationOf": "access-information-news-for-monday-november-23-2026-volume-1094-40a95804",
+    "publishedAt": "2026-11-23T05:05:00.000Z",
+    "fetchedAt": "2026-11-29T23:12:46.073Z",
+    "body": "這份每週通訊匯總了近期與殘障無障礙相關的新聞、法規更新、技術發展與最佳實踐。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/newsletter-11-23-2026)"
+  },
+  {
+    "title": "配對盲人後座騎手與視力正常領騎者的雙人自行車計畫（2026年11月25日）",
+    "slug": "2647-matching-blind-stokers-with-sighted-captains-on-a-tandem-nov-25-2026-zh-e72c5c1f",
+    "lang": "zh-TW",
+    "summary": "本集播客介紹美國盲人雙人自行車聯盟，將視障後座騎手與視力正常的領騎者配對，促進健康與社群連結。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "tandem cycling",
+      "visual impairment",
+      "community"
+    ],
+    "sourceName": "Eyes On Success",
+    "sourceUrl": "https://podcast.eyesonsuccess.net/?p=2782",
+    "relatedSources": [
+      {
+        "name": "Eyes On Success",
+        "url": "https://podcast.eyesonsuccess.net/?p=2782"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "podcast",
+    "ingestSource": "http://podcast.eyesonsuccess.net/feed",
+    "ingestProvider": "podcast.eyesonsuccess.net",
+    "clusterId": "cluster-e72c5c1f",
+    "status": "published",
+    "translationOf": "2647-matching-blind-stokers-with-sighted-captains-on-a-tandem-nov-25-2026-e72c5c1f",
+    "publishedAt": "2026-11-25T13:30:33.000Z",
+    "fetchedAt": "2026-11-29T23:12:46.191Z",
+    "body": "本集播客介紹美國盲人雙人自行車聯盟，將視障後座騎手與視力正常的領騎者配對，促進健康與社群連結。\n\n原文來源： [Eyes On Success](https://podcast.eyesonsuccess.net/?p=2782)"
   }
 ]
