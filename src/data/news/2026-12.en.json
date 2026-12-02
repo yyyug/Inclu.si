@@ -101,5 +101,74 @@
     "publishedAt": "2026-12-01T07:00:17.000Z",
     "fetchedAt": "2026-12-02T05:52:01.845Z",
     "body": "A wheelchair user in London is trapped at home because the building lift has been out of order for four weeks, preventing essential medical appointments, and the housing association shows no urgency in fixing it.\n\nRead more from the original source: [Unknown source](https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks)"
+  },
+  {
+    "title": "The State of Accessibility 2026: What Changed and What Comes Next",
+    "slug": "the-state-of-accessibility-2026-what-changed-and-what-comes-next-cc8148e5",
+    "lang": "en",
+    "summary": "A Dec. 16, 2026 webinar reviewing recent accessibility developments, showcasing real examples, AI insights, and outlining priorities for 2027.",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility",
+      "trends",
+      "AI",
+      "2027",
+      "webinar"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-cc8148e5",
+    "status": "published",
+    "translationOf": "the-state-of-accessibility-2026-what-changed-and-what-comes-next-zh-cc8148e5",
+    "publishedAt": "2026-12-01T06:09:17.000Z",
+    "fetchedAt": "2026-12-02T05:56:32.595Z",
+    "body": "A Dec. 16, 2026 webinar reviewing recent accessibility developments, showcasing real examples, AI insights, and outlining priorities for 2027.\n\nRead more from the original source: [theaccessibilityguy.com](https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next)"
+  },
+  {
+    "title": "GTA 6 Accessibility With Steve Saylor, Plus a Meta Ray-Ban Glasses Fix",
+    "slug": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-20098235",
+    "lang": "en",
+    "summary": "Blind gamer Steve Saylor evaluates GTA 6’s screen‑reader support, audio description, high‑contrast mode and auto‑drive, highlighting remaining gaps for blind and low‑vision players.",
+    "category": "digital-a11y",
+    "tags": [
+      "GTA6",
+      "gaming",
+      "blind",
+      "low vision",
+      "accessibility",
+      "screen reader"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-20098235",
+    "status": "published",
+    "translationOf": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-zh-20098235",
+    "publishedAt": "2026-12-01T17:00:02.000Z",
+    "fetchedAt": "2026-12-02T05:56:32.597Z",
+    "body": "Blind gamer Steve Saylor evaluates GTA 6’s screen‑reader support, audio description, high‑contrast mode and auto‑drive, highlighting remaining gaps for blind and low‑vision players.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2)"
   }
 ]

@@ -101,5 +101,74 @@
     "publishedAt": "2026-12-01T07:00:17.000Z",
     "fetchedAt": "2026-12-02T05:52:01.845Z",
     "body": "居住於倫敦的輪椅使用者因大樓電梯故障已四週無法外出，錯過重要醫療預約，且住房協會缺乏緊急處理。\n\n原文來源： [Unknown source](https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks)"
+  },
+  {
+    "title": "2026 年無障礙現況：變化與未來展望",
+    "slug": "the-state-of-accessibility-2026-what-changed-and-what-comes-next-zh-cc8148e5",
+    "lang": "zh-TW",
+    "summary": "2026 年 12 月 16 日舉行的線上研討會，回顧近期無障礙發展，展示實例、AI 洞見，並討論 2027 年的重點方向。",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility",
+      "trends",
+      "AI",
+      "2027",
+      "webinar"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-cc8148e5",
+    "status": "published",
+    "translationOf": "the-state-of-accessibility-2026-what-changed-and-what-comes-next-cc8148e5",
+    "publishedAt": "2026-12-01T06:09:17.000Z",
+    "fetchedAt": "2026-12-02T05:56:32.595Z",
+    "body": "2026 年 12 月 16 日舉行的線上研討會，回顧近期無障礙發展，展示實例、AI 洞見，並討論 2027 年的重點方向。\n\n原文來源： [theaccessibilityguy.com](https://theaccessibilityguy.com/the-state-of-accessibility-2026-what-changed-and-what-comes-next)"
+  },
+  {
+    "title": "GTA 6 無障礙評測：與盲人玩家 Steve Saylor 的對談",
+    "slug": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-zh-20098235",
+    "lang": "zh-TW",
+    "summary": "盲人玩家 Steve Saylor 逐項測試《俠盜獵車手 6》的螢幕閱讀器、語音描述、高對比模式與自動駕駛等功能，說明哪些地方仍不足。",
+    "category": "digital-a11y",
+    "tags": [
+      "GTA6",
+      "gaming",
+      "blind",
+      "low vision",
+      "accessibility",
+      "screen reader"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-20098235",
+    "status": "published",
+    "translationOf": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-20098235",
+    "publishedAt": "2026-12-01T17:00:02.000Z",
+    "fetchedAt": "2026-12-02T05:56:32.597Z",
+    "body": "盲人玩家 Steve Saylor 逐項測試《俠盜獵車手 6》的螢幕閱讀器、語音描述、高對比模式與自動駕駛等功能，說明哪些地方仍不足。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2)"
   }
 ]
