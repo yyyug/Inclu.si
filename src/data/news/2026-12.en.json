@@ -1,0 +1,105 @@
+[
+  {
+    "title": "Faculty Research Series explores accessibility in physics animations",
+    "slug": "faculty-research-series-explores-accessibility-in-physics-animations-71e573dc",
+    "lang": "en",
+    "summary": "A faculty research series examines how to make physics animation content accessible to people with disabilities, focusing on digital accessibility solutions such as captions, audio descriptions, and adaptable interfaces.",
+    "category": "digital-a11y",
+    "tags": [
+      "physics",
+      "animations",
+      "digital accessibility",
+      "education",
+      "research"
+    ],
+    "sourceName": "Republican Herald",
+    "sourceUrl": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations",
+    "relatedSources": [
+      {
+        "name": "Republican Herald",
+        "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-71e573dc",
+    "status": "published",
+    "translationOf": "faculty-research-series-explores-accessibility-in-physics-animations-zh-71e573dc",
+    "publishedAt": "2026-12-01T16:10:20.000Z",
+    "fetchedAt": "2026-12-02T05:49:09.734Z",
+    "body": "A faculty research series examines how to make physics animation content accessible to people with disabilities, focusing on digital accessibility solutions such as captions, audio descriptions, and adaptable interfaces.\n\nRead more from the original source: [Republican Herald](https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations)"
+  },
+  {
+    "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
+    "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-56c75b2a",
+    "lang": "en",
+    "summary": "Charities warn that proposals to scrap disability benefits for under‑25s could push young disabled people into poverty and hurt their job prospects. The Milburn review suggests ending Personal Independence Payments and universal‑credit health benefits for most, guaranteeing unconditional support only for severely disabled individuals, and redirecting the £3.6bn savings into a large jobs and skills programme.",
+    "category": "laws-rights",
+    "tags": [
+      "benefits",
+      "disability rights",
+      "youth",
+      "policy",
+      "UK"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-56c75b2a",
+    "status": "published",
+    "translationOf": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-zh-56c75b2a",
+    "publishedAt": "2026-12-01T19:28:41.000Z",
+    "fetchedAt": "2026-12-02T05:51:53.985Z",
+    "body": "Charities warn that proposals to scrap disability benefits for under‑25s could push young disabled people into poverty and hurt their job prospects. The Milburn review suggests ending Personal Independence Payments and universal‑credit health benefits for most, guaranteeing unconditional support only for severely disabled individuals, and redirecting the £3.6bn savings into a large jobs and skills programme.\n\nRead more from the original source: [Unknown source](https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul)"
+  },
+  {
+    "title": "I’m a wheelchair user and have had no lift in my building for weeks",
+    "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-decbf1f6",
+    "lang": "en",
+    "summary": "A wheelchair user in London is trapped at home because the building lift has been out of order for four weeks, preventing essential medical appointments, and the housing association shows no urgency in fixing it.",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "lift",
+      "housing",
+      "accessibility",
+      "building maintenance",
+      "medical appointments"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-decbf1f6",
+    "status": "published",
+    "translationOf": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-zh-decbf1f6",
+    "publishedAt": "2026-12-01T07:00:17.000Z",
+    "fetchedAt": "2026-12-02T05:52:01.845Z",
+    "body": "A wheelchair user in London is trapped at home because the building lift has been out of order for four weeks, preventing essential medical appointments, and the housing association shows no urgency in fixing it.\n\nRead more from the original source: [Unknown source](https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks)"
+  }
+]

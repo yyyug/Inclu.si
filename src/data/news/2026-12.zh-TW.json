@@ -1,0 +1,105 @@
+[
+  {
+    "title": "教師研究系列探討物理動畫的無障礙設計",
+    "slug": "faculty-research-series-explores-accessibility-in-physics-animations-zh-71e573dc",
+    "lang": "zh-TW",
+    "summary": "一個教師研究系列檢視如何讓物理動畫內容對有障礙者可及，重點在於數位無障礙解決方案，如字幕、音訊說明與可調整介面。",
+    "category": "digital-a11y",
+    "tags": [
+      "physics",
+      "animations",
+      "digital accessibility",
+      "education",
+      "research"
+    ],
+    "sourceName": "Republican Herald",
+    "sourceUrl": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations",
+    "relatedSources": [
+      {
+        "name": "Republican Herald",
+        "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-71e573dc",
+    "status": "published",
+    "translationOf": "faculty-research-series-explores-accessibility-in-physics-animations-71e573dc",
+    "publishedAt": "2026-12-01T16:10:20.000Z",
+    "fetchedAt": "2026-12-02T05:49:09.734Z",
+    "body": "一個教師研究系列檢視如何讓物理動畫內容對有障礙者可及，重點在於數位無障礙解決方案，如字幕、音訊說明與可調整介面。\n\n原文來源： [Republican Herald](https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations)"
+  },
+  {
+    "title": "年輕殘障人士可能因福利改革每月損失數百英鎊，模型顯示",
+    "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-zh-56c75b2a",
+    "lang": "zh-TW",
+    "summary": "慈善機構警告，削減25歲以下殘障人士福利的提議可能使年輕殘障人士陷入貧困，並損害其就業前景。Milburn 評估建議取消大多數人的個人獨立付款（PIP）和全民信貸健康福利，僅對嚴重殘障者提供無條件支持，並將節省的36億英鎊投入大型就業與技能計畫。",
+    "category": "laws-rights",
+    "tags": [
+      "benefits",
+      "disability rights",
+      "youth",
+      "policy",
+      "UK"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-56c75b2a",
+    "status": "published",
+    "translationOf": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-56c75b2a",
+    "publishedAt": "2026-12-01T19:28:41.000Z",
+    "fetchedAt": "2026-12-02T05:51:53.985Z",
+    "body": "慈善機構警告，削減25歲以下殘障人士福利的提議可能使年輕殘障人士陷入貧困，並損害其就業前景。Milburn 評估建議取消大多數人的個人獨立付款（PIP）和全民信貸健康福利，僅對嚴重殘障者提供無條件支持，並將節省的36億英鎊投入大型就業與技能計畫。\n\n原文來源： [Unknown source](https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul)"
+  },
+  {
+    "title": "我是一名輪椅使用者，樓內電梯已停用數週",
+    "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-zh-decbf1f6",
+    "lang": "zh-TW",
+    "summary": "居住於倫敦的輪椅使用者因大樓電梯故障已四週無法外出，錯過重要醫療預約，且住房協會缺乏緊急處理。",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "lift",
+      "housing",
+      "accessibility",
+      "building maintenance",
+      "medical appointments"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-decbf1f6",
+    "status": "published",
+    "translationOf": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-decbf1f6",
+    "publishedAt": "2026-12-01T07:00:17.000Z",
+    "fetchedAt": "2026-12-02T05:52:01.845Z",
+    "body": "居住於倫敦的輪椅使用者因大樓電梯故障已四週無法外出，錯過重要醫療預約，且住房協會缺乏緊急處理。\n\n原文來源： [Unknown source](https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks)"
+  }
+]
