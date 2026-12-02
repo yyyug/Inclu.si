@@ -17201,5 +17201,60 @@
         }
       ]
     }
+  },
+  "2026-12-02": {
+    "generatedAt": "2026-12-02T06:47:08.172Z",
+    "en": {
+      "title": "Benefits Overhaul and Accessibility Gaps Highlight Urgent Disability Needs",
+      "summary": "The Milburn review proposes scrapping key disability benefits for under-25s, potentially pushing many into poverty. Meanwhile, GTA 6’s screen-reader limitations and a London wheelchair user’s trapped state highlight critical physical and digital access gaps.",
+      "highlights": [
+        {
+          "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
+          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-56c75b2a",
+          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+        },
+        {
+          "title": "GTA 6 Accessibility With Steve Saylor, Plus a Meta Ray-Ban Glasses Fix",
+          "slug": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-20098235",
+          "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
+        },
+        {
+          "title": "Faculty Research Series explores accessibility in physics animations",
+          "slug": "faculty-research-series-explores-accessibility-in-physics-animations-71e573dc",
+          "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+        },
+        {
+          "title": "I’m a wheelchair user and have had no lift in my building for weeks",
+          "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-decbf1f6",
+          "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "福利改革與無障礙缺口凸顯急迫的殘障需求",
+      "summary": "Milburn審查建議取消年輕殘障人士的重要福利，可能導致數千人陷入貧困。同時，GTA 6的螢幕閱讀器限制與倫敦輪椅使用者的困頓，凸顯了數位與實體無障礙的嚴重缺口。",
+      "highlights": [
+        {
+          "title": "年輕殘障人士可能因福利改革每月損失數百英鎊，模型顯示",
+          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-zh-56c75b2a",
+          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+        },
+        {
+          "title": "GTA 6 無障礙評測：與盲人玩家 Steve Saylor 的對談",
+          "slug": "gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-zh-20098235",
+          "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
+        },
+        {
+          "title": "教師研究系列探討物理動畫的無障礙設計",
+          "slug": "faculty-research-series-explores-accessibility-in-physics-animations-zh-71e573dc",
+          "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+        },
+        {
+          "title": "我是一名輪椅使用者，樓內電梯已停用數週",
+          "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-zh-decbf1f6",
+          "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+        }
+      ]
+    }
   }
 }
