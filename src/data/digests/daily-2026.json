@@ -17203,15 +17203,20 @@
     }
   },
   "2026-12-02": {
-    "generatedAt": "2026-12-02T06:47:08.172Z",
+    "generatedAt": "2026-12-02T15:20:12.419Z",
     "en": {
-      "title": "Benefits Overhaul and Accessibility Gaps Highlight Urgent Disability Needs",
-      "summary": "The Milburn review proposes scrapping key disability benefits for under-25s, potentially pushing many into poverty. Meanwhile, GTA 6’s screen-reader limitations and a London wheelchair user’s trapped state highlight critical physical and digital access gaps.",
+      "title": "China Releases Disability Rights White Paper Amid Global Accessibility Momentum",
+      "summary": "China issued a major white paper on protecting the rights of persons with disabilities, focusing on inclusive education and legal frameworks. Simultaneously, the French Senate rejected an amendment to maintain combined disability and unemployment benefits, impacting thousands of citizens. Blind gamers also highlighted significant accessibility gaps in the highly anticipated GTA 6 launch.",
       "highlights": [
         {
-          "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
-          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-56c75b2a",
-          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+          "title": "China Issues White Paper on Protecting the Rights of Persons with Disabilities",
+          "slug": "china-issues-white-paper-on-protecting-the-rights-of-persons-with-disabilities-587b91cc",
+          "url": "http://arabic.news.cn/20261202/73b5c13ec90145dbbd07819eeccc1c6b/c.html"
+        },
+        {
+          "title": "French Senate Rejects Amendment to Maintain Combined Disability Unemployment Benefits",
+          "slug": "french-senate-rejects-amendment-to-maintain-combined-disability-unemployment-ben-9a28146a",
+          "url": "https://www.la-croix.com/societe/handicap-des-allocataires-qui-percevront-jusqu-a-600-de-moins-par-mois-avec-la-fin-du-cumul-aah-ass-20261201"
         },
         {
           "title": "GTA 6 Accessibility With Steve Saylor, Plus a Meta Ray-Ban Glasses Fix",
@@ -17219,25 +17224,55 @@
           "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
         },
         {
-          "title": "Faculty Research Series explores accessibility in physics animations",
-          "slug": "faculty-research-series-explores-accessibility-in-physics-animations-71e573dc",
-          "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+          "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
+          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-56c75b2a",
+          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
         },
         {
-          "title": "I’m a wheelchair user and have had no lift in my building for weeks",
-          "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-decbf1f6",
-          "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+          "title": "AI Enhances Independence of People with Disabilities",
+          "slug": "ai-enhances-independence-of-people-with-disabilities-19a7c92d",
+          "url": "https://www.albiladpress.com/news/2026/6623/bahrain/1034338.html"
+        },
+        {
+          "title": "'Hope Beach' in Al Wakra to Open Specifically for People with Disabilities and Seniors",
+          "slug": "hope-beach-in-al-wakra-to-open-specifically-for-people-with-disabilities-and-sen-bc156679",
+          "url": "https://al-sharq.com/article/01/12/2026/%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%A7%D8%B7%D8%A6-%D8%A7%D9%84%D8%A3%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%88%D9%83%D8%B1%D8%A9"
+        },
+        {
+          "title": "Egyptian Ministry of Labor Announces 91 Job Opportunities for Persons with Disabilities in Alexandria",
+          "slug": "egyptian-ministry-of-labor-announces-91-job-opportunities-for-persons-with-disab-181dc178",
+          "url": "https://www.youm7.com/story/2026/12/2/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D9%86-91-%D9%81%D8%B1%D8%B5%D8%A9-%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D8%B0%D9%88%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9/7639087"
+        },
+        {
+          "title": "Al-Shafar Center Launches Inclusive Employment Guide for People with Intellectual Disabilities and Autism",
+          "slug": "al-shafar-center-launches-inclusive-employment-guide-for-people-with-intellectua-84e9cb33",
+          "url": "https://www.raya.com/2026/12/01/%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B4%D9%81%D9%84%D8%AD-%D9%8A%D8%AF%D8%B4%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%B7%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D8%AF"
+        },
+        {
+          "title": "Removing Barriers Essential for Accessing Social Care Policies by Persons with Disabilities",
+          "slug": "removing-barriers-essential-for-accessing-social-care-policies-by-persons-with-d-607d99e3",
+          "url": "https://www.vietnam.vn/ar/go-nut-that-tu-co-so-de-chinh-sach-an-sinh-thuc-su-cham-toi-nguoi-khuyet-tat"
+        },
+        {
+          "title": "Sudan War Deepens Suffering of People with Disabilities",
+          "slug": "sudan-war-deepens-suffering-of-people-with-disabilities-ff0ae192",
+          "url": "https://ozarab.media/%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AA%D8%B9%D9%85%D9%91%D9%82-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7"
         }
       ]
     },
     "zh-TW": {
-      "title": "福利改革與無障礙缺口凸顯急迫的殘障需求",
-      "summary": "Milburn審查建議取消年輕殘障人士的重要福利，可能導致數千人陷入貧困。同時，GTA 6的螢幕閱讀器限制與倫敦輪椅使用者的困頓，凸顯了數位與實體無障礙的嚴重缺口。",
+      "title": "中國發布殘障權利白皮書，全球無障礙議題受矚目",
+      "summary": "中國發布了關於保護殘障人士權益的重大白皮書，著重於融合教育與法律框架。與此同時，法國參議院拒絕通過允許殘障與失業福利兼領的修正案，將影響數千名公民。視障玩家也指出了高期待值的《GTA 6》在無障礙功能上的顯著不足。",
       "highlights": [
         {
-          "title": "年輕殘障人士可能因福利改革每月損失數百英鎊，模型顯示",
-          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-zh-56c75b2a",
-          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
+          "title": "中國發布保護殘疾人士權益白皮書",
+          "slug": "china-issues-white-paper-on-protecting-the-rights-of-persons-with-disabilities-zh-587b91cc",
+          "url": "http://arabic.news.cn/20261202/73b5c13ec90145dbbd07819eeccc1c6b/c.html"
+        },
+        {
+          "title": "法國參議院拒絕通過維持殘疾失業福利兼領之修正案",
+          "slug": "french-senate-rejects-amendment-to-maintain-combined-disability-unemployment-ben-zh-9a28146a",
+          "url": "https://www.la-croix.com/societe/handicap-des-allocataires-qui-percevront-jusqu-a-600-de-moins-par-mois-avec-la-fin-du-cumul-aah-ass-20261201"
         },
         {
           "title": "GTA 6 無障礙評測：與盲人玩家 Steve Saylor 的對談",
@@ -17245,14 +17280,39 @@
           "url": "https://doubletaponair.com/gta-6-accessibility-with-steve-saylor-plus-a-meta-ray-ban-glasses-fix-2"
         },
         {
-          "title": "教師研究系列探討物理動畫的無障礙設計",
-          "slug": "faculty-research-series-explores-accessibility-in-physics-animations-zh-71e573dc",
-          "url": "https://www.republicanherald.com/2026/12/01/faculty-research-series-explores-accessibility-in-physics-animations"
+          "title": "年輕殘障人士可能因福利改革每月損失數百英鎊，模型顯示",
+          "slug": "young-disabled-people-could-lose-hundreds-a-month-under-benefits-overhaul-modell-zh-56c75b2a",
+          "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul"
         },
         {
-          "title": "我是一名輪椅使用者，樓內電梯已停用數週",
-          "slug": "im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks-zh-decbf1f6",
-          "url": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks"
+          "title": "人工智慧促進殘障人士獨立能力",
+          "slug": "ai-enhances-independence-of-people-with-disabilities-zh-19a7c92d",
+          "url": "https://www.albiladpress.com/news/2026/6623/bahrain/1034338.html"
+        },
+        {
+          "title": "Al Wakra 的「希望沙灘」將專為殘障人士和老年人開放",
+          "slug": "hope-beach-in-al-wakra-to-open-specifically-for-people-with-disabilities-and-sen-zh-bc156679",
+          "url": "https://al-sharq.com/article/01/12/2026/%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%A7%D8%B7%D8%A6-%D8%A7%D9%84%D8%A3%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%88%D9%83%D8%B1%D8%A9"
+        },
+        {
+          "title": "埃及劳工部宣布亚历山大港为残障人士提供91个工作机会",
+          "slug": "egyptian-ministry-of-labor-announces-91-job-opportunities-for-persons-with-disab-zh-181dc178",
+          "url": "https://www.youm7.com/story/2026/12/2/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D9%86-91-%D9%81%D8%B1%D8%B5%D8%A9-%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D8%B0%D9%88%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9/7639087"
+        },
+        {
+          "title": "Al-Shafar 中心發布智力障礙及自閉症群體之融合就業指南",
+          "slug": "al-shafar-center-launches-inclusive-employment-guide-for-people-with-intellectua-zh-84e9cb33",
+          "url": "https://www.raya.com/2026/12/01/%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B4%D9%81%D9%84%D8%AD-%D9%8A%D8%AF%D8%B4%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%B7%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D8%AF"
+        },
+        {
+          "title": "移除障礙對無障礙進入社會照護政策至關重要",
+          "slug": "removing-barriers-essential-for-accessing-social-care-policies-by-persons-with-d-zh-607d99e3",
+          "url": "https://www.vietnam.vn/ar/go-nut-that-tu-co-so-de-chinh-sach-an-sinh-thuc-su-cham-toi-nguoi-khuyet-tat"
+        },
+        {
+          "title": "蘇丹戰爭加深殘疾人士的痛苦",
+          "slug": "sudan-war-deepens-suffering-of-people-with-disabilities-zh-ff0ae192",
+          "url": "https://ozarab.media/%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AA%D8%B9%D9%85%D9%91%D9%82-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7"
         }
       ]
     }
