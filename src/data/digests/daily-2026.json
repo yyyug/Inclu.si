@@ -17316,5 +17316,100 @@
         }
       ]
     }
+  },
+  "2026-12-03": {
+    "generatedAt": "2026-12-03T11:18:00.652Z",
+    "en": {
+      "title": "International Day of Persons with Disabilities: Accessibility Momentum from Apple and ANZ",
+      "summary": "Apple launched new advertisements and a short film highlighting its assistive features on December 3, the International Day of Persons with Disabilities, while ANZ released its 2027-2028 Accessibility Plan. These digital accessibility milestones coincide with major advocacy efforts, including a report on Māori disabled experiences and a large-scale employment campaign by Flinders University.",
+      "highlights": [
+        {
+          "title": "Apple Releases New Ad Highlighting Accessibility Features to Celebrate International Day of Persons with Disabilities",
+          "slug": "apple-releases-new-ad-highlighting-accessibility-features-to-celebrate-internati-609e0d17",
+          "url": "https://www.techritual.com/2026/12/03/608618"
+        },
+        {
+          "title": "ANZ launches new accessibility and inclusion plan",
+          "slug": "anz-launches-new-accessibility-and-inclusion-plan-c2bf2bf2",
+          "url": "https://disabilityinsider.com/2026/12/03/technology/anz-launches-new-accessibility-and-inclusion-plan"
+        },
+        {
+          "title": "Report on Experiences of Māori Disabled People Released on IDPD",
+          "slug": "report-on-experiences-of-maori-disabled-people-released-on-idpd-724603b6",
+          "url": "https://disabilityinsider.com/2026/12/03/events/report-on-experiences-of-maori-disabled-people-released-on-idpd"
+        },
+        {
+          "title": "Major jobs campaign for persons with disabilities",
+          "slug": "major-jobs-campaign-for-persons-with-disabilities-ae26458e",
+          "url": "https://disabilityinsider.com/2026/12/03/education-and-employment/major-jobs-campaign-for-persons-with-disabilities"
+        },
+        {
+          "title": "DIRC opens on International Day of People With Disability",
+          "slug": "dirc-opens-on-international-day-of-people-with-disability-928e285a",
+          "url": "https://disabilityinsider.com/2026/12/03/accessibility/dirc-opens-on-international-day-of-people-with-disability"
+        },
+        {
+          "title": "Accessibility Is Usability, ServiceNow’s Lesson On Keeping Talent - Forbes",
+          "slug": "accessibility-is-usability-servicenows-lesson-on-keeping-talent-forbes-e578cb17",
+          "url": "https://www.forbes.com/sites/billschiffmiller/2026/12/02/accessibility-is-usability-servicenows-lesson-on-keeping-talent"
+        },
+        {
+          "title": "North Alabama is making travel more accessible and welcoming for everyone",
+          "slug": "north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone-62bebca8",
+          "url": "https://soul-grown.com/north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone"
+        },
+        {
+          "title": "Apple Accessibility Short Film \"All Day Long\" Shows Disabled Parents Using Technology to Navigate Parenting",
+          "slug": "apple-accessibility-short-film-all-day-long-shows-disabled-parents-using-technol-8f208d8e",
+          "url": "https://udn.com/news/story/7270/9916562"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "國際身心障礙者日：Apple 與 ANZ 推動無障礙新里程碑",
+      "summary": "Apple 於 12 月 3 日國際身心障礙者日發布新廣告及短片，突顯其輔助功能，同時 ANZ 公布 2027-2028 年無障礙計畫。這些數位無障礙進展與 advocacy 努力同步，包括毛利族殘障經驗報告發布及 Flinders 大學的大型就業活動。",
+      "highlights": [
+        {
+          "title": "Apple 發佈新廣告突顯無障礙功能以慶祝國際殘疾人日",
+          "slug": "apple-releases-new-ad-highlighting-accessibility-features-to-celebrate-internati-zh-609e0d17",
+          "url": "https://www.techritual.com/2026/12/03/608618"
+        },
+        {
+          "title": "ANZ 推出新無障礙與包容計畫",
+          "slug": "anz-launches-new-accessibility-and-inclusion-plan-zh-c2bf2bf2",
+          "url": "https://disabilityinsider.com/2026/12/03/technology/anz-launches-new-accessibility-and-inclusion-plan"
+        },
+        {
+          "title": "毛利族殘障人士經驗報告於IDPD發布",
+          "slug": "report-on-experiences-of-maori-disabled-people-released-on-idpd-zh-724603b6",
+          "url": "https://disabilityinsider.com/2026/12/03/events/report-on-experiences-of-maori-disabled-people-released-on-idpd"
+        },
+        {
+          "title": "為身心障礙者推出大型就業計畫",
+          "slug": "major-jobs-campaign-for-persons-with-disabilities-zh-ae26458e",
+          "url": "https://disabilityinsider.com/2026/12/03/education-and-employment/major-jobs-campaign-for-persons-with-disabilities"
+        },
+        {
+          "title": "國際身心障礙者日：DIRC 開放徵求委員",
+          "slug": "dirc-opens-on-international-day-of-people-with-disability-zh-928e285a",
+          "url": "https://disabilityinsider.com/2026/12/03/accessibility/dirc-opens-on-international-day-of-people-with-disability"
+        },
+        {
+          "title": "無障礙即是可用性：ServiceNow 的人才保留課程 - Forbes",
+          "slug": "accessibility-is-usability-servicenows-lesson-on-keeping-talent-forbes-zh-e578cb17",
+          "url": "https://www.forbes.com/sites/billschiffmiller/2026/12/02/accessibility-is-usability-servicenows-lesson-on-keeping-talent"
+        },
+        {
+          "title": "北阿拉巴馬正讓旅行更具可及性與歡迎度",
+          "slug": "north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone-zh-62bebca8",
+          "url": "https://soul-grown.com/north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone"
+        },
+        {
+          "title": "Apple無障礙短片《All Day Long》 看身障爸媽靠科技從容應對育兒日常 - UDN",
+          "slug": "apple-accessibility-short-film-all-day-long-shows-disabled-parents-using-technol-zh-8f208d8e",
+          "url": "https://udn.com/news/story/7270/9916562"
+        }
+      ]
+    }
   }
 }
