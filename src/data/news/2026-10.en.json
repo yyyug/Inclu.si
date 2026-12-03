@@ -120248,5 +120248,39 @@
     "publishedAt": "2026-10-19T07:00:00.000Z",
     "fetchedAt": "2026-11-29T18:52:04.315Z",
     "body": "Ahmed bin Saeed launched the 8th edition of the International Expo for People with Disabilities, a major event highlighting accessibility, inclusive technology, and empowerment for individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://www.wam.ae/ar/article/3cs7um9u-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B3%D8%B9%D9%8A%D8%AF-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%D8%A9-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A5%D9%83%D8%B3%D8%A8%D9%88-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8)"
+  },
+  {
+    "title": "Exhibition Showcases Assistive Technologies for Visually Impaired Individuals",
+    "slug": "exhibition-showcases-assistive-technologies-for-visually-impaired-individuals-97091f33",
+    "lang": "en",
+    "summary": "An awareness exhibition is being held to present various assistive technologies designed for people with visual disabilities, aimed at promoting accessibility and independence.",
+    "category": "assistive-tech",
+    "tags": [
+      "assistive-technology",
+      "visual-impairment",
+      "awareness",
+      "exhibition"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://omannews.gov.om/topics/ar/3/show/475133",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://omannews.gov.om/topics/ar/3/show/475133"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-97091f33",
+    "status": "published",
+    "translationOf": "exhibition-showcases-assistive-technologies-for-visually-impaired-individuals-zh-97091f33",
+    "publishedAt": "2026-10-15T10:25:35.000Z",
+    "fetchedAt": "2026-12-03T12:53:16.976Z",
+    "body": "An awareness exhibition is being held to present various assistive technologies designed for people with visual disabilities, aimed at promoting accessibility and independence.\n\nRead more from the original source: [news.google.com](https://omannews.gov.om/topics/ar/3/show/475133)"
   }
 ]
