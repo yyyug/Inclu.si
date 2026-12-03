@@ -68082,5 +68082,39 @@
     "publishedAt": "2026-11-30T16:15:42.000Z",
     "fetchedAt": "2026-12-02T08:15:39.298Z",
     "body": "本文探討越南為消除政策障礙，以保障殘疾人士權益與福利所做的立法與政策改革，重點在於提升無障礙環境與社會包容性。\n\n原文來源： [news.google.com](https://www.vietnam.vn/ar/thao-go-diem-nghen-chinh-sach-bao-dam-quyen-loi-nguoi-khuyet-tat)"
+  },
+  {
+    "title": "ePARA Accessibility LABO 啟動活動：由障礙當事者主導的無障礙裝置開發計畫",
+    "slug": "kickoff-event-for-epara-accessibility-labo-a-project-developing-accessibility-de-zh-7646c64a",
+    "lang": "zh-TW",
+    "summary": "ePARA Accessibility LABO 計畫舉行啟動活動，聚焦於由日本障礙當事者的見解與需求所驅動的無障礙裝置開發與探索。",
+    "category": "assistive-tech",
+    "tags": [
+      "ePARA",
+      "accessibility",
+      "assistive technology",
+      "device development",
+      "Japan"
+    ],
+    "sourceName": "epara.jp",
+    "sourceUrl": "https://epara.jp/accessibilitylabo-cyberf-261129",
+    "relatedSources": [
+      {
+        "name": "epara.jp",
+        "url": "https://epara.jp/accessibilitylabo-cyberf-261129"
+      }
+    ],
+    "sourceCountry": "JP",
+    "queryRegion": "JP",
+    "region": "JP",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3&hl=ja&gl=JP&ceid=JP%3Aja",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-7646c64a",
+    "status": "published",
+    "translationOf": "kickoff-event-for-epara-accessibility-labo-a-project-developing-accessibility-de-7646c64a",
+    "publishedAt": "2026-11-29T06:00:00.000Z",
+    "fetchedAt": "2026-12-03T10:19:15.252Z",
+    "body": "ePARA Accessibility LABO 計畫舉行啟動活動，聚焦於由日本障礙當事者的見解與需求所驅動的無障礙裝置開發與探索。\n\n原文來源： [epara.jp](https://epara.jp/accessibilitylabo-cyberf-261129)"
   }
 ]

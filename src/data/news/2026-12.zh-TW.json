@@ -1736,5 +1736,545 @@
     "publishedAt": "2026-12-01T18:58:33.000Z",
     "fetchedAt": "2026-12-02T08:16:06.160Z",
     "body": "也门沙卜瓦省批准了一项项目，向身体残障人士提供220辆轮椅，以提升其行动能力和独立性。\n\n原文來源： [news.google.com](https://www.alayyam.info/news/AU8M7Y89-BRT1EX-19B0)"
+  },
+  {
+    "title": "Apple 發布新廣告突顯無障礙功能，針對父母",
+    "slug": "apple-shares-new-ad-highlighting-accessibility-features-for-parents-9to5mac-zh-962c974d",
+    "lang": "zh-TW",
+    "summary": "Apple 發布新廣告，展示其內建的無障礙功能，如 VoiceOver、即時字幕、Switch Control，協助有障礙的孩子的父母。",
+    "category": "digital-a11y",
+    "tags": [
+      "Apple",
+      "accessibility",
+      "advertising",
+      "parents",
+      "digital-a11y"
+    ],
+    "sourceName": "9to5Mac",
+    "sourceUrl": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents",
+    "relatedSources": [
+      {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-962c974d",
+    "status": "published",
+    "translationOf": "apple-shares-new-ad-highlighting-accessibility-features-for-parents-9to5mac-962c974d",
+    "publishedAt": "2026-12-02T19:55:00.000Z",
+    "fetchedAt": "2026-12-03T10:16:42.704Z",
+    "body": "Apple 發布新廣告，展示其內建的無障礙功能，如 VoiceOver、即時字幕、Switch Control，協助有障礙的孩子的父母。\n\n原文來源： [9to5Mac](https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents)"
+  },
+  {
+    "title": "無障礙即是可用性：ServiceNow 的人才保留課程 - Forbes",
+    "slug": "accessibility-is-usability-servicenows-lesson-on-keeping-talent-forbes-zh-e578cb17",
+    "lang": "zh-TW",
+    "summary": "ServiceNow 的領導層說明將無障礙視為核心可用性原則如何提升員工包容、合規與人才保留，並強調包容性設計與資源小組。",
+    "category": "digital-a11y",
+    "tags": [
+      "ServiceNow",
+      "accessibility",
+      "usability",
+      "talent retention",
+      "workplace"
+    ],
+    "sourceName": "Forbes",
+    "sourceUrl": "https://www.forbes.com/sites/billschiffmiller/2026/12/02/accessibility-is-usability-servicenows-lesson-on-keeping-talent",
+    "relatedSources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/billschiffmiller/2026/12/02/accessibility-is-usability-servicenows-lesson-on-keeping-talent"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-e578cb17",
+    "status": "published",
+    "translationOf": "accessibility-is-usability-servicenows-lesson-on-keeping-talent-forbes-e578cb17",
+    "publishedAt": "2026-12-03T00:41:49.000Z",
+    "fetchedAt": "2026-12-03T10:16:42.709Z",
+    "body": "ServiceNow 的領導層說明將無障礙視為核心可用性原則如何提升員工包容、合規與人才保留，並強調包容性設計與資源小組。\n\n原文來源： [Forbes](https://www.forbes.com/sites/billschiffmiller/2026/12/02/accessibility-is-usability-servicenows-lesson-on-keeping-talent)"
+  },
+  {
+    "title": "北阿拉巴馬正讓旅行更具可及性與歡迎度",
+    "slug": "north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone-zh-62bebca8",
+    "lang": "zh-TW",
+    "summary": "本文報導北阿拉巴馬的各項計畫，旨在提升身障人士的旅行可及性，包括基礎設施升級、提供可讀資訊與包容性服務，打造更友善的觀光環境。",
+    "category": "case-studies",
+    "tags": [
+      "travel",
+      "accessibility",
+      "North Alabama",
+      "tourism",
+      "inclusive design"
+    ],
+    "sourceName": "SoulGrown",
+    "sourceUrl": "https://soul-grown.com/north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone",
+    "relatedSources": [
+      {
+        "name": "SoulGrown",
+        "url": "https://soul-grown.com/north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-62bebca8",
+    "status": "published",
+    "translationOf": "north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone-62bebca8",
+    "publishedAt": "2026-12-02T20:23:50.000Z",
+    "fetchedAt": "2026-12-03T10:17:07.730Z",
+    "body": "本文報導北阿拉巴馬的各項計畫，旨在提升身障人士的旅行可及性，包括基礎設施升級、提供可讀資訊與包容性服務，打造更友善的觀光環境。\n\n原文來源： [SoulGrown](https://soul-grown.com/north-alabama-is-making-travel-more-accessible-and-welcoming-for-everyone)"
+  },
+  {
+    "title": "讓育兒不受限！Apple《All Day Long》無障礙影片公開，展現 iPhone、Apple Watch 輔助使用功能 - T客邦",
+    "slug": "apple-releases-all-day-long-accessibility-video-showcasing-iphone-and-apple-watc-zh-872e8e9a",
+    "lang": "zh-TW",
+    "summary": "Apple發布《All Day Long》無障礙影片，展示 iPhone 與 Apple Watch 的輔助功能，協助身障父母在育兒過程中更從容。",
+    "category": "assistive-tech",
+    "tags": [
+      "Apple",
+      "iPhone",
+      "Apple Watch",
+      "assistive technology",
+      "parenting",
+      "accessibility video"
+    ],
+    "sourceName": "T客邦",
+    "sourceUrl": "https://www.techbang.com/posts/135333-apple-all-day-long-accessibility-parenting",
+    "relatedSources": [
+      {
+        "name": "T客邦",
+        "url": "https://www.techbang.com/posts/135333-apple-all-day-long-accessibility-parenting"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-872e8e9a",
+    "status": "published",
+    "translationOf": "apple-releases-all-day-long-accessibility-video-showcasing-iphone-and-apple-watc-872e8e9a",
+    "publishedAt": "2026-12-02T14:00:00.000Z",
+    "fetchedAt": "2026-12-03T10:17:58.837Z",
+    "body": "Apple發布《All Day Long》無障礙影片，展示 iPhone 與 Apple Watch 的輔助功能，協助身障父母在育兒過程中更從容。\n\n原文來源： [T客邦](https://www.techbang.com/posts/135333-apple-all-day-long-accessibility-parenting)"
+  },
+  {
+    "title": "Apple無障礙短片《All Day Long》 看身障爸媽靠科技從容應對育兒日常 - UDN",
+    "slug": "apple-accessibility-short-film-all-day-long-shows-disabled-parents-using-technol-zh-8f208d8e",
+    "lang": "zh-TW",
+    "summary": "Apple無障礙短片《All Day Long》展示身障父母如何利用科技從容應對育兒日常。",
+    "category": "assistive-tech",
+    "tags": [
+      "Apple",
+      "accessibility",
+      "short film",
+      "disabled parents",
+      "technology",
+      "parenting"
+    ],
+    "sourceName": "UDN",
+    "sourceUrl": "https://udn.com/news/story/7270/9916562",
+    "relatedSources": [
+      {
+        "name": "UDN",
+        "url": "https://udn.com/news/story/7270/9916562"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-8f208d8e",
+    "status": "published",
+    "translationOf": "apple-accessibility-short-film-all-day-long-shows-disabled-parents-using-technol-8f208d8e",
+    "publishedAt": "2026-12-02T14:41:12.000Z",
+    "fetchedAt": "2026-12-03T10:17:58.840Z",
+    "body": "Apple無障礙短片《All Day Long》展示身障父母如何利用科技從容應對育兒日常。\n\n原文來源： [UDN](https://udn.com/news/story/7270/9916562)"
+  },
+  {
+    "title": "Apple 發佈新廣告突顯無障礙功能以慶祝國際殘疾人日",
+    "slug": "apple-releases-new-ad-highlighting-accessibility-features-to-celebrate-internati-zh-609e0d17",
+    "lang": "zh-TW",
+    "summary": "Apple 發布了一則新廣告，展示其產品系列的各項無障礙功能，以慶祝國際殘疾人日。此活動凸顯 Apple 持續推動包容性設計的承諾，並鼓勵有視覺、聽覺、肢體等障礙的使用者善用內建輔助技術。",
+    "category": "digital-a11y",
+    "tags": [
+      "Apple",
+      "accessibility",
+      "International Day of Persons with Disabilities",
+      "advertising",
+      "assistive technology"
+    ],
+    "sourceName": "Techritual",
+    "sourceUrl": "https://www.techritual.com/2026/12/03/608618",
+    "relatedSources": [
+      {
+        "name": "Techritual",
+        "url": "https://www.techritual.com/2026/12/03/608618"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-609e0d17",
+    "status": "published",
+    "translationOf": "apple-releases-new-ad-highlighting-accessibility-features-to-celebrate-internati-609e0d17",
+    "publishedAt": "2026-12-03T02:08:40.000Z",
+    "fetchedAt": "2026-12-03T10:18:58.334Z",
+    "body": "Apple 發布了一則新廣告，展示其產品系列的各項無障礙功能，以慶祝國際殘疾人日。此活動凸顯 Apple 持續推動包容性設計的承諾，並鼓勵有視覺、聽覺、肢體等障礙的使用者善用內建輔助技術。\n\n原文來源： [Techritual](https://www.techritual.com/2026/12/03/608618)"
+  },
+  {
+    "title": "毛利族殘障人士經驗報告於IDPD發布",
+    "slug": "report-on-experiences-of-maori-disabled-people-released-on-idpd-zh-724603b6",
+    "lang": "zh-TW",
+    "summary": "一份名為《Tāngata whaikaha Māori：毛利族殘障人士經驗》的新報告在IDPD發布，提供以能力、自治、榮耀與潛能為核心的正向觀點，聚焦毛利族殘障人士的經驗。",
+    "category": "case-studies",
+    "tags": [
+      "Māori",
+      "disabled",
+      "report",
+      "IDPD",
+      "strengths‑based",
+      "self‑determination"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/events/report-on-experiences-of-maori-disabled-people-released-on-idpd",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/events/report-on-experiences-of-maori-disabled-people-released-on-idpd"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-724603b6",
+    "status": "published",
+    "translationOf": "report-on-experiences-of-maori-disabled-people-released-on-idpd-724603b6",
+    "publishedAt": "2026-12-03T06:46:28.000Z",
+    "fetchedAt": "2026-12-03T10:19:15.354Z",
+    "body": "一份名為《Tāngata whaikaha Māori：毛利族殘障人士經驗》的新報告在IDPD發布，提供以能力、自治、榮耀與潛能為核心的正向觀點，聚焦毛利族殘障人士的經驗。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/03/events/report-on-experiences-of-maori-disabled-people-released-on-idpd)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "domestic-violence-laws-go-unenforced-in-uzbekistan-hrw-zh-2cc95bfb",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/law/domestic-violence-laws-go-unenforced-in-uzbekistan-hrw",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/law/domestic-violence-laws-go-unenforced-in-uzbekistan-hrw"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-2cc95bfb",
+    "status": "draft",
+    "translationOf": "domestic-violence-laws-go-unenforced-in-uzbekistan-hrw-2cc95bfb",
+    "publishedAt": "2026-12-03T04:32:06.000Z",
+    "fetchedAt": "2026-12-03T10:19:15.357Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/03/law/domestic-violence-laws-go-unenforced-in-uzbekistan-hrw)"
+  },
+  {
+    "title": "為身心障礙者推出大型就業計畫",
+    "slug": "major-jobs-campaign-for-persons-with-disabilities-zh-ae26458e",
+    "lang": "zh-TW",
+    "summary": "弗林德斯大學以 680 萬美元的資金啟動「人才獲取夥伴關係」計畫，於三年內協助 2,000 名身障人士就業。",
+    "category": "case-studies",
+    "tags": [
+      "employment",
+      "disability",
+      "TAP",
+      "Flinders University",
+      "inclusive hiring"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/education-and-employment/major-jobs-campaign-for-persons-with-disabilities",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/education-and-employment/major-jobs-campaign-for-persons-with-disabilities"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-ae26458e",
+    "status": "published",
+    "translationOf": "major-jobs-campaign-for-persons-with-disabilities-ae26458e",
+    "publishedAt": "2026-12-03T04:15:42.000Z",
+    "fetchedAt": "2026-12-03T10:19:24.664Z",
+    "body": "弗林德斯大學以 680 萬美元的資金啟動「人才獲取夥伴關係」計畫，於三年內協助 2,000 名身障人士就業。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/03/education-and-employment/major-jobs-campaign-for-persons-with-disabilities)"
+  },
+  {
+    "title": "國際身心障礙者日：DIRC 開放徵求委員",
+    "slug": "dirc-opens-on-international-day-of-people-with-disability-zh-928e285a",
+    "lang": "zh-TW",
+    "summary": "大本迪戈市邀請有身障經驗者、照顧者及相關機構代表加入身障包容參考委員會。",
+    "category": "general",
+    "tags": [
+      "DIRC",
+      "disability inclusion",
+      "community participation",
+      "Greater Bendigo"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/accessibility/dirc-opens-on-international-day-of-people-with-disability",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/accessibility/dirc-opens-on-international-day-of-people-with-disability"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-928e285a",
+    "status": "published",
+    "translationOf": "dirc-opens-on-international-day-of-people-with-disability-928e285a",
+    "publishedAt": "2026-12-03T02:46:59.000Z",
+    "fetchedAt": "2026-12-03T10:19:24.668Z",
+    "body": "大本迪戈市邀請有身障經驗者、照顧者及相關機構代表加入身障包容參考委員會。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/03/accessibility/dirc-opens-on-international-day-of-people-with-disability)"
+  },
+  {
+    "title": "ANZ 推出新無障礙與包容計畫",
+    "slug": "anz-launches-new-accessibility-and-inclusion-plan-zh-c2bf2bf2",
+    "lang": "zh-TW",
+    "summary": "ANZ 公布 2027‑2028 年無障礙與包容計畫，包含 13 項承諾與 34 項行動，聚焦於包容設計、員工體驗與社區參與。",
+    "category": "digital-a11y",
+    "tags": [
+      "ANZ",
+      "accessibility plan",
+      "inclusive design",
+      "corporate responsibility",
+      "2027-2028"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/technology/anz-launches-new-accessibility-and-inclusion-plan",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/technology/anz-launches-new-accessibility-and-inclusion-plan"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-c2bf2bf2",
+    "status": "published",
+    "translationOf": "anz-launches-new-accessibility-and-inclusion-plan-c2bf2bf2",
+    "publishedAt": "2026-12-03T01:42:57.000Z",
+    "fetchedAt": "2026-12-03T10:19:24.670Z",
+    "body": "ANZ 公布 2027‑2028 年無障礙與包容計畫，包含 13 項承諾與 34 項行動，聚焦於包容設計、員工體驗與社區參與。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/03/technology/anz-launches-new-accessibility-and-inclusion-plan)"
+  },
+  {
+    "title": "殘障人士在 Disability Confident 改革中獲得更大發言權",
+    "slug": "persons-with-disabilities-given-greater-say-in-disability-confident-overhaul-zh-071561e4",
+    "lang": "zh-TW",
+    "summary": "英國政府宣布對自願性 Disability Confident 計畫進行改革，旨在讓殘障人士在招聘與留任方面擁有更多影響力，制定更明確的標準並提升包容性工作場所的透明度。",
+    "category": "laws-rights",
+    "tags": [
+      "Disability Confident",
+      "employment",
+      "inclusion",
+      "workplace",
+      "policy"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/02/education-and-employment/persons-with-disabilities-given-greater-say-in-disability-confident-overhaul",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/02/education-and-employment/persons-with-disabilities-given-greater-say-in-disability-confident-overhaul"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-071561e4",
+    "status": "published",
+    "translationOf": "persons-with-disabilities-given-greater-say-in-disability-confident-overhaul-071561e4",
+    "publishedAt": "2026-12-02T06:43:01.000Z",
+    "fetchedAt": "2026-12-03T10:19:32.890Z",
+    "body": "英國政府宣布對自願性 Disability Confident 計畫進行改革，旨在讓殘障人士在招聘與留任方面擁有更多影響力，制定更明確的標準並提升包容性工作場所的透明度。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/02/education-and-employment/persons-with-disabilities-given-greater-say-in-disability-confident-overhaul)"
+  },
+  {
+    "title": "太空研究如何提升地球上殘障人士的生活",
+    "slug": "how-research-in-orbit-could-improve-life-on-earth-for-disabled-people-zh-92af0c53",
+    "lang": "zh-TW",
+    "summary": "研究人員探討太空技術如何轉化為無障礙與復健應用，指出來自軌道的突破可能惠及地球上的殘障人士。",
+    "category": "assistive-tech",
+    "tags": [
+      "space research",
+      "accessibility",
+      "rehabilitation",
+      "innovation",
+      "disability inclusion"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/02/accessibility/how-research-in-orbit-could-improve-life-on-earth-for-disabled-people",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/02/accessibility/how-research-in-orbit-could-improve-life-on-earth-for-disabled-people"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-92af0c53",
+    "status": "published",
+    "translationOf": "how-research-in-orbit-could-improve-life-on-earth-for-disabled-people-92af0c53",
+    "publishedAt": "2026-12-02T06:40:19.000Z",
+    "fetchedAt": "2026-12-03T10:19:32.894Z",
+    "body": "研究人員探討太空技術如何轉化為無障礙與復健應用，指出來自軌道的突破可能惠及地球上的殘障人士。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/02/accessibility/how-research-in-orbit-could-improve-life-on-earth-for-disabled-people)"
+  },
+  {
+    "title": "新規則打擊不良 NDIS 審核員",
+    "slug": "new-rules-cracking-down-on-dodgy-ndis-auditors-zh-d89ca9be",
+    "lang": "zh-TW",
+    "summary": "澳洲針對國家殘障保險計畫（NDIS）審核員推出更嚴格的規範，以堵住漏洞並保護參與者免受詐騙業者侵害。",
+    "category": "laws-rights",
+    "tags": [
+      "NDIS",
+      "auditors",
+      "regulation",
+      "quality assurance",
+      "disability rights"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/02/misc/new-rules-cracking-down-on-dodgy-ndis-auditors",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/02/misc/new-rules-cracking-down-on-dodgy-ndis-auditors"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-d89ca9be",
+    "status": "published",
+    "translationOf": "new-rules-cracking-down-on-dodgy-ndis-auditors-d89ca9be",
+    "publishedAt": "2026-12-02T02:44:45.000Z",
+    "fetchedAt": "2026-12-03T10:19:32.896Z",
+    "body": "澳洲針對國家殘障保險計畫（NDIS）審核員推出更嚴格的規範，以堵住漏洞並保護參與者免受詐騙業者侵害。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/02/misc/new-rules-cracking-down-on-dodgy-ndis-auditors)"
+  },
+  {
+    "title": "五叉陸橋拆除　打造無障礙平面人行道",
+    "slug": "five-branch-overpass-in-zhonghe-to-be-demolished-plans-for-barrier-free-pedestri-zh-787be1da",
+    "lang": "zh-TW",
+    "summary": "新北市中和區五叉陸橋將於12月5日分段夜間拆除，並於年底改建為平面人行道，提升人本交通與無障礙通行環境。",
+    "category": "physical-design",
+    "tags": [
+      "infrastructure",
+      "barrier-free",
+      "pedestrian",
+      "urban design",
+      "accessibility"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_550b9171-4788-4acd-8026-af57db2e18ff",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_550b9171-4788-4acd-8026-af57db2e18ff"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-787be1da",
+    "status": "published",
+    "translationOf": "five-branch-overpass-in-zhonghe-to-be-demolished-plans-for-barrier-free-pedestri-787be1da",
+    "publishedAt": "2026-12-01T12:06:00.000Z",
+    "fetchedAt": "2026-12-03T10:21:55.547Z",
+    "body": "新北市中和區五叉陸橋將於12月5日分段夜間拆除，並於年底改建為平面人行道，提升人本交通與無障礙通行環境。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_550b9171-4788-4acd-8026-af57db2e18ff)"
+  },
+  {
+    "title": "假短劇APP濫用無障礙權限竊取銀行存款",
+    "slug": "malware-in-fake-short-drama-apps-exploits-accessibility-permissions-to-steal-ban-zh-6324d1ce",
+    "lang": "zh-TW",
+    "summary": "台灣警方發現犯罪集團利用偽冒短劇APP要求使用者開啟 Android「無障礙」權限，遠端操控手機、讀取與刪除 OTP 簡訊，導致銀行存款被盜。",
+    "category": "assistive-tech",
+    "tags": [
+      "malware",
+      "accessibility API",
+      "security",
+      "bank fraud",
+      "Android"
+    ],
+    "sourceName": "Secretchina.com",
+    "sourceUrl": "https://www.secretchina.com/news/gb/2026/12/01/1108246.html",
+    "relatedSources": [
+      {
+        "name": "Secretchina.com",
+        "url": "https://www.secretchina.com/news/gb/2026/12/01/1108246.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-6324d1ce",
+    "status": "published",
+    "translationOf": "malware-in-fake-short-drama-apps-exploits-accessibility-permissions-to-steal-ban-6324d1ce",
+    "publishedAt": "2026-12-01T10:54:38.000Z",
+    "fetchedAt": "2026-12-03T10:21:55.550Z",
+    "body": "台灣警方發現犯罪集團利用偽冒短劇APP要求使用者開啟 Android「無障礙」權限，遠端操控手機、讀取與刪除 OTP 簡訊，導致銀行存款被盜。\n\n原文來源： [Secretchina.com](https://www.secretchina.com/news/gb/2026/12/01/1108246.html)"
   }
 ]
