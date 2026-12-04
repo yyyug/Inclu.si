@@ -4431,5 +4431,169 @@
     "publishedAt": "2026-12-03T01:25:30.000Z",
     "fetchedAt": "2026-12-04T09:14:57.329Z",
     "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/muse-spark-launches-in-uk-and-is-now-the-ai-answering-on-the-ray-ban-meta-glasses)"
+  },
+  {
+    "title": "紐約州完成近5000萬美元的州立公園無障礙改造",
+    "slug": "new-york-completes-nearly-50-million-in-accessibility-improvements-at-state-park-zh-5dcbc959",
+    "lang": "zh-TW",
+    "summary": "紐約州已完成約5000萬美元的州立公園無障礙升級，增設輪椅坡道、無障礙廁所、寬闊步道等設施，以消除障礙。",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "state parks",
+      "New York",
+      "infrastructure",
+      "budget"
+    ],
+    "sourceName": "WRGB",
+    "sourceUrl": "https://cbs6albany.com/news/local/new-york-completes-nearly-50-million-in-accessibility-improvements-at-state-parks-governor-hochul-capital-region-peerless-pool-kayak-saratoga-capital-region-mine-kill-grant-cottage-grafton-lakes-restrooms-ramps-pathways-campsites-cbs6-wrgb",
+    "relatedSources": [
+      {
+        "name": "WRGB",
+        "url": "https://cbs6albany.com/news/local/new-york-completes-nearly-50-million-in-accessibility-improvements-at-state-parks-governor-hochul-capital-region-peerless-pool-kayak-saratoga-capital-region-mine-kill-grant-cottage-grafton-lakes-restrooms-ramps-pathways-campsites-cbs6-wrgb"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-5dcbc959",
+    "status": "published",
+    "translationOf": "new-york-completes-nearly-50-million-in-accessibility-improvements-at-state-park-5dcbc959",
+    "publishedAt": "2026-12-03T19:35:02.000Z",
+    "fetchedAt": "2026-12-04T09:13:14.424Z",
+    "body": "紐約州已完成約5000萬美元的州立公園無障礙升級，增設輪椅坡道、無障礙廁所、寬闊步道等設施，以消除障礙。\n\n原文來源： [WRGB](https://cbs6albany.com/news/local/new-york-completes-nearly-50-million-in-accessibility-improvements-at-state-parks-governor-hochul-capital-region-peerless-pool-kayak-saratoga-capital-region-mine-kill-grant-cottage-grafton-lakes-restrooms-ramps-pathways-campsites-cbs6-wrgb)"
+  },
+  {
+    "title": "哥森學院對藝術大樓進行無障礙評估",
+    "slug": "assessing-accessibility-of-the-art-building-goshen-college-zh-b4f120ce",
+    "lang": "zh-TW",
+    "summary": "哥森學院對藝術大樓進行了全面的無障礙審查，找出物理障礙並制定改善計畫，以提升殘障學生與訪客的使用便利性。",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "assessment",
+      "college",
+      "art building",
+      "disability"
+    ],
+    "sourceName": "Goshen College",
+    "sourceUrl": "https://record.goshen.edu/news/assessing-accessibility-of-the-art-building",
+    "relatedSources": [
+      {
+        "name": "Goshen College",
+        "url": "https://record.goshen.edu/news/assessing-accessibility-of-the-art-building"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-b4f120ce",
+    "status": "published",
+    "translationOf": "assessing-accessibility-of-the-art-building-goshen-college-b4f120ce",
+    "publishedAt": "2026-12-03T21:28:19.000Z",
+    "fetchedAt": "2026-12-04T09:13:14.432Z",
+    "body": "哥森學院對藝術大樓進行了全面的無障礙審查，找出物理障礙並制定改善計畫，以提升殘障學生與訪客的使用便利性。\n\n原文來源： [Goshen College](https://record.goshen.edu/news/assessing-accessibility-of-the-art-building)"
+  },
+  {
+    "title": "州政府投入5000萬美元改善州立公園無障礙設施",
+    "slug": "state-invests-50m-for-accessibility-improvements-in-state-parks-zh-a9d53d10",
+    "lang": "zh-TW",
+    "summary": "州政府撥款5000萬美元，用於提升州立公園的無障礙設施，包括輪椅友善步道、無障礙廁所與停車位等。",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "state parks",
+      "funding",
+      "infrastructure",
+      "barrier-free"
+    ],
+    "sourceName": "Sun Community News",
+    "sourceUrl": "https://suncommunitynews.com/news/129411/state-invests-50m-for-accessibility-improvements-in-state-parks",
+    "relatedSources": [
+      {
+        "name": "Sun Community News",
+        "url": "https://suncommunitynews.com/news/129411/state-invests-50m-for-accessibility-improvements-in-state-parks"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-a9d53d10",
+    "status": "published",
+    "translationOf": "state-invests-50m-for-accessibility-improvements-in-state-parks-a9d53d10",
+    "publishedAt": "2026-12-03T23:00:00.000Z",
+    "fetchedAt": "2026-12-04T09:13:14.438Z",
+    "body": "州政府撥款5000萬美元，用於提升州立公園的無障礙設施，包括輪椅友善步道、無障礙廁所與停車位等。\n\n原文來源： [Sun Community News](https://suncommunitynews.com/news/129411/state-invests-50m-for-accessibility-improvements-in-state-parks)"
+  },
+  {
+    "title": "被困：英格蘭日益嚴重的殘障人士被困在家中危機",
+    "slug": "locked-in-englands-growing-crisis-of-disabled-people-trapped-at-home-zh-bd65e33d",
+    "lang": "zh-TW",
+    "summary": "南倫敦一棟公寓的升降機故障，使輪椅使用者Pete Donnelly被迫滯留在二樓，凸顯英格蘭住房危機中升降機失靈與輪椅通道不足，導致殘障居民行動受限、社交受阻，甚至無法就醫。",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "lift failure",
+      "housing crisis",
+      "accessibility",
+      "England"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-bd65e33d",
+    "status": "published",
+    "translationOf": "locked-in-englands-growing-crisis-of-disabled-people-trapped-at-home-bd65e33d",
+    "publishedAt": "2026-12-04T06:00:37.000Z",
+    "fetchedAt": "2026-12-04T09:16:17.906Z",
+    "body": "南倫敦一棟公寓的升降機故障，使輪椅使用者Pete Donnelly被迫滯留在二樓，凸顯英格蘭住房危機中升降機失靈與輪椅通道不足，導致殘障居民行動受限、社交受阻，甚至無法就醫。\n\n原文來源： [Unknown source](https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "will-pip-reforms-allow-disabled-people-a-social-life-letter-zh-cac9e94e",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/society/2026/dec/03/will-pip-reforms-allow-disabled-people-a-social-life",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/society/2026/dec/03/will-pip-reforms-allow-disabled-people-a-social-life"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-cac9e94e",
+    "status": "draft",
+    "translationOf": "will-pip-reforms-allow-disabled-people-a-social-life-letter-cac9e94e",
+    "publishedAt": "2026-12-03T17:30:03.000Z",
+    "fetchedAt": "2026-12-04T09:16:17.913Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [Unknown source](https://www.theguardian.com/society/2026/dec/03/will-pip-reforms-allow-disabled-people-a-social-life)"
   }
 ]
