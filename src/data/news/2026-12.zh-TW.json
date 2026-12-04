@@ -4595,5 +4595,2109 @@
     "publishedAt": "2026-12-03T17:30:03.000Z",
     "fetchedAt": "2026-12-04T09:16:17.913Z",
     "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [Unknown source](https://www.theguardian.com/society/2026/dec/03/will-pip-reforms-allow-disabled-people-a-social-life)"
+  },
+  {
+    "title": "Téléthon 大使 Marie Roussel 分享脊髓性肌萎缩症治疗后体验",
+    "slug": "telethon-ambassador-marie-roussel-shares-experience-after-treatment-for-spinal-m-zh-124a76cb",
+    "lang": "zh-TW",
+    "summary": "在七年前首次接受针对脊髓性肌萎缩症注射治疗后，2026 年 Téléthon 活动大使 Marie Roussel 分享了治疗如何改变了她的生活，特别是她对于错过复健课程态度的转变。",
+    "category": "case-studies",
+    "tags": [
+      "spinal-muscular-atrophy",
+      "treatment",
+      "télethon",
+      "health"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-telethon-marie-roussel-ce-que-le-traitement-a-change-40103.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-telethon-marie-roussel-ce-que-le-traitement-a-change-40103.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-124a76cb",
+    "status": "published",
+    "translationOf": "telethon-ambassador-marie-roussel-shares-experience-after-treatment-for-spinal-m-124a76cb",
+    "publishedAt": "2026-12-04T07:00:27.000Z",
+    "fetchedAt": "2026-12-04T09:49:22.740Z",
+    "body": "在七年前首次接受针对脊髓性肌萎缩症注射治疗后，2026 年 Téléthon 活动大使 Marie Roussel 分享了治疗如何改变了她的生活，特别是她对于错过复健课程态度的转变。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-telethon-marie-roussel-ce-que-le-traitement-a-change-40103.php)"
+  },
+  {
+    "title": "公共音视频媒体促进残障人士的融入与代表权",
+    "slug": "public-audiovisual-media-promotes-inclusion-and-representation-of-people-with-di-zh-d6e22deb",
+    "lang": "zh-TW",
+    "summary": "《世界报》的一篇文章指出，公共音视频服务在促进残障人士融入与代表权方面的成果符合共和国的承诺，强调没有一个人被限定在特定的框框或类型中。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "media-representation",
+      "inclusion",
+      "public-broadcasting",
+      "social-visibility"
+    ],
+    "sourceName": "lemonde.fr",
+    "sourceUrl": "https://www.lemonde.fr/idees/article/2026/12/03/l-audiovisuel-public-ne-cantonne-personne-a-une-case-a-un-genre-a-un-exercice-impose_6817910_3232.html",
+    "relatedSources": [
+      {
+        "name": "lemonde.fr",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-audiovisuel-public-ne-cantonne-personne-a-une-case-a-un-genre-a-un-exercice-impose_6817910_3232.html"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.lemonde.fr/handicap/rss_full.xml",
+    "ingestProvider": "lemonde.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-d6e22deb",
+    "status": "published",
+    "translationOf": "public-audiovisual-media-promotes-inclusion-and-representation-of-people-with-di-d6e22deb",
+    "publishedAt": "2026-12-03T16:00:30.000Z",
+    "fetchedAt": "2026-12-04T09:49:22.746Z",
+    "body": "《世界报》的一篇文章指出，公共音视频服务在促进残障人士融入与代表权方面的成果符合共和国的承诺，强调没有一个人被限定在特定的框框或类型中。\n\n原文來源： [lemonde.fr](https://www.lemonde.fr/idees/article/2026/12/03/l-audiovisuel-public-ne-cantonne-personne-a-une-case-a-un-genre-a-un-exercice-impose_6817910_3232.html)"
+  },
+  {
+    "title": "八個專案促進身心障礙學生就業",
+    "slug": "eight-projects-to-facilitate-employment-access-for-students-with-disabilities-zh-c34190fd",
+    "lang": "zh-TW",
+    "summary": "法國就業與殘障機構（Agefiph）宣布八個旨在改善身心障礙學生就業機會與可及性的專案。",
+    "category": "laws-rights",
+    "tags": [
+      "employment",
+      "students",
+      "agefiph",
+      "accessibility"
+    ],
+    "sourceName": "agefiph.fr",
+    "sourceUrl": "https://www.agefiph.fr/espace-presse/tous-les-documents-presse/huit-projets-pour-faciliter-lacces-lemploi-des-etudiants-en",
+    "relatedSources": [
+      {
+        "name": "agefiph.fr",
+        "url": "https://www.agefiph.fr/espace-presse/tous-les-documents-presse/huit-projets-pour-faciliter-lacces-lemploi-des-etudiants-en"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.agefiph.fr/rss.xml",
+    "ingestProvider": "agefiph.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-c34190fd",
+    "status": "published",
+    "translationOf": "eight-projects-to-facilitate-employment-access-for-students-with-disabilities-c34190fd",
+    "publishedAt": "2026-12-03T14:01:55.000Z",
+    "fetchedAt": "2026-12-04T09:49:22.750Z",
+    "body": "法國就業與殘障機構（Agefiph）宣布八個旨在改善身心障礙學生就業機會與可及性的專案。\n\n原文來源： [agefiph.fr](https://www.agefiph.fr/espace-presse/tous-les-documents-presse/huit-projets-pour-faciliter-lacces-lemploi-des-etudiants-en)"
+  },
+  {
+    "title": "Fundación A LA PAR基金會：逾1.2萬名企業志工參與與智力障礙人士的融合活動",
+    "slug": "fundacion-a-la-par-reports-over-12000-corporate-volunteers-participating-in-incl-zh-8457ac55",
+    "lang": "zh-TW",
+    "summary": "Fundación A LA PAR基金會宣布，2026年有來自115家企業的逾12,000名志工參與企業志工日，透過運動與工作坊促進專業人士與智力障礙人士的互動。該倡議旨在促進社會融合、提高對智力障礙的認知，並強化企業社會責任，參與者對活動評價極高。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "intellectual-disability",
+      "corporate-volunteering",
+      "inclusion",
+      "fundación-a-la-par",
+      "social-awareness"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/mas-de-12000-personas-participan-en-las-jornadas-de-voluntariado-corporativo-de-fundacion",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/mas-de-12000-personas-participan-en-las-jornadas-de-voluntariado-corporativo-de-fundacion"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-8457ac55",
+    "status": "published",
+    "translationOf": "fundacion-a-la-par-reports-over-12000-corporate-volunteers-participating-in-incl-8457ac55",
+    "publishedAt": "2026-12-04T08:42:06.000Z",
+    "fetchedAt": "2026-12-04T09:49:28.032Z",
+    "body": "Fundación A LA PAR基金會宣布，2026年有來自115家企業的逾12,000名志工參與企業志工日，透過運動與工作坊促進專業人士與智力障礙人士的互動。該倡議旨在促進社會融合、提高對智力障礙的認知，並強化企業社會責任，參與者對活動評價極高。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/mas-de-12000-personas-participan-en-las-jornadas-de-voluntariado-corporativo-de-fundacion)"
+  },
+  {
+    "title": "埃及曼蘇拉省舉辦「堅定意志」活動慶祝世界殘障人士日",
+    "slug": "mansoura-governorate-holds-iron-will-event-to-celebrate-the-international-day-of-zh-de579ff4",
+    "lang": "zh-TW",
+    "summary": "埃及曼蘇拉省在12月3日世界殘障人士日當天，於省政府大劇院舉辦「堅定意志」文化藝術活動。該活動由關注殘障人士權利的當地協會支持，旨在透過藝術與文化表達彰顯殘障人士的能力。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability-rights",
+      "international-day-of-persons-with-disabilities",
+      "mansoura",
+      "egypt",
+      "cultural-event"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70693",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70693"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-de579ff4",
+    "status": "published",
+    "translationOf": "mansoura-governorate-holds-iron-will-event-to-celebrate-the-international-day-of-de579ff4",
+    "publishedAt": "2026-12-03T19:23:08.000Z",
+    "fetchedAt": "2026-12-04T09:49:28.037Z",
+    "body": "埃及曼蘇拉省在12月3日世界殘障人士日當天，於省政府大劇院舉辦「堅定意志」文化藝術活動。該活動由關注殘障人士權利的當地協會支持，旨在透過藝術與文化表達彰顯殘障人士的能力。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70693)"
+  },
+  {
+    "title": "「您的善舉通道」基金會在世界殘障日分發1,200萬埃及鎊輔助器具",
+    "slug": "your-gateway-to-goodness-foundation-distributes-12-million-egp-in-assistive-devi-zh-413a7ffa",
+    "lang": "zh-TW",
+    "summary": "在世界殘障人士日，「您的善舉通道」（Bawwatok Lil Khair）基金會在貝尼蘇飛夫啟動慈善車隊，分發輪椅與假肢等輔助器具。該組織過去一年已承諾投入1,200萬埃及鎊支持兒童與成人殘障人士，並擴大服務範圍至加薩受益者。",
+    "category": "assistive-tech",
+    "tags": [
+      "assistive-technology",
+      "wheelchairs",
+      "prosthetics",
+      "charity",
+      "international-day-of-persons-with-disabilities",
+      "gaza"
+    ],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%81%d9%8a-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%84%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%81%d9%8a-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%84%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-413a7ffa",
+    "status": "published",
+    "translationOf": "your-gateway-to-goodness-foundation-distributes-12-million-egp-in-assistive-devi-413a7ffa",
+    "publishedAt": "2026-12-03T15:29:19.000Z",
+    "fetchedAt": "2026-12-04T09:49:28.041Z",
+    "body": "在世界殘障人士日，「您的善舉通道」（Bawwatok Lil Khair）基金會在貝尼蘇飛夫啟動慈善車隊，分發輪椅與假肢等輔助器具。該組織過去一年已承諾投入1,200萬埃及鎊支持兒童與成人殘障人士，並擴大服務範圍至加薩受益者。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%81%d9%8a-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%84%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83)"
+  },
+  {
+    "title": "“为他们”协会在塔布克市结束第八届残障人士家庭年度会议",
+    "slug": "for-them-association-concludes-8th-annual-meeting-for-families-of-persons-with-d-zh-fd0abed7",
+    "lang": "zh-TW",
+    "summary": "“为他们”协会在沙特阿拉伯塔布克市结束了第八届残障人士家庭年度会议。该活动旨在支持家庭并促进残障人士的包容性倡议。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "families",
+      "association",
+      "meetings",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.spa.gov.sa/fa/N2742563",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.spa.gov.sa/fa/N2742563"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-fd0abed7",
+    "status": "published",
+    "translationOf": "for-them-association-concludes-8th-annual-meeting-for-families-of-persons-with-d-fd0abed7",
+    "publishedAt": "2026-12-03T17:07:01.000Z",
+    "fetchedAt": "2026-12-04T09:49:35.487Z",
+    "body": "“为他们”协会在沙特阿拉伯塔布克市结束了第八届残障人士家庭年度会议。该活动旨在支持家庭并促进残障人士的包容性倡议。\n\n原文來源： [news.google.com](https://www.spa.gov.sa/fa/N2742563)"
+  },
+  {
+    "title": "阿拉伯联盟计划启动倡议以促进残障人士有尊严的生活",
+    "slug": "arab-league-plans-initiatives-to-promote-dignified-life-for-persons-with-disabil-zh-5f2da887",
+    "lang": "zh-TW",
+    "summary": "阿拉伯联盟宣布计划启动旨在提高残障人士生活质量和尊严的倡议。它呼吁切实履行现有承诺，以确保各成员国的平等权利和无障碍访问。",
+    "category": "laws-rights",
+    "tags": [
+      "Arab League",
+      "policy",
+      "rights",
+      "quality of life"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wam.ae/ar/article/c3kdkbq-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wam.ae/ar/article/c3kdkbq-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5f2da887",
+    "status": "published",
+    "translationOf": "arab-league-plans-initiatives-to-promote-dignified-life-for-persons-with-disabil-5f2da887",
+    "publishedAt": "2026-12-03T13:23:42.000Z",
+    "fetchedAt": "2026-12-04T09:49:35.493Z",
+    "body": "阿拉伯联盟宣布计划启动旨在提高残障人士生活质量和尊严的倡议。它呼吁切实履行现有承诺，以确保各成员国的平等权利和无障碍访问。\n\n原文來源： [news.google.com](https://www.wam.ae/ar/article/c3kdkbq-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9)"
+  },
+  {
+    "title": "阿布扎比警察通过社区倡议加强残障人士融入",
+    "slug": "abu-dhabi-police-enhance-inclusion-of-persons-with-disabilities-through-communit-zh-495a7ed9",
+    "lang": "zh-TW",
+    "summary": "阿布扎比警察启动了一项社区倡议，以加强残障人士的社会融入和包容，恰逢国际残障人士日。该项目旨在促进社会凝聚力并提高对无障碍需求的认识。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "Abu Dhabi Police",
+      "integration",
+      "community",
+      "awareness"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wam.ae/ar/article/c3kdkni-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%A8%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%8A%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wam.ae/ar/article/c3kdkni-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%A8%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%8A%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-495a7ed9",
+    "status": "published",
+    "translationOf": "abu-dhabi-police-enhance-inclusion-of-persons-with-disabilities-through-communit-495a7ed9",
+    "publishedAt": "2026-12-03T17:20:15.000Z",
+    "fetchedAt": "2026-12-04T09:49:35.499Z",
+    "body": "阿布扎比警察启动了一项社区倡议，以加强残障人士的社会融入和包容，恰逢国际残障人士日。该项目旨在促进社会凝聚力并提高对无障碍需求的认识。\n\n原文來源： [news.google.com](https://www.wam.ae/ar/article/c3kdkni-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%A8%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%8A%D8%A9)"
+  },
+  {
+    "title": "沙特道路法規強化殘疾人士通用無障礙",
+    "slug": "saudi-roads-code-enhances-universal-accessibility-for-people-with-disabilities-zh-0b8686ed",
+    "lang": "zh-TW",
+    "summary": "沙特阿拉伯道路法規正在更新，以加強針對殘障人士的通用無障礙標準與基礎設施容納措施。",
+    "category": "physical-design",
+    "tags": [
+      "Saudi Arabia",
+      "Roads Code",
+      "Accessibility",
+      "Infrastructure"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-777792",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-777792"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0b8686ed",
+    "status": "published",
+    "translationOf": "saudi-roads-code-enhances-universal-accessibility-for-people-with-disabilities-0b8686ed",
+    "publishedAt": "2026-12-03T21:17:54.000Z",
+    "fetchedAt": "2026-12-04T09:49:37.484Z",
+    "body": "沙特阿拉伯道路法規正在更新，以加強針對殘障人士的通用無障礙標準與基礎設施容納措施。\n\n原文來源： [news.google.com](https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-777792)"
+  },
+  {
+    "title": "2027年法國總統競選中殘障議題的代表性",
+    "slug": "disability-representation-in-the-2027-french-presidential-campaign-zh-46573dbd",
+    "lang": "zh-TW",
+    "summary": "分析殘障議題如何納入即將到來的2027年法國總統選舉政治話語中，指出儘管倡議團體正在推動包容性，但該議題在主要政治討論中的存在感仍然有限。",
+    "category": "laws-rights",
+    "tags": [
+      "France",
+      "Presidential Election",
+      "Disability Rights",
+      "Political Campaign"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-2027-quelle-place-pour-le-handicap-dans-la-campagne-40105.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-2027-quelle-place-pour-le-handicap-dans-la-campagne-40105.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-46573dbd",
+    "status": "published",
+    "translationOf": "disability-representation-in-the-2027-french-presidential-campaign-46573dbd",
+    "publishedAt": "2026-12-03T17:51:02.000Z",
+    "fetchedAt": "2026-12-04T09:49:38.093Z",
+    "body": "分析殘障議題如何納入即將到來的2027年法國總統選舉政治話語中，指出儘管倡議團體正在推動包容性，但該議題在主要政治討論中的存在感仍然有限。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-2027-quelle-place-pour-le-handicap-dans-la-campagne-40105.php)"
+  },
+  {
+    "title": "Sanrio 娱乐公司高管访问 ONCE 基金会，展示面向残障人士的数位技能培训",
+    "slug": "sanrio-entertainment-visits-once-foundation-to-showcase-digital-skills-training--zh-3ef26b0f",
+    "lang": "zh-TW",
+    "summary": "Hello Kitty 创作者 Sanrio 娱乐公司的高管前往马德里参观 ONCE 基金会，了解专为残障人士设计的数位培训项目「Por Talento Digital」。此次访问展示了包括 AI 行人安全、辅助机器人在内的无障碍科技创新，以及旨在提升就业能力的程式设计与网路安全等专项课程。",
+    "category": "digital-a11y",
+    "tags": [
+      "digital skills",
+      "employment",
+      "ONCE Foundation",
+      "accessibility",
+      "training"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/directivas-del-grupo-creador-de-hello-kitty-visitan-fundacion-once-y-el-centro-de-formacion",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/directivas-del-grupo-creador-de-hello-kitty-visitan-fundacion-once-y-el-centro-de-formacion"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-3ef26b0f",
+    "status": "published",
+    "translationOf": "sanrio-entertainment-visits-once-foundation-to-showcase-digital-skills-training--3ef26b0f",
+    "publishedAt": "2026-12-03T13:15:25.000Z",
+    "fetchedAt": "2026-12-04T09:49:42.352Z",
+    "body": "Hello Kitty 创作者 Sanrio 娱乐公司的高管前往马德里参观 ONCE 基金会，了解专为残障人士设计的数位培训项目「Por Talento Digital」。此次访问展示了包括 AI 行人安全、辅助机器人在内的无障碍科技创新，以及旨在提升就业能力的程式设计与网路安全等专项课程。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/directivas-del-grupo-creador-de-hello-kitty-visitan-fundacion-once-y-el-centro-de-formacion)"
+  },
+  {
+    "title": "也門阿爾穆凱拉舉辦女子輪椅籃球表演賽，慶祝國際殘障人士日",
+    "slug": "womens-wheelchair-basketball-exhibition-game-marks-international-day-of-persons--zh-2129f668",
+    "lang": "zh-TW",
+    "summary": "在葉門阿爾穆凱拉，為紀念國際殘障人士日，當地在沙阿哈德拉毛特俱樂部舉辦了女子輪椅籃球表演賽。該活動在地區當局贊助下舉行，旨在推廣融合精神並慶祝女性殘障人士在運動領域的成就。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "sports",
+      "inclusion",
+      "wheelchair basketball",
+      "Yemen",
+      "awareness"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70686",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70686"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-2129f668",
+    "status": "published",
+    "translationOf": "womens-wheelchair-basketball-exhibition-game-marks-international-day-of-persons--2129f668",
+    "publishedAt": "2026-12-03T17:35:43.000Z",
+    "fetchedAt": "2026-12-04T09:49:42.358Z",
+    "body": "在葉門阿爾穆凱拉，為紀念國際殘障人士日，當地在沙阿哈德拉毛特俱樂部舉辦了女子輪椅籃球表演賽。該活動在地區當局贊助下舉行，旨在推廣融合精神並慶祝女性殘障人士在運動領域的成就。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70686)"
+  },
+  {
+    "title": "才華勝出：DW 報導展示埃及殘障人士以才藝贏得觀眾",
+    "slug": "talent-triumphs-persons-with-disabilities-captivate-egyptian-audience-in-dw-feat-zh-a844c3a4",
+    "lang": "zh-TW",
+    "summary": "德國之聲（DW）的一則報導重點關注殘障人士如何運用才華贏得埃及觀眾，展示成功故事並打破社會刻板印象。報導聚焦於殘障藝術家與表演者的人生勝利，強調才華可以超越身體限制的障礙。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "media",
+      "Egypt",
+      "art",
+      "talent",
+      "stereotypes"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.dw.com/ar/%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%AA%D8%B5%D9%81%D9%8A%D9%82-%D9%84%D8%A7-%D8%A7%D9%84%D8%B4%D9%81%D9%82%D8%A9-%D9%83%D9%88%D8%B1%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9/a-80127051",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.dw.com/ar/%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%AA%D8%B5%D9%81%D9%8A%D9%82-%D9%84%D8%A7-%D8%A7%D9%84%D8%B4%D9%81%D9%82%D8%A9-%D9%83%D9%88%D8%B1%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9/a-80127051"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-a844c3a4",
+    "status": "published",
+    "translationOf": "talent-triumphs-persons-with-disabilities-captivate-egyptian-audience-in-dw-feat-a844c3a4",
+    "publishedAt": "2026-12-03T17:11:04.000Z",
+    "fetchedAt": "2026-12-04T09:49:42.364Z",
+    "body": "德國之聲（DW）的一則報導重點關注殘障人士如何運用才華贏得埃及觀眾，展示成功故事並打破社會刻板印象。報導聚焦於殘障藝術家與表演者的人生勝利，強調才華可以超越身體限制的障礙。\n\n原文來源： [news.google.com](https://www.dw.com/ar/%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%AA%D8%B5%D9%81%D9%8A%D9%82-%D9%84%D8%A7-%D8%A7%D9%84%D8%B4%D9%81%D9%82%D8%A9-%D9%83%D9%88%D8%B1%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9/a-80127051)"
+  },
+  {
+    "title": "從人行道到手機螢幕：障礙者需求如何改變我們的日常工具",
+    "slug": "from-the-sidewalk-to-your-phone-how-disability-needs-have-changed-daily-tools-zh-adea5525",
+    "lang": "zh-TW",
+    "summary": "本文探討障礙人士的需求如何推動日常工具與科技的創新，範圍涵蓋從城市基礎設施到智慧型手機的無障礙功能。",
+    "category": "assistive-tech",
+    "tags": [
+      "accessibility",
+      "design",
+      "innovation",
+      "everyday-tools"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aljazeera.net/lifestyle/2026/12/3/%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%B5%D9%8A%D9%81-%D8%A5%D9%84%D9%89-%D8%B4%D8%A7%D8%B4%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%83-%D9%83%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1%D8%AA",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aljazeera.net/lifestyle/2026/12/3/%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%B5%D9%8A%D9%81-%D8%A5%D9%84%D9%89-%D8%B4%D8%A7%D8%B4%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%83-%D9%83%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1%D8%AA"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-adea5525",
+    "status": "published",
+    "translationOf": "from-the-sidewalk-to-your-phone-how-disability-needs-have-changed-daily-tools-adea5525",
+    "publishedAt": "2026-12-03T20:29:51.000Z",
+    "fetchedAt": "2026-12-04T09:49:45.198Z",
+    "body": "本文探討障礙人士的需求如何推動日常工具與科技的創新，範圍涵蓋從城市基礎設施到智慧型手機的無障礙功能。\n\n原文來源： [news.google.com](https://www.aljazeera.net/lifestyle/2026/12/3/%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%B5%D9%8A%D9%81-%D8%A5%D9%84%D9%89-%D8%B4%D8%A7%D8%B4%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%83-%D9%83%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1%D8%AA)"
+  },
+  {
+    "title": "SALIC 實施障礙人士通行費免稅自動續期",
+    "slug": "salic-implements-automatic-renewal-of-toll-exemptions-for-people-with-disabiliti-zh-2a4ae61a",
+    "lang": "zh-TW",
+    "summary": "交通管理公司 SALIC 已採用障礙人士通行費免稅的自動續期系統，簡化了該群體的行政程序。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "exemption",
+      "transportation",
+      "automatic-renewal"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710187/-%D8%B3%D8%A7%D9%84%D9%83--%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710187/-%D8%B3%D8%A7%D9%84%D9%83--%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-2a4ae61a",
+    "status": "published",
+    "translationOf": "salic-implements-automatic-renewal-of-toll-exemptions-for-people-with-disabiliti-2a4ae61a",
+    "publishedAt": "2026-12-03T21:41:41.000Z",
+    "fetchedAt": "2026-12-04T09:49:45.204Z",
+    "body": "交通管理公司 SALIC 已採用障礙人士通行費免稅的自動續期系統，簡化了該群體的行政程序。\n\n原文來源： [news.google.com](https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710187/-%D8%B3%D8%A7%D9%84%D9%83--%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A-%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85)"
+  },
+  {
+    "title": "沙特阿拉伯道路法規強化障礙人士的包容性通路",
+    "slug": "saudi-road-code-enhances-inclusive-access-for-people-with-disabilities-zh-d57dab44",
+    "lang": "zh-TW",
+    "summary": "更新後的沙特道路法規旨在強化道路基礎設施與交通法規中針對障礙人士的包容性通路與安全性。",
+    "category": "physical-design",
+    "tags": [
+      "road-safety",
+      "infrastructure",
+      "regulation",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://t.co/NmIRKqsFnK",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://t.co/NmIRKqsFnK"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-d57dab44",
+    "status": "published",
+    "translationOf": "saudi-road-code-enhances-inclusive-access-for-people-with-disabilities-d57dab44",
+    "publishedAt": "2026-12-03T21:17:00.000Z",
+    "fetchedAt": "2026-12-04T09:49:45.210Z",
+    "body": "更新後的沙特道路法規旨在強化道路基礎設施與交通法規中針對障礙人士的包容性通路與安全性。\n\n原文來源： [news.google.com](https://t.co/NmIRKqsFnK)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "juegaterapia-lanza-dos-nuevos-baby-pelones-para-que-los-ninos-los-personalicen-y-zh-58e25001",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/juegaterapia-lanza-dos-nuevos-baby-pelones-para-que-los-ninos-los-personalicen-y-disenen",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/juegaterapia-lanza-dos-nuevos-baby-pelones-para-que-los-ninos-los-personalicen-y-disenen"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-58e25001",
+    "status": "draft",
+    "translationOf": "juegaterapia-lanza-dos-nuevos-baby-pelones-para-que-los-ninos-los-personalicen-y-58e25001",
+    "publishedAt": "2026-12-03T13:09:24.000Z",
+    "fetchedAt": "2026-12-04T09:49:56.174Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/juegaterapia-lanza-dos-nuevos-baby-pelones-para-que-los-ninos-los-personalicen-y-disenen)"
+  },
+  {
+    "title": "盲人穆娜·賽夫·賽義德尋求證明其實力的機會",
+    "slug": "blind-woman-mona-saif-saeed-seeks-opportunity-to-prove-her-capabilities-zh-4ce01471",
+    "lang": "zh-TW",
+    "summary": "在國際殘疾人士日，也門亞丁的盲人穆娜·賽夫·賽義德的故事備受關注。儘管面臨挑戰，她仍堅定了地致力於服務社會並運用自身的技能與經驗。該文章彰顯了視障人士堅韌不拔的意志力與克服困難的能力。",
+    "category": "case-studies",
+    "tags": [
+      "visual impairment",
+      "blind",
+      "yemen",
+      "international day of persons with disabilities",
+      "resilience"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70677",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70677"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-4ce01471",
+    "status": "published",
+    "translationOf": "blind-woman-mona-saif-saeed-seeks-opportunity-to-prove-her-capabilities-4ce01471",
+    "publishedAt": "2026-12-03T16:08:32.000Z",
+    "fetchedAt": "2026-12-04T09:49:56.180Z",
+    "body": "在國際殘疾人士日，也門亞丁的盲人穆娜·賽夫·賽義德的故事備受關注。儘管面臨挑戰，她仍堅定了地致力於服務社會並運用自身的技能與經驗。該文章彰顯了視障人士堅韌不拔的意志力與克服困難的能力。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70677)"
+  },
+  {
+    "title": "加薩衝突致五萬人民身體殘疾，封鎖阻礙康復",
+    "slug": "gaza-conflict-leaves-50000-with-disabilities-as-blockade-hinders-rehabilitation-zh-e09d17c6",
+    "lang": "zh-TW",
+    "summary": "文章報導加薩地區約有五萬人因衝突而成為殘疾人士，而持續的封鎖嚴重限制了必要的康復服務和醫療照護的獲取。",
+    "category": "laws-rights",
+    "tags": [
+      "gaza",
+      "war-disabilities",
+      "rehabilitation",
+      "blockade",
+      "human-rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alquds.co.uk/%D9%88%D8%AC%D9%87-%D9%82%D8%A8%D9%8A%D8%AD-%D9%84%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-50-%D8%A3%D9%84%D9%81-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%AD",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alquds.co.uk/%D9%88%D8%AC%D9%87-%D9%82%D8%A8%D9%8A%D8%AD-%D9%84%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-50-%D8%A3%D9%84%D9%81-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%AD"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e09d17c6",
+    "status": "published",
+    "translationOf": "gaza-conflict-leaves-50000-with-disabilities-as-blockade-hinders-rehabilitation-e09d17c6",
+    "publishedAt": "2026-12-03T06:10:25.000Z",
+    "fetchedAt": "2026-12-04T09:50:00.075Z",
+    "body": "文章報導加薩地區約有五萬人因衝突而成為殘疾人士，而持續的封鎖嚴重限制了必要的康復服務和醫療照護的獲取。\n\n原文來源： [news.google.com](https://www.alquds.co.uk/%D9%88%D8%AC%D9%87-%D9%82%D8%A8%D9%8A%D8%AD-%D9%84%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-50-%D8%A3%D9%84%D9%81-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%AD)"
+  },
+  {
+    "title": "國際殘障日：融合挑戰需從宣告權利轉向實際落實",
+    "slug": "world-day-of-persons-with-disabilities-integration-challenges-require-moving-fro-zh-54c304c0",
+    "lang": "zh-TW",
+    "summary": "在國際殘障日之際，文章指出社會融合的主要挑戰在於從僅承認殘障人士的權利，轉向實際執行包容性政策和配套措施。",
+    "category": "laws-rights",
+    "tags": [
+      "world-day",
+      "inclusion",
+      "rights-implementation",
+      "integration",
+      "policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.fananews.com/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.fananews.com/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-54c304c0",
+    "status": "published",
+    "translationOf": "world-day-of-persons-with-disabilities-integration-challenges-require-moving-fro-54c304c0",
+    "publishedAt": "2026-12-03T17:10:58.000Z",
+    "fetchedAt": "2026-12-04T09:50:00.081Z",
+    "body": "在國際殘障日之際，文章指出社會融合的主要挑戰在於從僅承認殘障人士的權利，轉向實際執行包容性政策和配套措施。\n\n原文來源： [news.google.com](https://www.fananews.com/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF)"
+  },
+  {
+    "title": "2,121名學生錄取「扎伊德殘障人士中心」2026-2027學年",
+    "slug": "2121-students-enrolled-in-zayed-centers-for-persons-with-disabilities-for-2026-2-zh-a6540690",
+    "lang": "zh-TW",
+    "summary": "文章報導2,121名學生已註冊參加阿布達比扎伊德中心，該中心是阿聯酋專門服務於各類殘障學生的專門機構，學年为2026-2027年。",
+    "category": "general",
+    "tags": [
+      "uae",
+      "education",
+      "inclusive-education",
+      "zayed-centers",
+      "enrollment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.emaratalyoum.com/hotline/initiatives/RBWILTMVUJKANIR2AXK2R7SNOE",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.emaratalyoum.com/hotline/initiatives/RBWILTMVUJKANIR2AXK2R7SNOE"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-a6540690",
+    "status": "published",
+    "translationOf": "2121-students-enrolled-in-zayed-centers-for-persons-with-disabilities-for-2026-2-a6540690",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:00.087Z",
+    "body": "文章報導2,121名學生已註冊參加阿布達比扎伊德中心，該中心是阿聯酋專門服務於各類殘障學生的專門機構，學年为2026-2027年。\n\n原文來源： [news.google.com](https://www.emaratalyoum.com/hotline/initiatives/RBWILTMVUJKANIR2AXK2R7SNOE)"
+  },
+  {
+    "title": "專家：王國在残障人士賦權立法與法律領域取得重大進展",
+    "slug": "expert-kingdom-makes-significant-legislative-progress-in-disability-empowerment-zh-ad09c0fb",
+    "lang": "zh-TW",
+    "summary": "專家表示，沙烏地阿拉伯王國在賦權殘障人士的立法與法律方面取得了重要的里程標，突顯了該國在制定支持殘障人士權利與融合的法律方面所取得的進步。",
+    "category": "laws-rights",
+    "tags": [
+      "Saudi Arabia",
+      "disability legislation",
+      "legal empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://ajel.sa/local/ofvfhomwj",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://ajel.sa/local/ofvfhomwj"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-ad09c0fb",
+    "status": "published",
+    "translationOf": "expert-kingdom-makes-significant-legislative-progress-in-disability-empowerment-ad09c0fb",
+    "publishedAt": "2026-12-03T19:13:44.000Z",
+    "fetchedAt": "2026-12-04T09:50:02.721Z",
+    "body": "專家表示，沙烏地阿拉伯王國在賦權殘障人士的立法與法律方面取得了重要的里程標，突顯了該國在制定支持殘障人士權利與融合的法律方面所取得的進步。\n\n原文來源： [news.google.com](https://ajel.sa/local/ofvfhomwj)"
+  },
+  {
+    "title": "安娜·佩萊斯呼籲歐洲議會提高身兼殘障女性政治領導力與代表性",
+    "slug": "ana-pelaez-calls-for-greater-political-leadership-and-representation-for-women-w-zh-aba9c010",
+    "lang": "zh-TW",
+    "summary": "歐洲殘障論壇秘書長安娜·佩萊斯敦促歐洲議會加強殘障女性的政治參與和領導力。她強調殘障女性在歐盟機構中的代表性嚴重不足，並提出保留席位、加強對殘障組織的機構支持等措施，以確保在決策過程中平等參與。",
+    "category": "laws-rights",
+    "tags": [
+      "European Parliament",
+      "women with disabilities",
+      "political representation",
+      "inclusion",
+      "leadership"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/ana-pelaez-pide-al-parlamento-europeo-mas-liderazgo-y-representacion-politica-para-las",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/ana-pelaez-pide-al-parlamento-europeo-mas-liderazgo-y-representacion-politica-para-las"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-aba9c010",
+    "status": "published",
+    "translationOf": "ana-pelaez-calls-for-greater-political-leadership-and-representation-for-women-w-aba9c010",
+    "publishedAt": "2026-12-03T12:58:35.000Z",
+    "fetchedAt": "2026-12-04T09:50:02.726Z",
+    "body": "歐洲殘障論壇秘書長安娜·佩萊斯敦促歐洲議會加強殘障女性的政治參與和領導力。她強調殘障女性在歐盟機構中的代表性嚴重不足，並提出保留席位、加強對殘障組織的機構支持等措施，以確保在決策過程中平等參與。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/ana-pelaez-pide-al-parlamento-europeo-mas-liderazgo-y-representacion-politica-para-las)"
+  },
+  {
+    "title": "開羅教育局局長在世界無障礙日強調融合教育權利",
+    "slug": "cairo-education-director-emphasizes-inclusive-education-rights-on-world-disabili-zh-dcdcae15",
+    "lang": "zh-TW",
+    "summary": "開羅教育局局長指出，融合教育是所有學生的基本權利。他強調，身心障礙者擁有多樣化的才華，值得關注與照護，教育體系必須辨識其特定需求、提供適切的支援，並創造機會讓他們在各行領域中取得成功。",
+    "category": "laws-rights",
+    "tags": [
+      "inclusive education",
+      "world disability day",
+      "policy",
+      "egyt"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70674",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70674"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-dcdcae15",
+    "status": "published",
+    "translationOf": "cairo-education-director-emphasizes-inclusive-education-rights-on-world-disabili-dcdcae15",
+    "publishedAt": "2026-12-03T16:05:21.000Z",
+    "fetchedAt": "2026-12-04T09:50:07.168Z",
+    "body": "開羅教育局局長指出，融合教育是所有學生的基本權利。他強調，身心障礙者擁有多樣化的才華，值得關注與照護，教育體系必須辨識其特定需求、提供適切的支援，並創造機會讓他們在各行領域中取得成功。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70674)"
+  },
+  {
+    "title": "全球統計：六分之一的人口患有障礙",
+    "slug": "global-statistics-one-in-six-people-has-a-disability-zh-94ca20e6",
+    "lang": "zh-TW",
+    "summary": "全球數據顯示，世界上每六個人中就有一人遭受身心障礙的影響。這一統計數據突顯了全球人口中障礙的高發性。",
+    "category": "general",
+    "tags": [
+      "statistics",
+      "global disability",
+      "population"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alkhaleej.ae/2026-12-04/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D9%86-%D8%A8%D9%8A%D9%86-%D9%83%D9%84-6-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alkhaleej.ae/2026-12-04/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D9%86-%D8%A8%D9%8A%D9%86-%D9%83%D9%84-6-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-94ca20e6",
+    "status": "published",
+    "translationOf": "global-statistics-one-in-six-people-has-a-disability-94ca20e6",
+    "publishedAt": "2026-12-04T03:38:15.000Z",
+    "fetchedAt": "2026-12-04T09:50:07.175Z",
+    "body": "全球數據顯示，世界上每六個人中就有一人遭受身心障礙的影響。這一統計數據突顯了全球人口中障礙的高發性。\n\n原文來源： [news.google.com](https://www.alkhaleej.ae/2026-12-04/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D9%86-%D8%A8%D9%8A%D9%86-%D9%83%D9%84-6-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "中國推出四足機器人導盲犬協助視障人士",
+    "slug": "china-debuts-quadruped-robotic-guide-for-the-visually-impaired-zh-a8621f5a",
+    "lang": "zh-TW",
+    "summary": "中國推出了一款專門為視障人士設計的四足機器人導盲犬。此技術旨在提升低視力或全盲人士的行動能力和獨立性。",
+    "category": "assistive-tech",
+    "tags": [
+      "robotics",
+      "visual impairment",
+      "guide dog",
+      "china"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "http://arabic.news.cn/20261204/e4c7c401cc444b2491aa82ff18c36aca/c.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "http://arabic.news.cn/20261204/e4c7c401cc444b2491aa82ff18c36aca/c.html"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-a8621f5a",
+    "status": "published",
+    "translationOf": "china-debuts-quadruped-robotic-guide-for-the-visually-impaired-a8621f5a",
+    "publishedAt": "2026-12-04T05:40:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:07.182Z",
+    "body": "中國推出了一款專門為視障人士設計的四足機器人導盲犬。此技術旨在提升低視力或全盲人士的行動能力和獨立性。\n\n原文來源： [news.google.com](http://arabic.news.cn/20261204/e4c7c401cc444b2491aa82ff18c36aca/c.html)"
+  },
+  {
+    "title": "阿布扎比評估250個旅遊景點接待殘障人士的準備情況",
+    "slug": "abu-dhabi-assesses-readiness-of-250-tourist-sites-for-people-with-disabilities-zh-46352fb8",
+    "lang": "zh-TW",
+    "summary": "阿布扎比正在評估250個旅遊景點接待身心障礙人士的準備程度，以確保可及的基础設施與服務，促進包容性旅遊。",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "tourism",
+      "Abu Dhabi",
+      "physical-infrastructure"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8791477",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8791477"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-46352fb8",
+    "status": "published",
+    "translationOf": "abu-dhabi-assesses-readiness-of-250-tourist-sites-for-people-with-disabilities-46352fb8",
+    "publishedAt": "2026-12-03T21:49:21.000Z",
+    "fetchedAt": "2026-12-04T09:50:19.744Z",
+    "body": "阿布扎比正在評估250個旅遊景點接待身心障礙人士的準備程度，以確保可及的基础設施與服務，促進包容性旅遊。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8791477)"
+  },
+  {
+    "title": "吉達市啟動「 capable 5 」計劃以增強賦權與通用設計可及性",
+    "slug": "jeddah-launches-capable-5-initiative-to-enhance-empowerment-and-universal-access-zh-5c27dd29",
+    "lang": "zh-TW",
+    "summary": "吉達市市政廳啟動了「Capable 5」計劃，邀請15位演講者和23個機構參與，旨在促進殘障人士的賦權與通用可及性。",
+    "category": "laws-rights",
+    "tags": [
+      "Jeddah",
+      "inclusion",
+      "policy",
+      "accessibility"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.makkahnews.sa/5531296.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.makkahnews.sa/5531296.html"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5c27dd29",
+    "status": "published",
+    "translationOf": "jeddah-launches-capable-5-initiative-to-enhance-empowerment-and-universal-access-5c27dd29",
+    "publishedAt": "2026-12-03T13:12:16.000Z",
+    "fetchedAt": "2026-12-04T09:50:19.750Z",
+    "body": "吉達市市政廳啟動了「Capable 5」計劃，邀請15位演講者和23個機構參與，旨在促進殘障人士的賦權與通用可及性。\n\n原文來源： [news.google.com](https://www.makkahnews.sa/5531296.html)"
+  },
+  {
+    "title": "Integra基金會為身障人士創造6,700個工作機會",
+    "slug": "fundacion-integra-creates-6700-job-opportunities-for-people-with-disabilities-zh-6a0a4b14",
+    "lang": "zh-TW",
+    "summary": "在國際身心障礙者日，Integra基金會強調其25年來致力於為身障人士創造超過6,700個就業機會。該基金會指出，就業是促進自主與社會包容的關鍵工具，目前已完成超過11,000次職涯輔導訪談，並培訓了3,000多名學員。此舉涉及與85多家公司的合作，旨在建立包容性的勞動市場，證明專業整合有助於個人建立自信並實現獨立。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "employment",
+      "inclusion",
+      "autonomy",
+      "social-participation",
+      "fundacion-integra"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/fundacion-integra-impulsa-mas-de-6700-oportunidades-laborales-para-personas-con",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/fundacion-integra-impulsa-mas-de-6700-oportunidades-laborales-para-personas-con"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-6a0a4b14",
+    "status": "published",
+    "translationOf": "fundacion-integra-creates-6700-job-opportunities-for-people-with-disabilities-6a0a4b14",
+    "publishedAt": "2026-12-03T12:51:32.000Z",
+    "fetchedAt": "2026-12-04T09:50:24.873Z",
+    "body": "在國際身心障礙者日，Integra基金會強調其25年來致力於為身障人士創造超過6,700個就業機會。該基金會指出，就業是促進自主與社會包容的關鍵工具，目前已完成超過11,000次職涯輔導訪談，並培訓了3,000多名學員。此舉涉及與85多家公司的合作，旨在建立包容性的勞動市場，證明專業整合有助於個人建立自信並實現獨立。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/fundacion-integra-impulsa-mas-de-6700-oportunidades-laborales-para-personas-con)"
+  },
+  {
+    "title": "沙烏地自閉症家庭協會主席訪西，促進國際自閉症合作",
+    "slug": "saudi-autism-families-association-head-visits-spain-to-foster-international-auti-zh-b2b59f71",
+    "lang": "zh-TW",
+    "summary": "沙特阿拉伯自閉症家庭協會（ASDA）主席薩烏德·本·阿卜杜勒阿齊茲·本·法雷頓親王造訪西班牙自閉症聯合會（FUAP），以加強自閉症領域的國際合作。此次會晤旨在探索雙方機構之間的協作機會，並交流經驗，以改善對自閉症光譜障礙人士的支持體系。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "autism",
+      "international-cooperation",
+      "families",
+      "advocacy"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70671",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70671"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-b2b59f71",
+    "status": "published",
+    "translationOf": "saudi-autism-families-association-head-visits-spain-to-foster-international-auti-b2b59f71",
+    "publishedAt": "2026-12-03T16:02:32.000Z",
+    "fetchedAt": "2026-12-04T09:50:24.886Z",
+    "body": "沙特阿拉伯自閉症家庭協會（ASDA）主席薩烏德·本·阿卜杜勒阿齊茲·本·法雷頓親王造訪西班牙自閉症聯合會（FUAP），以加強自閉症領域的國際合作。此次會晤旨在探索雙方機構之間的協作機會，並交流經驗，以改善對自閉症光譜障礙人士的支持體系。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70671)"
+  },
+  {
+    "title": "加薩：58,000名身心障礙者面臨以色列製造的嚴峻處境",
+    "slug": "gaza-58000-people-with-disabilities-face-harsh-conditions-created-by-israeli-act-zh-e3869168",
+    "lang": "zh-TW",
+    "summary": "一份報告指出，加薩地區約58,000名身心障礙者正面臨由持續衝突及以色列軍事行動造成的嚴峻且殘酷的生存狀況。此情況凸顯了該族群的高度脆弱性，他們迫切需要特定的無障礙便利措施、醫療支持與保護，但在戰火纷飞的地區這些資源目前嚴重匱乏。",
+    "category": "laws-rights",
+    "tags": [
+      "conflict",
+      "vulnerability",
+      "human-rights",
+      "gaza",
+      "accessibility-crisis"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%BA%D8%B2%D8%A9-58-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9%D8%A7-%D9%82%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AE%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4146729",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%BA%D8%B2%D8%A9-58-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9%D8%A7-%D9%82%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AE%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4146729"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e3869168",
+    "status": "published",
+    "translationOf": "gaza-58000-people-with-disabilities-face-harsh-conditions-created-by-israeli-act-e3869168",
+    "publishedAt": "2026-12-03T12:51:07.000Z",
+    "fetchedAt": "2026-12-04T09:50:24.893Z",
+    "body": "一份報告指出，加薩地區約58,000名身心障礙者正面臨由持續衝突及以色列軍事行動造成的嚴峻且殘酷的生存狀況。此情況凸顯了該族群的高度脆弱性，他們迫切需要特定的無障礙便利措施、醫療支持與保護，但在戰火纷飞的地區這些資源目前嚴重匱乏。\n\n原文來源： [news.google.com](https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%BA%D8%B2%D8%A9-58-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9%D8%A7-%D9%82%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AE%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4146729)"
+  },
+  {
+    "title": "巴勒斯坦外交部：加沙战争加剧残障人士苦难并侵犯其权利",
+    "slug": "palestinian-ministry-gaza-war-exacerbates-suffering-of-persons-with-disabilities-zh-441d86d3",
+    "lang": "zh-TW",
+    "summary": "巴勒斯坦外交部指出，加沙持续的战争使残障人士的处境显著恶化，导致其苦难加深，并严重侵犯了他们的基本人权。",
+    "category": "laws-rights",
+    "tags": [
+      "gaza",
+      "conflict",
+      "rights",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://t.co/4QenDEsAVb",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://t.co/4QenDEsAVb"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-441d86d3",
+    "status": "published",
+    "translationOf": "palestinian-ministry-gaza-war-exacerbates-suffering-of-persons-with-disabilities-441d86d3",
+    "publishedAt": "2026-12-03T16:26:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:27.069Z",
+    "body": "巴勒斯坦外交部指出，加沙持续的战争使残障人士的处境显著恶化，导致其苦难加深，并严重侵犯了他们的基本人权。\n\n原文來源： [news.google.com](https://t.co/4QenDEsAVb)"
+  },
+  {
+    "title": "卓艾德残障人士委员会：成就与战略伙伴关系巩固赋能并提升生活质量",
+    "slug": "zayed-authority-for-persons-of-determination-achievements-and-strategic-partners-zh-c3781277",
+    "lang": "zh-TW",
+    "summary": "卓艾德残障人士委员会（迪拜）正在突出其近期取得的实质性成就以及旨在加强残障人士赋能并提升其整体生活质量的战略伙伴关系。",
+    "category": "general",
+    "tags": [
+      "dubai",
+      "empowerment",
+      "partnerships",
+      "quality-of-life"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710202/%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85---%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B1",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710202/%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85---%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B1"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c3781277",
+    "status": "published",
+    "translationOf": "zayed-authority-for-persons-of-determination-achievements-and-strategic-partners-c3781277",
+    "publishedAt": "2026-12-03T21:37:45.000Z",
+    "fetchedAt": "2026-12-04T09:50:27.082Z",
+    "body": "卓艾德残障人士委员会（迪拜）正在突出其近期取得的实质性成就以及旨在加强残障人士赋能并提升其整体生活质量的战略伙伴关系。\n\n原文來源： [news.google.com](https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710202/%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85---%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B1)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-774161ba-zh-774161ba",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70668",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70668"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-774161ba",
+    "status": "draft",
+    "translationOf": "story-774161ba-774161ba",
+    "publishedAt": "2026-12-03T15:58:02.000Z",
+    "fetchedAt": "2026-12-04T09:50:29.007Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70668)"
+  },
+  {
+    "title": "《殘障人士權利公約》二十週年：阿拉伯國家有何進展？",
+    "slug": "20-years-of-the-crpd-progress-in-arab-countries-zh-f677534c",
+    "lang": "zh-TW",
+    "summary": "本文回顧了聯合國《殘障人士權利公約》（CRPD）通過二十年後阿拉伯國家的進展情況，重點關注該地區殘障人士權利與立法進展的狀態。",
+    "category": "laws-rights",
+    "tags": [
+      "CRPD",
+      "Arabic",
+      "Disability Rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.bbc.com/arabic/articles/c9dr1eg1n11zo.amp",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.bbc.com/arabic/articles/c9dr1eg1n11zo.amp"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f677534c",
+    "status": "published",
+    "translationOf": "20-years-of-the-crpd-progress-in-arab-countries-f677534c",
+    "publishedAt": "2026-12-03T15:58:12.000Z",
+    "fetchedAt": "2026-12-04T09:50:29.013Z",
+    "body": "本文回顧了聯合國《殘障人士權利公約》（CRPD）通過二十年後阿拉伯國家的進展情況，重點關注該地區殘障人士權利與立法進展的狀態。\n\n原文來源： [news.google.com](https://www.bbc.com/arabic/articles/c9dr1eg1n11zo.amp)"
+  },
+  {
+    "title": "扎耶德「有志者」機構2026年在教育與護理方面的成就",
+    "slug": "zayed-authority-for-people-of-determination-achievements-in-education-and-care-2-zh-52f58fde",
+    "lang": "zh-TW",
+    "summary": "扎耶德「有志者」機構展示其2026年在改進殘障人士教育支持與護理服務方面的計劃與成就。",
+    "category": "general",
+    "tags": [
+      "disability",
+      "education",
+      "care",
+      "UAE",
+      "authority"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.annahar.com/health-science/372056/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.annahar.com/health-science/372056/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-52f58fde",
+    "status": "published",
+    "translationOf": "zayed-authority-for-people-of-determination-achievements-in-education-and-care-2-52f58fde",
+    "publishedAt": "2026-12-03T12:57:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:30.980Z",
+    "body": "扎耶德「有志者」機構展示其2026年在改進殘障人士教育支持與護理服務方面的計劃與成就。\n\n原文來源： [news.google.com](https://www.annahar.com/health-science/372056/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%87%D9%8A%D8%A6%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84)"
+  },
+  {
+    "title": "忠誠盲女協會在亞丁慶祝國際殘障日",
+    "slug": "al-wifa-association-for-blind-women-celebrates-international-day-of-people-with--zh-c2e875d9",
+    "lang": "zh-TW",
+    "summary": "忠誠盲女協會在也門亞丁舉辦了國際殘障日慶祝活動，該活動得到當地慈善和社區機構的支持。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "blindness",
+      "celebration",
+      "Yemen",
+      "advocacy"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70661",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70661"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-c2e875d9",
+    "status": "published",
+    "translationOf": "al-wifa-association-for-blind-women-celebrates-international-day-of-people-with--c2e875d9",
+    "publishedAt": "2026-12-03T15:08:25.000Z",
+    "fetchedAt": "2026-12-04T09:50:30.986Z",
+    "body": "忠誠盲女協會在也門亞丁舉辦了國際殘障日慶祝活動，該活動得到當地慈善和社區機構的支持。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70661)"
+  },
+  {
+    "title": "「教育高於一切」如何消除教育中的殘障障礙",
+    "slug": "how-education-above-all-removes-disability-barriers-in-education-zh-80b714fd",
+    "lang": "zh-TW",
+    "summary": "本文探討了「教育高於一切」基金會在教育環境中為身心障礙人士消除障礙的努力，並凸顯了從孤立到參與的包容性成功案例。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "inclusion",
+      "education",
+      "disability-rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aljazeera.net/lifestyle/2026/12/3/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%AA%D8%B2%D9%8A%D9%84-%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aljazeera.net/lifestyle/2026/12/3/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%AA%D8%B2%D9%8A%D9%84-%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-80b714fd",
+    "status": "published",
+    "translationOf": "how-education-above-all-removes-disability-barriers-in-education-80b714fd",
+    "publishedAt": "2026-12-03T13:30:11.000Z",
+    "fetchedAt": "2026-12-04T09:50:34.055Z",
+    "body": "本文探討了「教育高於一切」基金會在教育環境中為身心障礙人士消除障礙的努力，並凸顯了從孤立到參與的包容性成功案例。\n\n原文來源： [news.google.com](https://www.aljazeera.net/lifestyle/2026/12/3/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%AA%D8%B2%D9%8A%D9%84-%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "西亞經濟社會委員會獲全球獎項，表彰其在推動身心障礙者融合方面的努力",
+    "slug": "escwa-wins-global-award-for-promoting-inclusion-of-persons-with-disabilities-zh-0b23626e",
+    "lang": "zh-TW",
+    "summary": "聯合國西亞經濟和社會委員會（ESCWA）獲頒全球獎項，以表彰其在增強身心障礙者融合與權利方面的努力。",
+    "category": "laws-rights",
+    "tags": [
+      "un",
+      "inclusion",
+      "disability-rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://news.un.org/ar/story/2026/12/1145806",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://news.un.org/ar/story/2026/12/1145806"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0b23626e",
+    "status": "published",
+    "translationOf": "escwa-wins-global-award-for-promoting-inclusion-of-persons-with-disabilities-0b23626e",
+    "publishedAt": "2026-12-03T15:00:15.000Z",
+    "fetchedAt": "2026-12-04T09:50:34.062Z",
+    "body": "聯合國西亞經濟和社會委員會（ESCWA）獲頒全球獎項，以表彰其在增強身心障礙者融合與權利方面的努力。\n\n原文來源： [news.google.com](https://news.un.org/ar/story/2026/12/1145806)"
+  },
+  {
+    "title": "穆罕默德·法拉傑：世界殘障日指出身心障礙人士是社會中應予重視的生產性力量",
+    "slug": "mohamed-farag-persons-with-disabilities-are-a-productive-force-on-world-disabili-zh-f4646884",
+    "lang": "zh-TW",
+    "summary": "在世界殘障日，穆罕默德·法拉傑強調身心障礙人士是一種生產性力量，其能力應在社會中加以利用和重視。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "awareness",
+      "workforce",
+      "disability-rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.altreeq.com/552606",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.altreeq.com/552606"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f4646884",
+    "status": "published",
+    "translationOf": "mohamed-farag-persons-with-disabilities-are-a-productive-force-on-world-disabili-f4646884",
+    "publishedAt": "2026-12-03T15:00:03.000Z",
+    "fetchedAt": "2026-12-04T09:50:34.070Z",
+    "body": "在世界殘障日，穆罕默德·法拉傑強調身心障礙人士是一種生產性力量，其能力應在社會中加以利用和重視。\n\n原文來源： [news.google.com](https://www.altreeq.com/552606)"
+  },
+  {
+    "title": "Hassan省聾人運動中心開放男女報名",
+    "slug": "deaf-sports-center-in-al-hassanah-opens-registration-for-women-and-men-zh-17c417a7",
+    "lang": "zh-TW",
+    "summary": "Hassan省聾人中心已開放男性和女性報名參與多種體育項目。此舉旨在建立有潛力的運動隊伍，培養人才，並為當地聾人社區創造更多成就。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "deaf",
+      "sports",
+      "inclusion",
+      "community"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70655",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70655"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-17c417a7",
+    "status": "published",
+    "translationOf": "deaf-sports-center-in-al-hassanah-opens-registration-for-women-and-men-17c417a7",
+    "publishedAt": "2026-12-03T14:56:05.000Z",
+    "fetchedAt": "2026-12-04T09:50:42.068Z",
+    "body": "Hassan省聾人中心已開放男性和女性報名參與多種體育項目。此舉旨在建立有潛力的運動隊伍，培養人才，並為當地聾人社區創造更多成就。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70655)"
+  },
+  {
+    "title": "企業領袖如何克服殘障成就成功",
+    "slug": "how-business-leaders-overcame-disability-to-achieve-success-zh-b491356d",
+    "lang": "zh-TW",
+    "summary": "一篇文章探討了包括Elon Musk和宜家公司創辦人等在內的知名企業領袖的經歷，詳細描述了他們如何克服殘障和個人挑戰，取得顯著的職業成就。",
+    "category": "case-studies",
+    "tags": [
+      "disability",
+      "business",
+      "leadership",
+      "success-stories"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.arrajol.com/content/411031/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D9%86-%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3-%D8%A5%D9%8A%D9%83%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%BA%D9%84%D8%A8-%D9%82%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%B5%D9%86%D8%B9%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD%D8%9F",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.arrajol.com/content/411031/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D9%86-%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3-%D8%A5%D9%8A%D9%83%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%BA%D9%84%D8%A8-%D9%82%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%B5%D9%86%D8%B9%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD%D8%9F"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-b491356d",
+    "status": "published",
+    "translationOf": "how-business-leaders-overcame-disability-to-achieve-success-b491356d",
+    "publishedAt": "2026-12-03T15:19:34.000Z",
+    "fetchedAt": "2026-12-04T09:50:42.073Z",
+    "body": "一篇文章探討了包括Elon Musk和宜家公司創辦人等在內的知名企業領袖的經歷，詳細描述了他們如何克服殘障和個人挑戰，取得顯著的職業成就。\n\n原文來源： [news.google.com](https://www.arrajol.com/content/411031/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D9%86-%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3-%D8%A5%D9%8A%D9%83%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%BA%D9%84%D8%A8-%D9%82%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%B5%D9%86%D8%B9%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD%D8%9F)"
+  },
+  {
+    "title": "加沙5.8萬名殘障人士掙扎求存",
+    "slug": "58000-persons-with-disabilities-struggle-for-survival-in-gaza-zh-9efc6d52",
+    "lang": "zh-TW",
+    "summary": "文章突顯了加沙約5.8萬名殘障人士在持續衝突中面臨嚴峻困境並掙扎求存的慘狀。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "gaza",
+      "survival",
+      "humanitarian"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alkhaleej.ae/2026-12-04/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/58000-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B5%D8%A7%D8%B1%D8%B9%D9%88%D9%86-%D9%84%D9%84%D8%A8%D9%82%D8%A7%D8%A1",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alkhaleej.ae/2026-12-04/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/58000-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B5%D8%A7%D8%B1%D8%B9%D9%88%D9%86-%D9%84%D9%84%D8%A8%D9%82%D8%A7%D8%A1"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-9efc6d52",
+    "status": "published",
+    "translationOf": "58000-persons-with-disabilities-struggle-for-survival-in-gaza-9efc6d52",
+    "publishedAt": "2026-12-03T22:03:29.000Z",
+    "fetchedAt": "2026-12-04T09:50:44.438Z",
+    "body": "文章突顯了加沙約5.8萬名殘障人士在持續衝突中面臨嚴峻困境並掙扎求存的慘狀。\n\n原文來源： [news.google.com](https://www.alkhaleej.ae/2026-12-04/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/58000-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B5%D8%A7%D8%B1%D8%B9%D9%88%D9%86-%D9%84%D9%84%D8%A8%D9%82%D8%A7%D8%A1)"
+  },
+  {
+    "title": "法薩罕殘障人士錦標賽新增國際自行車項目",
+    "slug": "fazaa-championships-for-persons-with-disabilities-introduce-international-cyclin-zh-0cc00899",
+    "lang": "zh-TW",
+    "summary": "法薩罕殘障人士錦標賽新增一項國際自行車賽事，旨在擴大適應性體育的參與度和知名度。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "adaptive-sports",
+      "championships",
+      "cycling",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8784643",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8784643"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0cc00899",
+    "status": "published",
+    "translationOf": "fazaa-championships-for-persons-with-disabilities-introduce-international-cyclin-0cc00899",
+    "publishedAt": "2026-12-03T19:27:26.000Z",
+    "fetchedAt": "2026-12-04T09:50:44.445Z",
+    "body": "法薩罕殘障人士錦標賽新增一項國際自行車賽事，旨在擴大適應性體育的參與度和知名度。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8784643)"
+  },
+  {
+    "title": "朝向身心障礙者之包容性法律方法",
+    "slug": "towards-an-inclusive-legal-approach-for-people-with-disabilities-zh-29e8a1f0",
+    "lang": "zh-TW",
+    "summary": "《東報》社評探討需要建立包容性的法律與權益框架以支持身心障礙者，重點關注立法整合與平等機會。",
+    "category": "laws-rights",
+    "tags": [
+      "disability rights",
+      "legal framework",
+      "inclusion",
+      "Al-Sharq"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://al-sharq.com/opinion/03/12/2026/%D9%86%D8%AD%D9%88-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D8%AF%D8%A7%D9%85%D8%AC%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://al-sharq.com/opinion/03/12/2026/%D9%86%D8%AD%D9%88-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D8%AF%D8%A7%D9%85%D8%AC%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-29e8a1f0",
+    "status": "published",
+    "translationOf": "towards-an-inclusive-legal-approach-for-people-with-disabilities-29e8a1f0",
+    "publishedAt": "2026-12-03T22:59:46.000Z",
+    "fetchedAt": "2026-12-04T09:50:47.181Z",
+    "body": "《東報》社評探討需要建立包容性的法律與權益框架以支持身心障礙者，重點關注立法整合與平等機會。\n\n原文來源： [news.google.com](https://al-sharq.com/opinion/03/12/2026/%D9%86%D8%AD%D9%88-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D8%AF%D8%A7%D9%85%D8%AC%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "卡塔爾青年世足賽身心障礙球迷之無障礙體驗",
+    "slug": "barrier-free-experience-for-fans-with-disabilities-at-the-qatar-youth-world-cup-zh-9ef73bd4",
+    "lang": "zh-TW",
+    "summary": "阿拉伯新報報導卡塔爾國際足聯U-20青年世界盃為身心障礙球迷實施無障礙措施與體驗，突顯物理環境與服務上的適配套餐。",
+    "category": "physical-design",
+    "tags": [
+      "sports accessibility",
+      "Qatar",
+      "World Cup",
+      "barrier-free"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alaraby.co.uk/sport/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D9%84-%D9%84%D9%84%D9%85%D8%B4%D8%AC%D8%B9%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D9%82%D8%B7%D8%B1-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alaraby.co.uk/sport/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D9%84-%D9%84%D9%84%D9%85%D8%B4%D8%AC%D8%B9%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D9%82%D8%B7%D8%B1-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-9ef73bd4",
+    "status": "published",
+    "translationOf": "barrier-free-experience-for-fans-with-disabilities-at-the-qatar-youth-world-cup-9ef73bd4",
+    "publishedAt": "2026-12-03T16:29:28.000Z",
+    "fetchedAt": "2026-12-04T09:50:47.194Z",
+    "body": "阿拉伯新報報導卡塔爾國際足聯U-20青年世界盃為身心障礙球迷實施無障礙措施與體驗，突顯物理環境與服務上的適配套餐。\n\n原文來源： [news.google.com](https://www.alaraby.co.uk/sport/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D9%84-%D9%84%D9%84%D9%85%D8%B4%D8%AC%D8%B9%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D9%82%D8%B7%D8%B1-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86)"
+  },
+  {
+    "title": "埃及尚基亞省舉辦60場工作坊以支持及賦能特殊需求人士",
+    "slug": "60-workshops-to-support-and-empower-people-with-special-needs-in-sharqia-zh-d84f3bc0",
+    "lang": "zh-TW",
+    "summary": "《埃及今日報》報導埃及尚基亞省啟動60場工作坊，旨在透過社區參與與技能培養方案，支持並賦能特殊需求人士。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "workshops",
+      "empowerment",
+      "Sharqia",
+      "social support"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.almasryalyoum.com/news/details/4428329",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.almasryalyoum.com/news/details/4428329"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-d84f3bc0",
+    "status": "published",
+    "translationOf": "60-workshops-to-support-and-empower-people-with-special-needs-in-sharqia-d84f3bc0",
+    "publishedAt": "2026-12-04T06:23:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:47.199Z",
+    "body": "《埃及今日報》報導埃及尚基亞省啟動60場工作坊，旨在透過社區參與與技能培養方案，支持並賦能特殊需求人士。\n\n原文來源： [news.google.com](https://www.almasryalyoum.com/news/details/4428329)"
+  },
+  {
+    "title": "國家殘障委員會公布工程、數位與社會融合的綜合規劃",
+    "slug": "comprehensive-national-plan-for-engineering-digital-and-social-inclusion-for-per-zh-5dc63fe4",
+    "lang": "zh-TW",
+    "summary": "國家殘障委員會總監揭露了政府針對身心障礙者制定的綜合計畫，重點涵蓋工程無障礙、數位包容與社會融合。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-accessibility",
+      "policy",
+      "inclusion",
+      "engineering",
+      "digital"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.almasryalyoum.com/news/details/4428196",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.almasryalyoum.com/news/details/4428196"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5dc63fe4",
+    "status": "published",
+    "translationOf": "comprehensive-national-plan-for-engineering-digital-and-social-inclusion-for-per-5dc63fe4",
+    "publishedAt": "2026-12-04T00:30:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:48.774Z",
+    "body": "國家殘障委員會總監揭露了政府針對身心障礙者制定的綜合計畫，重點涵蓋工程無障礙、數位包容與社會融合。\n\n原文來源： [news.google.com](https://www.almasryalyoum.com/news/details/4428196)"
+  },
+  {
+    "title": "世界身心障礙者日",
+    "slug": "world-day-of-persons-with-disabilities-zh-0237708b",
+    "lang": "zh-TW",
+    "summary": "關於世界身心障礙者日的相關報導，強調對身心障礙群體的關懷與支持。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "world-day",
+      "awareness",
+      "disability",
+      "community"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8807302",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8807302"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0237708b",
+    "status": "published",
+    "translationOf": "world-day-of-persons-with-disabilities-0237708b",
+    "publishedAt": "2026-12-04T06:34:04.000Z",
+    "fetchedAt": "2026-12-04T09:50:48.780Z",
+    "body": "關於世界身心障礙者日的相關報導，強調對身心障礙群體的關懷與支持。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8807302)"
+  },
+  {
+    "title": "新共和國：殘障人士權利從照護到賦權與機會平等",
+    "slug": "new-republic-rights-of-people-with-disabilities-from-care-to-empowerment-and-equ-zh-7a58aeb1",
+    "lang": "zh-TW",
+    "summary": "分析新政治脈絡下殘障人士權利的演變，重點關注從基礎照護到賦權和機會平等的轉變。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-rights",
+      "empowerment",
+      "equal-opportunity"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8720003",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8720003"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-7a58aeb1",
+    "status": "published",
+    "translationOf": "new-republic-rights-of-people-with-disabilities-from-care-to-empowerment-and-equ-7a58aeb1",
+    "publishedAt": "2026-12-02T23:49:26.000Z",
+    "fetchedAt": "2026-12-04T09:50:55.370Z",
+    "body": "分析新政治脈絡下殘障人士權利的演變，重點關注從基礎照護到賦權和機會平等的轉變。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8720003)"
+  },
+  {
+    "title": "《公約》二十週年：也門身心障礙者狀況之法律視角解讀",
+    "slug": "on-the-20th-anniversary-of-the-convention-a-legal-reading-of-the-situation-of-pe-zh-4b56ca98",
+    "lang": "zh-TW",
+    "summary": "就《聯合國身心障礙者權利公約》二十週年，從法律角度解讀也門身心障礙者的現狀與權利。",
+    "category": "laws-rights",
+    "tags": [
+      "crpd",
+      "yemen",
+      "legal-analysis",
+      "disability-rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://almasdaronline.com/articles/354741",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://almasdaronline.com/articles/354741"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4b56ca98",
+    "status": "published",
+    "translationOf": "on-the-20th-anniversary-of-the-convention-a-legal-reading-of-the-situation-of-pe-4b56ca98",
+    "publishedAt": "2026-12-03T19:53:06.000Z",
+    "fetchedAt": "2026-12-04T09:50:55.377Z",
+    "body": "就《聯合國身心障礙者權利公約》二十週年，從法律角度解讀也門身心障礙者的現狀與權利。\n\n原文來源： [news.google.com](https://almasdaronline.com/articles/354741)"
+  },
+  {
+    "title": "中國國務院委員呼籲加強殘障事務國際合作",
+    "slug": "chinese-council-of-state-member-calls-for-deeper-international-cooperation-on-di-zh-c7455813",
+    "lang": "zh-TW",
+    "summary": "中國國務院一名委員呼籲在殘障相關事務上加強更深層次的國際合作，強調全球合作的重要性。",
+    "category": "laws-rights",
+    "tags": [
+      "China",
+      "International Cooperation",
+      "Disability Policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "http://arabic.news.cn/20261204/41ff4c64456745ea90aaf2bb2252fe26/c.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "http://arabic.news.cn/20261204/41ff4c64456745ea90aaf2bb2252fe26/c.html"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c7455813",
+    "status": "published",
+    "translationOf": "chinese-council-of-state-member-calls-for-deeper-international-cooperation-on-di-c7455813",
+    "publishedAt": "2026-12-04T05:44:15.000Z",
+    "fetchedAt": "2026-12-04T09:50:57.860Z",
+    "body": "中國國務院一名委員呼籲在殘障相關事務上加強更深層次的國際合作，強調全球合作的重要性。\n\n原文來源： [news.google.com](http://arabic.news.cn/20261204/41ff4c64456745ea90aaf2bb2252fe26/c.html)"
+  },
+  {
+    "title": "SALLAH 持續開發殘障人士道路通行費豁免服務",
+    "slug": "sallah-develops-toll-fee-exemption-service-for-persons-with-disabilities-zh-3494e873",
+    "lang": "zh-TW",
+    "summary": "SALLAH（通行費徵收機構）正持續開發和完善殘障人士道路通行費豁免服務，以提升對該群體的无障碍便利性。",
+    "category": "laws-rights",
+    "tags": [
+      "Gulf",
+      "Toll Exemption",
+      "Accessibility"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://25h.app/2026/12/03/%D8%B3%D8%A7%D9%84%D9%83-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D9%86-%D8%B1%D8%B3%D9%88",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://25h.app/2026/12/03/%D8%B3%D8%A7%D9%84%D9%83-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D9%86-%D8%B1%D8%B3%D9%88"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-3494e873",
+    "status": "published",
+    "translationOf": "sallah-develops-toll-fee-exemption-service-for-persons-with-disabilities-3494e873",
+    "publishedAt": "2026-12-03T17:31:42.000Z",
+    "fetchedAt": "2026-12-04T09:50:57.867Z",
+    "body": "SALLAH（通行費徵收機構）正持續開發和完善殘障人士道路通行費豁免服務，以提升對該群體的无障碍便利性。\n\n原文來源： [news.google.com](https://25h.app/2026/12/03/%D8%B3%D8%A7%D9%84%D9%83-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D9%86-%D8%B1%D8%B3%D9%88)"
+  },
+  {
+    "title": "巴林軍官受恐怖攻擊致盲後仍達專業卓越",
+    "slug": "bahraini-officer-blind-after-terrorist-attack-achieves-excellence-zh-8c88315a",
+    "lang": "zh-TW",
+    "summary": "巴林軍官阿里·哈米斯因恐怖攻擊失去視力，但依然在專業領域達到卓越表現，成為殘障人士的勵志典範。",
+    "category": "case-studies",
+    "tags": [
+      "Bahrain",
+      "Blindness",
+      "Inspiration",
+      "Case Study"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alkhaleej.ae/2026-12-03/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B9%D9%84%D9%8A-%D8%AE%D9%85%D9%8A%D8%B3-%D8%B6%D8%A7%D8%A8%D8%B7-%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A-%D8%AD%D8%B1%D9%85%D9%87-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1-%D9%88%D9%88%D8%B5%D9%84-%D9%84%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alkhaleej.ae/2026-12-03/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B9%D9%84%D9%8A-%D8%AE%D9%85%D9%8A%D8%B3-%D8%B6%D8%A7%D8%A8%D8%B7-%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A-%D8%AD%D8%B1%D9%85%D9%87-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1-%D9%88%D9%88%D8%B5%D9%84-%D9%84%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-8c88315a",
+    "status": "published",
+    "translationOf": "bahraini-officer-blind-after-terrorist-attack-achieves-excellence-8c88315a",
+    "publishedAt": "2026-12-03T17:16:38.000Z",
+    "fetchedAt": "2026-12-04T09:50:57.873Z",
+    "body": "巴林軍官阿里·哈米斯因恐怖攻擊失去視力，但依然在專業領域達到卓越表現，成為殘障人士的勵志典範。\n\n原文來源： [news.google.com](https://www.alkhaleej.ae/2026-12-03/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B9%D9%84%D9%8A-%D8%AE%D9%85%D9%8A%D8%B3-%D8%B6%D8%A7%D8%A8%D8%B7-%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A-%D8%AD%D8%B1%D9%85%D9%87-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1-%D9%88%D9%88%D8%B5%D9%84-%D9%84%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2)"
+  },
+  {
+    "title": "加薩戰火下的殘障困境：4萬3千人受傷，康復體系無法應付",
+    "slug": "disability-in-gaza-under-war-pressure-43000-injured-and-rehabilitation-systems-s-zh-4d3583f3",
+    "lang": "zh-TW",
+    "summary": "報導指出，加薩有約4萬3千人因戰爭遭受可能改變一生的傷害，對康復服務的需求急劇增加，但目前的康復體系無法滿足這些需求。",
+    "category": "case-studies",
+    "tags": [
+      "Gaza",
+      "War",
+      "Rehabilitation",
+      "Injury"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%86%D8%AD%D9%88-43-%D8%A3%D9%84%D9%81-%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B9%D8%A7/1133347",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%86%D8%AD%D9%88-43-%D8%A3%D9%84%D9%81-%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B9%D8%A7/1133347"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4d3583f3",
+    "status": "published",
+    "translationOf": "disability-in-gaza-under-war-pressure-43000-injured-and-rehabilitation-systems-s-4d3583f3",
+    "publishedAt": "2026-12-04T09:02:24.000Z",
+    "fetchedAt": "2026-12-04T09:51:05.034Z",
+    "body": "報導指出，加薩有約4萬3千人因戰爭遭受可能改變一生的傷害，對康復服務的需求急劇增加，但目前的康復體系無法滿足這些需求。\n\n原文來源： [news.google.com](https://kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%86%D8%AD%D9%88-43-%D8%A3%D9%84%D9%81-%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B9%D8%A7/1133347)"
+  },
+  {
+    "title": "人權觀察要求追究殺害敘利亞殘障人士責任",
+    "slug": "human-rights-watch-calls-for-accountability-over-killing-of-syrian-man-with-disa-zh-35eabdeb",
+    "lang": "zh-TW",
+    "summary": "人權觀察組織要求以色列就殺害一名敘利亞殘障人士一事承擔責任，突顯了衝突地區殘障人士的特殊脆弱性和權利問題。",
+    "category": "laws-rights",
+    "tags": [
+      "Human Rights",
+      "Accountability",
+      "Disability Rights",
+      "Conflict"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aljazeera.net/news/2026/12/3/%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D9%88%D9%88%D8%AA%D8%B4-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D9%84%D9%89",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aljazeera.net/news/2026/12/3/%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D9%88%D9%88%D8%AA%D8%B4-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D9%84%D9%89"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-35eabdeb",
+    "status": "published",
+    "translationOf": "human-rights-watch-calls-for-accountability-over-killing-of-syrian-man-with-disa-35eabdeb",
+    "publishedAt": "2026-12-03T08:50:11.000Z",
+    "fetchedAt": "2026-12-04T09:51:05.041Z",
+    "body": "人權觀察組織要求以色列就殺害一名敘利亞殘障人士一事承擔責任，突顯了衝突地區殘障人士的特殊脆弱性和權利問題。\n\n原文來源： [news.google.com](https://www.aljazeera.net/news/2026/12/3/%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D9%88%D9%88%D8%AA%D8%B4-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D9%84%D9%89)"
+  },
+  {
+    "title": "身障者透過科技賦能其他身心障礙者",
+    "slug": "tunisian-with-disability-empowers-others-through-technology-zh-5be2b1c1",
+    "lang": "zh-TW",
+    "summary": "一位突尼西亞的身心障礙者克服困難取得成功，並利用科技賦能其他身心障礙者，促進包容與機會。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "technology",
+      "empowerment",
+      "Tunisia"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://amp.dw.com/ar/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%84%D9%85-%D8%AA%D9%88%D9%82%D9%81-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D9%8A%D8%A8%D8%AA%D9%83%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/a-80121970",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://amp.dw.com/ar/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%84%D9%85-%D8%AA%D9%88%D9%82%D9%81-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D9%8A%D8%A8%D8%AA%D9%83%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/a-80121970"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5be2b1c1",
+    "status": "published",
+    "translationOf": "tunisian-with-disability-empowers-others-through-technology-5be2b1c1",
+    "publishedAt": "2026-12-03T11:30:56.000Z",
+    "fetchedAt": "2026-12-04T09:51:12.778Z",
+    "body": "一位突尼西亞的身心障礙者克服困難取得成功，並利用科技賦能其他身心障礙者，促進包容與機會。\n\n原文來源： [news.google.com](https://amp.dw.com/ar/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%84%D9%85-%D8%AA%D9%88%D9%82%D9%81-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D9%8A%D8%A8%D8%AA%D9%83%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/a-80121970)"
+  },
+  {
+    "title": "國際身心障礙者日：數位與實體無障礙之進展",
+    "slug": "global-disability-day-advances-in-digital-and-physical-accessibility-zh-6568b971",
+    "lang": "zh-TW",
+    "summary": "在世界身心障礙者日，報導指出在數位與實體無障礙方面取得重大進展，包括對學生與教職員工全面的支持。",
+    "category": "general",
+    "tags": [
+      "accessibility",
+      "digital-a11y",
+      "physical-design",
+      "education"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8794929",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8794929"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-6568b971",
+    "status": "published",
+    "translationOf": "global-disability-day-advances-in-digital-and-physical-accessibility-6568b971",
+    "publishedAt": "2026-12-03T23:20:09.000Z",
+    "fetchedAt": "2026-12-04T09:51:12.785Z",
+    "body": "在世界身心障礙者日，報導指出在數位與實體無障礙方面取得重大進展，包括對學生與教職員工全面的支持。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8794929)"
+  },
+  {
+    "title": "「適配」計劃啟動，協助殘障人士融入職場",
+    "slug": "launch-of-milaam-program-to-train-individuals-with-disabilities-for-the-job-mark-zh-74a6d059",
+    "lang": "zh-TW",
+    "summary": "一項名為「Milaam」（適配/无障碍）的新計劃已啟動，旨在通過職業培訓和技能發展，幫助殘障人士為就業做好準備，從而促進其融入勞動市場。",
+    "category": "laws-rights",
+    "tags": [
+      "employment",
+      "vocational-training",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aainnwes.com/news/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aainnwes.com/news/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-74a6d059",
+    "status": "published",
+    "translationOf": "launch-of-milaam-program-to-train-individuals-with-disabilities-for-the-job-mark-74a6d059",
+    "publishedAt": "2026-12-03T14:16:49.000Z",
+    "fetchedAt": "2026-12-04T09:51:15.589Z",
+    "body": "一項名為「Milaam」（適配/无障碍）的新計劃已啟動，旨在通過職業培訓和技能發展，幫助殘障人士為就業做好準備，從而促進其融入勞動市場。\n\n原文來源： [news.google.com](https://www.aainnwes.com/news/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82)"
+  },
+  {
+    "title": "世界殘疾人士日：社會發展部宣佈新的服務機制",
+    "slug": "global-day-of-persons-with-disabilities-social-development-ministry-announces-ne-zh-63ea7761",
+    "lang": "zh-TW",
+    "summary": "為響應國際殘疾人日，人力資源與社會發展部宣佈了新策略和機制，旨在改進和發展為殘疾人士提供的服務。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-services",
+      "policy",
+      "awareness",
+      "ministry"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/8786648",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/8786648"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-63ea7761",
+    "status": "published",
+    "translationOf": "global-day-of-persons-with-disabilities-social-development-ministry-announces-ne-63ea7761",
+    "publishedAt": "2026-12-03T20:07:23.000Z",
+    "fetchedAt": "2026-12-04T09:51:17.244Z",
+    "body": "為響應國際殘疾人日，人力資源與社會發展部宣佈了新策略和機制，旨在改進和發展為殘疾人士提供的服務。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/8786648)"
+  },
+  {
+    "title": "盲人之光慶祝國際殘疾人日",
+    "slug": "al-noor-for-blind-celebrates-international-day-of-persons-with-disabilities-zh-6840f688",
+    "lang": "zh-TW",
+    "summary": "「盲人之光」機構慶祝國際殘疾人日，強調對視障群體的支援與意識提升。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "international day of persons with disabilities",
+      "blindness",
+      "awareness"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.raya.com/2026/12/03/%D8%A7%D9%84%D9%86%D9%88%D8%B1-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.raya.com/2026/12/03/%D8%A7%D9%84%D9%86%D9%88%D8%B1-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-6840f688",
+    "status": "published",
+    "translationOf": "al-noor-for-blind-celebrates-international-day-of-persons-with-disabilities-6840f688",
+    "publishedAt": "2026-12-03T21:06:53.000Z",
+    "fetchedAt": "2026-12-04T09:51:18.980Z",
+    "body": "「盲人之光」機構慶祝國際殘疾人日，強調對視障群體的支援與意識提升。\n\n原文來源： [news.google.com](https://www.raya.com/2026/12/03/%D8%A7%D9%84%D9%86%D9%88%D8%B1-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
   }
 ]

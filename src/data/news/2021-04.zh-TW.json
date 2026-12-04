@@ -133,5 +133,39 @@
     "publishedAt": "2021-04-06T09:43:59.000Z",
     "fetchedAt": "2026-10-23T15:33:06.855Z",
     "body": "世界衛生組織正在支持改善摩蘇爾殘障人士獲取輔助技術的計劃，旨在提升其健康與福祉。\n\n原文來源： [news.google.com](https://www.emro.who.int/press-releases/2018-arabic/who-supports-access-to-assistive-technologies-for-the-disabled-in-mosul.html)"
+  },
+  {
+    "title": "聯合國開發計劃署啟動輔助科技孵化計劃以支持與融合殘障人士",
+    "slug": "undp-launches-assistive-technology-incubation-program-to-support-and-integrate-p-zh-771e879c",
+    "lang": "zh-TW",
+    "summary": "聯合國開發計劃署已啟動一項輔助科技孵化計劃，以支持、賦權並幫助身心障礙人士融入社會。",
+    "category": "assistive-tech",
+    "tags": [
+      "assistive-tech",
+      "UNDP",
+      "incubation",
+      "integration"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.undp.org/ar/arab-states/press-releases/atlaq-brnamj-ahtdan-altqnyat-almsadt-ldm-wtmkyn-wadmaj-alashkhas-dhwy-alaaqt-fy-almjtm",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.undp.org/ar/arab-states/press-releases/atlaq-brnamj-ahtdan-altqnyat-almsadt-ldm-wtmkyn-wadmaj-alashkhas-dhwy-alaaqt-fy-almjtm"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-771e879c",
+    "status": "published",
+    "translationOf": "undp-launches-assistive-technology-incubation-program-to-support-and-integrate-p-771e879c",
+    "publishedAt": "2021-04-26T07:00:00.000Z",
+    "fetchedAt": "2026-12-04T09:50:19.756Z",
+    "body": "聯合國開發計劃署已啟動一項輔助科技孵化計劃，以支持、賦權並幫助身心障礙人士融入社會。\n\n原文來源： [news.google.com](https://www.undp.org/ar/arab-states/press-releases/atlaq-brnamj-ahtdan-altqnyat-almsadt-ldm-wtmkyn-wadmaj-alashkhas-dhwy-alaaqt-fy-almjtm)"
   }
 ]
