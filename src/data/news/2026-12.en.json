@@ -7991,5 +7991,280 @@
     "publishedAt": "2026-12-03T17:00:20.000Z",
     "fetchedAt": "2026-12-05T17:20:19.596Z",
     "body": "Debra Ruh discusses the Disability Mirror index, which holds disability organisations and corporations to the same standards they set for others, urging them to hire disabled people and make content accessible; the index launches on 3 December, the International Day of Persons with Disabilities.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/debra-ruh-on-the-disability-mirror-billion-strong-and-accountability-in-the-disability-community)"
+  },
+  {
+    "title": "Virginia schools face costly, digital accessibility gaps",
+    "slug": "virginia-schools-face-costly-digital-accessibility-gaps-fc3b6cce",
+    "lang": "en",
+    "summary": "Virginia schools are confronting significant costs due to insufficient digital accessibility, highlighting gaps in compliance with accessibility standards for students with disabilities.",
+    "category": "digital-a11y",
+    "tags": [
+      "Virginia",
+      "schools",
+      "digital accessibility",
+      "cost",
+      "education"
+    ],
+    "sourceName": "Virginia Mercury",
+    "sourceUrl": "https://virginiamercury.com/2026/12/04/virginia-schools-face-costly-digital-accessibility-gaps",
+    "relatedSources": [
+      {
+        "name": "Virginia Mercury",
+        "url": "https://virginiamercury.com/2026/12/04/virginia-schools-face-costly-digital-accessibility-gaps"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-fc3b6cce",
+    "status": "published",
+    "translationOf": "virginia-schools-face-costly-digital-accessibility-gaps-zh-fc3b6cce",
+    "publishedAt": "2026-12-04T10:33:51.000Z",
+    "fetchedAt": "2026-12-05T17:15:49.012Z",
+    "body": "Virginia schools are confronting significant costs due to insufficient digital accessibility, highlighting gaps in compliance with accessibility standards for students with disabilities.\n\nRead more from the original source: [Virginia Mercury](https://virginiamercury.com/2026/12/04/virginia-schools-face-costly-digital-accessibility-gaps)"
+  },
+  {
+    "title": "Catalyzing the \"Taiwan Friendly Environment Blueprint and Operations Manual\" – Taiwan Public Welfare Alliance focuses on rail accessibility and visual‑impairment guidance",
+    "slug": "catalyzing-the-taiwan-friendly-environment-blueprint-and-operations-manual-taiwa-40bdbac6",
+    "lang": "en",
+    "summary": "The article reports that the Taiwan Public Welfare Alliance is developing a blueprint and operational manual aimed at improving rail system accessibility and providing navigation aids for people with visual impairments, part of a broader effort to create a more disability‑friendly environment in Taiwan.",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "rail",
+      "visual impairment",
+      "Taiwan",
+      "public welfare",
+      "environment blueprint"
+    ],
+    "sourceName": "PChome Online 新聞",
+    "sourceUrl": "https://news.pchome.com.tw/society/thehubnews/20261204/index-79637136622916306009.html",
+    "relatedSources": [
+      {
+        "name": "PChome Online 新聞",
+        "url": "https://news.pchome.com.tw/society/thehubnews/20261204/index-79637136622916306009.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-40bdbac6",
+    "status": "published",
+    "translationOf": "catalyzing-the-taiwan-friendly-environment-blueprint-and-operations-manual-taiwa-zh-40bdbac6",
+    "publishedAt": "2026-12-04T08:02:46.000Z",
+    "fetchedAt": "2026-12-05T17:17:25.679Z",
+    "body": "The article reports that the Taiwan Public Welfare Alliance is developing a blueprint and operational manual aimed at improving rail system accessibility and providing navigation aids for people with visual impairments, part of a broader effort to create a more disability‑friendly environment in Taiwan.\n\nRead more from the original source: [PChome Online 新聞](https://news.pchome.com.tw/society/thehubnews/20261204/index-79637136622916306009.html)"
+  },
+  {
+    "title": "Miaoli County Government Holds Public Building Accessibility Law Briefing",
+    "slug": "miaoli-county-government-holds-public-building-accessibility-law-briefing-c5ce0274",
+    "lang": "en",
+    "summary": "The Miaoli County Government organized a briefing on the regulations for accessibility in public buildings, with experts presenting practical cases to promote a barrier‑free environment.",
+    "category": "laws-rights",
+    "tags": [
+      "accessibility",
+      "public buildings",
+      "law",
+      "Miaoli",
+      "Taiwan"
+    ],
+    "sourceName": "苗栗縣政府全球資訊網",
+    "sourceUrl": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1022267",
+    "relatedSources": [
+      {
+        "name": "苗栗縣政府全球資訊網",
+        "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1022267"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-c5ce0274",
+    "status": "published",
+    "translationOf": "miaoli-county-government-holds-public-building-accessibility-law-briefing-zh-c5ce0274",
+    "publishedAt": "2026-12-02T11:17:02.000Z",
+    "fetchedAt": "2026-12-05T17:18:23.181Z",
+    "body": "The Miaoli County Government organized a briefing on the regulations for accessibility in public buildings, with experts presenting practical cases to promote a barrier‑free environment.\n\nRead more from the original source: [苗栗縣政府全球資訊網](https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1022267)"
+  },
+  {
+    "title": "Lai Ruei‑Long Pushes for an Accessible City, Prioritizes Smoothing Sidewalks",
+    "slug": "lai-rueilong-pushes-for-an-accessible-city-prioritizes-smoothing-sidewalks-3c8340be",
+    "lang": "en",
+    "summary": "Mayor Lai Ruei‑Long focuses on fixing uneven sidewalks to create a more accessible urban environment for people with disabilities.",
+    "category": "physical-design",
+    "tags": [
+      "sidewalks",
+      "urban design",
+      "accessibility",
+      "Taiwan",
+      "Lai Ruei‑Long"
+    ],
+    "sourceName": "樂上新聞網",
+    "sourceUrl": "https://news111.com.tw/news/49/13953",
+    "relatedSources": [
+      {
+        "name": "樂上新聞網",
+        "url": "https://news111.com.tw/news/49/13953"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-3c8340be",
+    "status": "published",
+    "translationOf": "lai-rueilong-pushes-for-an-accessible-city-prioritizes-smoothing-sidewalks-zh-3c8340be",
+    "publishedAt": "2026-12-03T09:35:58.000Z",
+    "fetchedAt": "2026-12-05T17:18:23.192Z",
+    "body": "Mayor Lai Ruei‑Long focuses on fixing uneven sidewalks to create a more accessible urban environment for people with disabilities.\n\nRead more from the original source: [樂上新聞網](https://news111.com.tw/news/49/13953)"
+  },
+  {
+    "title": "Apple Releases Accessibility Film “All Day Long” Honoring Parents with Disabilities",
+    "slug": "apple-releases-accessibility-film-all-day-long-honoring-parents-with-disabilitie-6448cf61",
+    "lang": "en",
+    "summary": "Apple launched an accessibility‑focused short film titled “All Day Long,” celebrating parents with disabilities and highlighting inclusive design.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "Apple",
+      "accessibility video",
+      "inclusive design",
+      "disability awareness",
+      "media"
+    ],
+    "sourceName": "三立新聞",
+    "sourceUrl": "https://www.setn.com/news/1948898",
+    "relatedSources": [
+      {
+        "name": "三立新聞",
+        "url": "https://www.setn.com/news/1948898"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-6448cf61",
+    "status": "published",
+    "translationOf": "apple-releases-accessibility-film-all-day-long-honoring-parents-with-disabilitie-zh-6448cf61",
+    "publishedAt": "2026-12-03T04:01:00.000Z",
+    "fetchedAt": "2026-12-05T17:18:23.209Z",
+    "body": "Apple launched an accessibility‑focused short film titled “All Day Long,” celebrating parents with disabilities and highlighting inclusive design.\n\nRead more from the original source: [三立新聞](https://www.setn.com/news/1948898)"
+  },
+  {
+    "title": "City launches new Disability Access and Inclusion Plan",
+    "slug": "city-launches-new-disability-access-and-inclusion-plan-9c927172",
+    "lang": "en",
+    "summary": "The City of Perth released its Disability Access and Inclusion Plan for 2026‑2030, outlining priorities to improve access to services, events, public spaces, buildings and infrastructure for people with disabilities.",
+    "category": "laws-rights",
+    "tags": [
+      "Perth",
+      "disability",
+      "accessibility",
+      "policy",
+      "inclusion",
+      "city-planning"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/04/accessibility/city-launches-new-disability-access-and-inclusion-plan",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/04/accessibility/city-launches-new-disability-access-and-inclusion-plan"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-9c927172",
+    "status": "published",
+    "translationOf": "city-launches-new-disability-access-and-inclusion-plan-zh-9c927172",
+    "publishedAt": "2026-12-04T01:59:52.000Z",
+    "fetchedAt": "2026-12-05T17:19:03.207Z",
+    "body": "The City of Perth released its Disability Access and Inclusion Plan for 2026‑2030, outlining priorities to improve access to services, events, public spaces, buildings and infrastructure for people with disabilities.\n\nRead more from the original source: [Unknown source](https://disabilityinsider.com/2026/12/04/accessibility/city-launches-new-disability-access-and-inclusion-plan)"
+  },
+  {
+    "title": "A thoughtful mobility gift: Choosing a walking cane with your loved one",
+    "slug": "a-thoughtful-mobility-gift-choosing-a-walking-cane-with-your-loved-one-f24852b0",
+    "lang": "en",
+    "summary": "A guide to selecting a walking cane as a thoughtful gift, focusing on comfort, portability and the user’s preferences to support mobility needs.",
+    "category": "assistive-tech",
+    "tags": [
+      "mobility",
+      "walking-cane",
+      "gift",
+      "assistive-device",
+      "accessibility"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/03/misc/a-thoughtful-mobility-gift-choosing-a-walking-cane-with-your-loved-one",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/03/misc/a-thoughtful-mobility-gift-choosing-a-walking-cane-with-your-loved-one"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-f24852b0",
+    "status": "published",
+    "translationOf": "a-thoughtful-mobility-gift-choosing-a-walking-cane-with-your-loved-one-zh-f24852b0",
+    "publishedAt": "2026-12-03T11:00:22.000Z",
+    "fetchedAt": "2026-12-05T17:19:03.219Z",
+    "body": "A guide to selecting a walking cane as a thoughtful gift, focusing on comfort, portability and the user’s preferences to support mobility needs.\n\nRead more from the original source: [Unknown source](https://disabilityinsider.com/2026/12/03/misc/a-thoughtful-mobility-gift-choosing-a-walking-cane-with-your-loved-one)"
+  },
+  {
+    "title": "Delhi Govt pitches JEE-style two-stage NEET, two attempts a year",
+    "slug": "delhi-govt-pitches-jee-style-two-stage-neet-two-attempts-a-year-864dd656",
+    "lang": "en",
+    "summary": "The Delhi government proposes a two‑stage NEET exam with two attempts per year, incorporating accessibility measures to improve fairness and coordination for candidates.",
+    "category": "laws-rights",
+    "tags": [
+      "Delhi",
+      "NEET",
+      "education",
+      "accessibility",
+      "policy",
+      "exam-reform"
+    ],
+    "sourceName": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-pitches-jee-style-two-stage-neet-two-attempts-a-year/articleshow/136460945.cms",
+    "relatedSources": [
+      {
+        "name": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-pitches-jee-style-two-stage-neet-two-attempts-a-year/articleshow/136460945.cms"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-864dd656",
+    "status": "published",
+    "translationOf": "delhi-govt-pitches-jee-style-two-stage-neet-two-attempts-a-year-zh-864dd656",
+    "publishedAt": "2026-12-04T17:01:17.000Z",
+    "fetchedAt": "2026-12-05T17:19:03.237Z",
+    "body": "The Delhi government proposes a two‑stage NEET exam with two attempts per year, incorporating accessibility measures to improve fairness and coordination for candidates.\n\nRead more from the original source: [The Times of India](https://timesofindia.indiatimes.com/city/delhi/delhi-govt-pitches-jee-style-two-stage-neet-two-attempts-a-year/articleshow/136460945.cms)"
   }
 ]
