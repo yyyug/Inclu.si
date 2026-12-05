@@ -68281,5 +68281,73 @@
     "publishedAt": "2026-11-24T13:30:46.000Z",
     "fetchedAt": "2026-12-04T09:16:32.379Z",
     "body": "UK ministers announced a fast‑track for Personal Independence Payment claims, allowing adults in England and Wales with severe or lifelong disabilities to receive benefits more quickly after a welfare system review.\n\nRead more from the original source: [Unknown source](https://www.theguardian.com/uk-news/2026/nov/24/ministers-approve-fast-track-disability-payments-in-england-and-wales)"
+  },
+  {
+    "title": "Table Accessibility Using the PREP Tool",
+    "slug": "table-accessibility-using-the-prep-tool-4c3b90c5",
+    "lang": "en",
+    "summary": "The article explains how to make PDF tables accessible using the PREP tool, covering automatic tagging, setting table headers, previewing, exporting PDFs, and performing accessibility checks.",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "table",
+      "PREP",
+      "accessibility"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-4c3b90c5",
+    "status": "published",
+    "translationOf": "table-accessibility-using-the-prep-tool-zh-4c3b90c5",
+    "publishedAt": "2026-11-30T15:00:30.000Z",
+    "fetchedAt": "2026-12-05T23:19:58.234Z",
+    "body": "The article explains how to make PDF tables accessible using the PREP tool, covering automatic tagging, setting table headers, previewing, exporting PDFs, and performing accessibility checks.\n\nRead more from the original source: [theaccessibilityguy.com](https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool)"
+  },
+  {
+    "title": "Pathways to Disability Empowerment: Creating a Holiday Job Search Game Plan",
+    "slug": "pathways-to-disability-empowerment-creating-a-holiday-job-search-game-plan-9ba41002",
+    "lang": "en",
+    "summary": "The Lighthouse for the Blind offers a free webinar with practical holiday job‑search strategies for blind, DeafBlind, low‑vision, and other disabled job seekers.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "career",
+      "webinar",
+      "blind",
+      "DeafBlind",
+      "low vision",
+      "job search"
+    ],
+    "sourceName": "lhblind.org",
+    "sourceUrl": "https://lhblind.org/holiday-job-search-game-plan",
+    "relatedSources": [
+      {
+        "name": "lhblind.org",
+        "url": "https://lhblind.org/holiday-job-search-game-plan"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://lhblind.org/feed",
+    "ingestProvider": "lhblind.org",
+    "clusterId": "cluster-9ba41002",
+    "status": "published",
+    "translationOf": "pathways-to-disability-empowerment-creating-a-holiday-job-search-game-plan-zh-9ba41002",
+    "publishedAt": "2026-11-09T23:28:17.000Z",
+    "fetchedAt": "2026-12-05T23:19:58.342Z",
+    "body": "The Lighthouse for the Blind offers a free webinar with practical holiday job‑search strategies for blind, DeafBlind, low‑vision, and other disabled job seekers.\n\nRead more from the original source: [lhblind.org](https://lhblind.org/holiday-job-search-game-plan)"
   }
 ]

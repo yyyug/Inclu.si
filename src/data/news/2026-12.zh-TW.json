@@ -9112,5 +9112,68 @@
     "publishedAt": "2026-12-05T16:19:34.000Z",
     "fetchedAt": "2026-12-05T18:57:00.656Z",
     "body": "巴金森氏症護理協會參加了一場致力於賦權殘障人士的會議，強調對患者及更廣泛殘障社群的支持與倡導。\n\n原文來源： [news.google.com](https://petra.gov.jo/ar/news/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%83%D9%86%D8%B3%D9%88%D9%86-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A8%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%AD%D9%88%D9%84-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "Vibe Coding 聽眾應用程式、Good Vibes 播客與 Android 轉換",
+    "slug": "vibe-coding-listener-apps-the-good-vibes-podcast-and-an-android-switch-zh-5e09d81c",
+    "lang": "zh-TW",
+    "summary": "盲人聽眾說明他們如何利用 Claude 與 ChatGPT Codex 開發可及性應用程式，推出全新 Good Vibes 播客，討論 Meta 眼鏡通話錯誤的可能修復，並宣布為提升可及性而改用 Android。",
+    "category": "digital-a11y",
+    "tags": [
+      "blind",
+      "accessible apps",
+      "AI coding",
+      "podcast",
+      "Android",
+      "Meta glasses"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/vibe-coding-listener-apps-the-good-vibes-podcast-and-an-android-switch",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/vibe-coding-listener-apps-the-good-vibes-podcast-and-an-android-switch"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-5e09d81c",
+    "status": "published",
+    "translationOf": "vibe-coding-listener-apps-the-good-vibes-podcast-and-an-android-switch-5e09d81c",
+    "publishedAt": "2026-12-04T17:40:00.000Z",
+    "fetchedAt": "2026-12-05T23:19:41.910Z",
+    "body": "盲人聽眾說明他們如何利用 Claude 與 ChatGPT Codex 開發可及性應用程式，推出全新 Good Vibes 播客，討論 Meta 眼鏡通話錯誤的可能修復，並宣布為提升可及性而改用 Android。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/vibe-coding-listener-apps-the-good-vibes-podcast-and-an-android-switch)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "international-day-of-persons-with-disabilities-apples-new-ad-and-billion-strong-zh-4edd2941",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/international-day-of-persons-with-disabilities-apples-new-ad-and-billion-strong-2",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/international-day-of-persons-with-disabilities-apples-new-ad-and-billion-strong-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-4edd2941",
+    "status": "draft",
+    "translationOf": "international-day-of-persons-with-disabilities-apples-new-ad-and-billion-strong-4edd2941",
+    "publishedAt": "2026-12-03T17:00:32.000Z",
+    "fetchedAt": "2026-12-05T23:19:58.412Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/international-day-of-persons-with-disabilities-apples-new-ad-and-billion-strong-2)"
   }
 ]

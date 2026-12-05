@@ -68281,5 +68281,73 @@
     "publishedAt": "2026-11-24T13:30:46.000Z",
     "fetchedAt": "2026-12-04T09:16:32.379Z",
     "body": "英國部長宣布加速個人獨立付款（PIP）申請，讓英格蘭與威爾斯的嚴重或長期殘疾成年人更快獲得福利，作為福利制度檢討的一部分。\n\n原文來源： [Unknown source](https://www.theguardian.com/uk-news/2026/nov/24/ministers-approve-fast-track-disability-payments-in-england-and-wales)"
+  },
+  {
+    "title": "使用 PREP 工具的表格無障礙化",
+    "slug": "table-accessibility-using-the-prep-tool-zh-4c3b90c5",
+    "lang": "zh-TW",
+    "summary": "本文說明如何使用 PREP 工具提升 PDF 表格的無障礙性，涵蓋自動標記、設定表頭、預覽、匯出 PDF 以及進行無障礙檢查。",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "table",
+      "PREP",
+      "accessibility"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-4c3b90c5",
+    "status": "published",
+    "translationOf": "table-accessibility-using-the-prep-tool-4c3b90c5",
+    "publishedAt": "2026-11-30T15:00:30.000Z",
+    "fetchedAt": "2026-12-05T23:19:58.234Z",
+    "body": "本文說明如何使用 PREP 工具提升 PDF 表格的無障礙性，涵蓋自動標記、設定表頭、預覽、匯出 PDF 以及進行無障礙檢查。\n\n原文來源： [theaccessibilityguy.com](https://theaccessibilityguy.com/table-accessibility-using-the-prep-tool)"
+  },
+  {
+    "title": "通往殘障賦權之路：打造假日求職計畫",
+    "slug": "pathways-to-disability-empowerment-creating-a-holiday-job-search-game-plan-zh-9ba41002",
+    "lang": "zh-TW",
+    "summary": "盲人燈塔機構提供免費線上研討會，為盲人、聽盲、低視力及其他障礙的求職者分享假日期間的實用求職策略。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "career",
+      "webinar",
+      "blind",
+      "DeafBlind",
+      "low vision",
+      "job search"
+    ],
+    "sourceName": "lhblind.org",
+    "sourceUrl": "https://lhblind.org/holiday-job-search-game-plan",
+    "relatedSources": [
+      {
+        "name": "lhblind.org",
+        "url": "https://lhblind.org/holiday-job-search-game-plan"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://lhblind.org/feed",
+    "ingestProvider": "lhblind.org",
+    "clusterId": "cluster-9ba41002",
+    "status": "published",
+    "translationOf": "pathways-to-disability-empowerment-creating-a-holiday-job-search-game-plan-9ba41002",
+    "publishedAt": "2026-11-09T23:28:17.000Z",
+    "fetchedAt": "2026-12-05T23:19:58.342Z",
+    "body": "盲人燈塔機構提供免費線上研討會，為盲人、聽盲、低視力及其他障礙的求職者分享假日期間的實用求職策略。\n\n原文來源： [lhblind.org](https://lhblind.org/holiday-job-search-game-plan)"
   }
 ]
