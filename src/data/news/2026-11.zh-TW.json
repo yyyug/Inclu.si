@@ -68349,5 +68349,40 @@
     "publishedAt": "2026-11-09T23:28:17.000Z",
     "fetchedAt": "2026-12-05T23:19:58.342Z",
     "body": "盲人燈塔機構提供免費線上研討會，為盲人、聽盲、低視力及其他障礙的求職者分享假日期間的實用求職策略。\n\n原文來源： [lhblind.org](https://lhblind.org/holiday-job-search-game-plan)"
+  },
+  {
+    "title": "200名參與者在西雅圖市中心慶祝白杖日",
+    "slug": "200-walkers-celebrate-white-cane-day-in-downtown-seattle-zh-fd6f32d4",
+    "lang": "zh-TW",
+    "summary": "2026年10月17日，約200人於西雅圖市中心參加白杖日步行活動，慶祝盲人與低視力者的獨立、無障礙與貢獻，儘管天氣下雨，活動仍由盲人之光協會主辦。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "white cane",
+      "blind",
+      "low vision",
+      "Seattle",
+      "event",
+      "accessibility"
+    ],
+    "sourceName": "lhblind.org",
+    "sourceUrl": "https://lhblind.org/seattle-white-cane-day-walk-2026",
+    "relatedSources": [
+      {
+        "name": "lhblind.org",
+        "url": "https://lhblind.org/seattle-white-cane-day-walk-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://lhblind.org/feed",
+    "ingestProvider": "lhblind.org",
+    "clusterId": "cluster-fd6f32d4",
+    "status": "published",
+    "translationOf": "200-walkers-celebrate-white-cane-day-in-downtown-seattle-fd6f32d4",
+    "publishedAt": "2026-11-24T00:00:30.000Z",
+    "fetchedAt": "2026-12-06T23:28:15.138Z",
+    "body": "2026年10月17日，約200人於西雅圖市中心參加白杖日步行活動，慶祝盲人與低視力者的獨立、無障礙與貢獻，儘管天氣下雨，活動仍由盲人之光協會主辦。\n\n原文來源： [lhblind.org](https://lhblind.org/seattle-white-cane-day-walk-2026)"
   }
 ]
