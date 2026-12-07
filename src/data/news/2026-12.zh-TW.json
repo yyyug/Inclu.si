@@ -10741,5 +10741,89 @@
     "publishedAt": "2026-12-05T15:30:51.000Z",
     "fetchedAt": "2026-12-06T23:26:50.661Z",
     "body": "一組開源的 Claude Code 程式碼，可自動檢測行動應用程式的無障礙問題、安全漏洞與設定錯誤，這些常是導致 Apple 或 Google 拒絕上架的原因。\n\n原文來源： [Github.com](https://github.com/pinak3748/mobile-app-checks)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "double-tap-hosts-say-second-hand-kit-and-a-free-ai-account-are-enough-to-start-zh-ca442c54",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/double-tap-hosts-say-second-hand-kit-and-a-free-ai-account-are-enough-to-start",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/double-tap-hosts-say-second-hand-kit-and-a-free-ai-account-are-enough-to-start"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-ca442c54",
+    "status": "draft",
+    "translationOf": "double-tap-hosts-say-second-hand-kit-and-a-free-ai-account-are-enough-to-start-ca442c54",
+    "publishedAt": "2026-12-07T13:27:46.000Z",
+    "fetchedAt": "2026-12-07T22:00:45.923Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/double-tap-hosts-say-second-hand-kit-and-a-free-ai-account-are-enough-to-start)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "listener-ian-in-hull-uploads-user-manuals-into-an-ai-app-and-asks-it-questions-zh-1129f878",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/listener-ian-in-hull-uploads-user-manuals-into-an-ai-app-and-asks-it-questions",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/listener-ian-in-hull-uploads-user-manuals-into-an-ai-app-and-asks-it-questions"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-1129f878",
+    "status": "draft",
+    "translationOf": "listener-ian-in-hull-uploads-user-manuals-into-an-ai-app-and-asks-it-questions-1129f878",
+    "publishedAt": "2026-12-07T13:27:08.000Z",
+    "fetchedAt": "2026-12-07T22:00:45.948Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/listener-ian-in-hull-uploads-user-manuals-into-an-ai-app-and-asks-it-questions)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "robby-in-ohio-moves-his-main-number-to-a-pixel-after-mocking-android-switchers-zh-bbb64fb6",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/robby-in-ohio-moves-his-main-number-to-a-pixel-after-mocking-android-switchers",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/robby-in-ohio-moves-his-main-number-to-a-pixel-after-mocking-android-switchers"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-bbb64fb6",
+    "status": "draft",
+    "translationOf": "robby-in-ohio-moves-his-main-number-to-a-pixel-after-mocking-android-switchers-bbb64fb6",
+    "publishedAt": "2026-12-07T13:26:24.000Z",
+    "fetchedAt": "2026-12-07T22:00:45.963Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/robby-in-ohio-moves-his-main-number-to-a-pixel-after-mocking-android-switchers)"
   }
 ]
