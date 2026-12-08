@@ -68384,5 +68384,40 @@
     "publishedAt": "2026-11-24T00:00:30.000Z",
     "fetchedAt": "2026-12-06T23:28:15.138Z",
     "body": "2026年10月17日，約200人於西雅圖市中心參加白杖日步行活動，慶祝盲人與低視力者的獨立、無障礙與貢獻，儘管天氣下雨，活動仍由盲人之光協會主辦。\n\n原文來源： [lhblind.org](https://lhblind.org/seattle-white-cane-day-walk-2026)"
+  },
+  {
+    "title": "網銀盜轉逾百起 警方揭露偽冒短劇App散布Android木馬 犯罪者濫用無障礙權限盜取資金",
+    "slug": "over-100-online-banking-fraud-cases-police-reveal-fake-shortvideo-app-spreading--zh-a971f193",
+    "lang": "zh-TW",
+    "summary": "刑事局披露超過百起網路銀行盜轉案件，源於偽冒短劇App散布Android木馬。該惡意程式濫用Android的無障礙服務（原供輔助技術使用）繞過安全機制，將受害者資金轉走，凸顯無障礙權限的安全風險。",
+    "category": "digital-a11y",
+    "tags": [
+      "Android",
+      "accessibility",
+      "malware",
+      "bank fraud",
+      "security",
+      "assistive technology"
+    ],
+    "sourceName": "iThome",
+    "sourceUrl": "https://www.ithome.com.tw/news/180826",
+    "relatedSources": [
+      {
+        "name": "iThome",
+        "url": "https://www.ithome.com.tw/news/180826"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-a971f193",
+    "status": "published",
+    "translationOf": "over-100-online-banking-fraud-cases-police-reveal-fake-shortvideo-app-spreading--a971f193",
+    "publishedAt": "2026-11-26T08:00:00.000Z",
+    "fetchedAt": "2026-12-08T20:31:06.670Z",
+    "body": "刑事局披露超過百起網路銀行盜轉案件，源於偽冒短劇App散布Android木馬。該惡意程式濫用Android的無障礙服務（原供輔助技術使用）繞過安全機制，將受害者資金轉走，凸顯無障礙權限的安全風險。\n\n原文來源： [iThome](https://www.ithome.com.tw/news/180826)"
   }
 ]

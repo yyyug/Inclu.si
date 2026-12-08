@@ -68384,5 +68384,40 @@
     "publishedAt": "2026-11-24T00:00:30.000Z",
     "fetchedAt": "2026-12-06T23:28:15.138Z",
     "body": "On October 17, 2026, about 200 people gathered in downtown Seattle for the White Cane Day Walk, honoring the independence, accessibility and contributions of people who are blind or have low vision, despite rainy weather. The event was organized by The Lighthouse for the Blind.\n\nRead more from the original source: [lhblind.org](https://lhblind.org/seattle-white-cane-day-walk-2026)"
+  },
+  {
+    "title": "Over 100 Online Banking Fraud Cases: Police Reveal Fake Short‑Video App Spreading Android Trojan, Criminals Exploit Accessibility Permissions to Steal Funds",
+    "slug": "over-100-online-banking-fraud-cases-police-reveal-fake-shortvideo-app-spreading--a971f193",
+    "lang": "en",
+    "summary": "Taiwan’s Criminal Investigation Bureau reported more than one hundred incidents of online‑banking fraud. Police traced the crimes to a counterfeit short‑video app that installed an Android trojan. The malware abused Android’s accessibility services—intended for assistive technology—to bypass security checks and transfer victims’ money, highlighting security risks tied to accessibility permissions.",
+    "category": "digital-a11y",
+    "tags": [
+      "Android",
+      "accessibility",
+      "malware",
+      "bank fraud",
+      "security",
+      "assistive technology"
+    ],
+    "sourceName": "iThome",
+    "sourceUrl": "https://www.ithome.com.tw/news/180826",
+    "relatedSources": [
+      {
+        "name": "iThome",
+        "url": "https://www.ithome.com.tw/news/180826"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-a971f193",
+    "status": "published",
+    "translationOf": "over-100-online-banking-fraud-cases-police-reveal-fake-shortvideo-app-spreading--zh-a971f193",
+    "publishedAt": "2026-11-26T08:00:00.000Z",
+    "fetchedAt": "2026-12-08T20:31:06.670Z",
+    "body": "Taiwan’s Criminal Investigation Bureau reported more than one hundred incidents of online‑banking fraud. Police traced the crimes to a counterfeit short‑video app that installed an Android trojan. The malware abused Android’s accessibility services—intended for assistive technology—to bypass security checks and transfer victims’ money, highlighting security risks tied to accessibility permissions.\n\nRead more from the original source: [iThome](https://www.ithome.com.tw/news/180826)"
   }
 ]
