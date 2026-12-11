@@ -68419,5 +68419,39 @@
     "publishedAt": "2026-11-26T08:00:00.000Z",
     "fetchedAt": "2026-12-08T20:31:06.670Z",
     "body": "Taiwan’s Criminal Investigation Bureau reported more than one hundred incidents of online‑banking fraud. Police traced the crimes to a counterfeit short‑video app that installed an Android trojan. The malware abused Android’s accessibility services—intended for assistive technology—to bypass security checks and transfer victims’ money, highlighting security risks tied to accessibility permissions.\n\nRead more from the original source: [iThome](https://www.ithome.com.tw/news/180826)"
+  },
+  {
+    "title": "Zayed for People of Determination Launches Official 'Naqra' Reading Lab in Al Ain",
+    "slug": "zayed-for-people-of-determination-launches-official-naqra-reading-lab-in-al-ain-1f8aef6b",
+    "lang": "en",
+    "summary": "The Zayed for People of Determination (ZPD) authority has officially launched the 'Naqra' (We Read) reading laboratory in Al Ain, aimed at supporting literacy and learning for individuals with disabilities.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability-accessibility",
+      "reading-lab",
+      "uae",
+      "education"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-1f8aef6b",
+    "status": "published",
+    "translationOf": "zayed-for-people-of-determination-launches-official-naqra-reading-lab-in-al-ain-zh-1f8aef6b",
+    "publishedAt": "2026-11-09T08:00:00.000Z",
+    "fetchedAt": "2026-12-11T03:50:10.158Z",
+    "body": "The Zayed for People of Determination (ZPD) authority has officially launched the 'Naqra' (We Read) reading laboratory in Al Ain, aimed at supporting literacy and learning for individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3)"
   }
 ]

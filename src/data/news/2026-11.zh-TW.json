@@ -68419,5 +68419,39 @@
     "publishedAt": "2026-11-26T08:00:00.000Z",
     "fetchedAt": "2026-12-08T20:31:06.670Z",
     "body": "刑事局披露超過百起網路銀行盜轉案件，源於偽冒短劇App散布Android木馬。該惡意程式濫用Android的無障礙服務（原供輔助技術使用）繞過安全機制，將受害者資金轉走，凸顯無障礙權限的安全風險。\n\n原文來源： [iThome](https://www.ithome.com.tw/news/180826)"
+  },
+  {
+    "title": "薩利赫·本·阿拉伯·納亞夫·扎耶德殘障人士管理局在艾因市正式啟用「Naqra」閱讀實驗室",
+    "slug": "zayed-for-people-of-determination-launches-official-naqra-reading-lab-in-al-ain-zh-1f8aef6b",
+    "lang": "zh-TW",
+    "summary": "扎耶德殘障人士管理局（ZPD）在艾因市正式啟用了名為「Naqra」（我們閱讀）的閱讀實驗室，旨在支持和促進殘障人士的閱讀與學習。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability-accessibility",
+      "reading-lab",
+      "uae",
+      "education"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-1f8aef6b",
+    "status": "published",
+    "translationOf": "zayed-for-people-of-determination-launches-official-naqra-reading-lab-in-al-ain-1f8aef6b",
+    "publishedAt": "2026-11-09T08:00:00.000Z",
+    "fetchedAt": "2026-12-11T03:50:10.158Z",
+    "body": "扎耶德殘障人士管理局（ZPD）在艾因市正式啟用了名為「Naqra」（我們閱讀）的閱讀實驗室，旨在支持和促進殘障人士的閱讀與學習。\n\n原文來源： [news.google.com](https://www.wam.ae/ar/article/c3635bi-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D9%86%D9%82%D8%B1%D8%A3)"
   }
 ]
