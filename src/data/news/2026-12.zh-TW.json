@@ -15096,5 +15096,245 @@
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "fetchedAt": "2026-12-10T01:06:37.190Z",
     "body": "扎耶德残疾人基金会表彰了29名“母职与归属”项目的毕业生，该项目旨在支持阿联酋有残障儿童的母亲。\n\n原文來源： [news.google.com](https://www.emaratalyoum.com/hotline/initiatives/2JN4JQMPHBORDP2KP7AVIVS3EU)"
+  },
+  {
+    "title": "a11y-toolkit 5.57.0 版本發布",
+    "slug": "a11y-toolkit-5570-release-zh-5be24017",
+    "lang": "zh-TW",
+    "summary": "a11y-toolkit 5.57.0 為 AI 程式碼代理提供無障礙層，包含 MCP 伺服器與 CLI，支援 WCAG 2.2 靜態與渲染稽核（對比、目標尺寸 2.5.8、焦點），提供對比計算（配對、CSS 名稱、HSL/RGBA、文字覆蓋影像取樣）並支援 EAA/RD 1112/2018 聲明。",
+    "category": "digital-a11y",
+    "tags": [
+      "WCAG 2.2",
+      "accessibility audit",
+      "contrast",
+      "target size",
+      "focus",
+      "CLI",
+      "AI coding agents"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/a11y-toolkit/5.57.0",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/a11y-toolkit/5.57.0"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-5be24017",
+    "status": "published",
+    "translationOf": "a11y-toolkit-5570-release-5be24017",
+    "publishedAt": "2026-12-10T01:18:14.000Z",
+    "fetchedAt": "2026-12-11T01:38:22.988Z",
+    "body": "a11y-toolkit 5.57.0 為 AI 程式碼代理提供無障礙層，包含 MCP 伺服器與 CLI，支援 WCAG 2.2 靜態與渲染稽核（對比、目標尺寸 2.5.8、焦點），提供對比計算（配對、CSS 名稱、HSL/RGBA、文字覆蓋影像取樣）並支援 EAA/RD 1112/2018 聲明。\n\n原文來源： [Pypi.org](https://pypi.org/project/a11y-toolkit/5.57.0)"
+  },
+  {
+    "title": "《Being Heumann》：閱讀改變殘障權利歷程的活動家劇本",
+    "slug": "being-heumann-read-the-screenplay-about-the-activists-who-changed-the-course-of--zh-2b53d425",
+    "lang": "zh-TW",
+    "summary": "Deadline 報導了新發表的《Being Heumann》劇本，由 Siân Heder 與 Rebekah Taussig 合寫，敘述殘障權利活動家 Judith Heumann 的生平，期望提升影視產業對殘障倡議的認識。",
+    "category": "case-studies",
+    "tags": [
+      "disability rights",
+      "screenplay",
+      "film",
+      "activism",
+      "Judith Heumann"
+    ],
+    "sourceName": "Deadline",
+    "sourceUrl": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282",
+    "relatedSources": [
+      {
+        "name": "Deadline",
+        "url": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-2b53d425",
+    "status": "published",
+    "translationOf": "being-heumann-read-the-screenplay-about-the-activists-who-changed-the-course-of--2b53d425",
+    "publishedAt": "2026-12-09T23:30:00.000Z",
+    "fetchedAt": "2026-12-11T01:38:39.983Z",
+    "body": "Deadline 報導了新發表的《Being Heumann》劇本，由 Siân Heder 與 Rebekah Taussig 合寫，敘述殘障權利活動家 Judith Heumann 的生平，期望提升影視產業對殘障倡議的認識。\n\n原文來源： [Deadline](https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282)"
+  },
+  {
+    "title": "三星全新無障礙功能即使視力正常也很實用",
+    "slug": "samsungs-new-accessibility-feature-is-useful-even-if-you-have-perfect-eyesight-zh-2570e48b",
+    "lang": "zh-TW",
+    "summary": "MakeUseOf 報導三星推出新無障礙設定，可提升螢幕可讀性與導覽功能，對視障使用者有幫助，同時也為視力正常的使用者提供便利。",
+    "category": "assistive-tech",
+    "tags": [
+      "Samsung",
+      "accessibility feature",
+      "digital a11y",
+      "visual impairment",
+      "UI enhancement"
+    ],
+    "sourceName": "Google News",
+    "sourceUrl": "https://consent.google.com/ml?continue=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMicEFVX3lxTFB0YU8zZEpUVVY1UkttcjNQcXRNVThzQXlVWWJXRGQ4ZVg4TkR2enh2R1pZZW5tc1NGZWF4by1VZHZaSno5S0ZwdE12bDFaM3Y2N1BfTWJFQXU1U05KY3dsUXV2andiSGpKRTVqd0hJbzg%3Foc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jASp1Y-tl9K1EGdGhwxJAcC6IDbH_PA33g0OjcAaYj-oCEf_K2Oxu_yPDPpTHBZfwBq82lABVeTApSfjxlsZLjhWWvWsaX4",
+    "relatedSources": [
+      {
+        "name": "Google News",
+        "url": "https://consent.google.com/ml?continue=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMicEFVX3lxTFB0YU8zZEpUVVY1UkttcjNQcXRNVThzQXlVWWJXRGQ4ZVg4TkR2enh2R1pZZW5tc1NGZWF4by1VZHZaSno5S0ZwdE12bDFaM3Y2N1BfTWJFQXU1U05KY3dsUXV2andiSGpKRTVqd0hJbzg%3Foc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jASp1Y-tl9K1EGdGhwxJAcC6IDbH_PA33g0OjcAaYj-oCEf_K2Oxu_yPDPpTHBZfwBq82lABVeTApSfjxlsZLjhWWvWsaX4"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-2570e48b",
+    "status": "published",
+    "translationOf": "samsungs-new-accessibility-feature-is-useful-even-if-you-have-perfect-eyesight-2570e48b",
+    "publishedAt": "2026-12-09T21:00:16.000Z",
+    "fetchedAt": "2026-12-11T01:38:40.021Z",
+    "body": "MakeUseOf 報導三星推出新無障礙設定，可提升螢幕可讀性與導覽功能，對視障使用者有幫助，同時也為視力正常的使用者提供便利。\n\n原文來源： [Google News](https://consent.google.com/ml?continue=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMicEFVX3lxTFB0YU8zZEpUVVY1UkttcjNQcXRNVThzQXlVWWJXRGQ4ZVg4TkR2enh2R1pZZW5tc1NGZWF4by1VZHZaSno5S0ZwdE12bDFaM3Y2N1BfTWJFQXU1U05KY3dsUXV2andiSGpKRTVqd0hJbzg%3Foc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jASp1Y-tl9K1EGdGhwxJAcC6IDbH_PA33g0OjcAaYj-oCEf_K2Oxu_yPDPpTHBZfwBq82lABVeTApSfjxlsZLjhWWvWsaX4)"
+  },
+  {
+    "title": "《Being Heumann》是所有人的無障礙範例",
+    "slug": "being-heumann-is-an-accessibility-example-to-all-zh-6d440c43",
+    "lang": "zh-TW",
+    "summary": "Deadline 的影片評論指出《Being Heumann》應成為好萊塢的標竿，呼籲影視產業提升殘障無障礙設計與真實呈現。",
+    "category": "case-studies",
+    "tags": [
+      "Hollywood",
+      "disability representation",
+      "accessibility example",
+      "film industry",
+      "Judith Heumann"
+    ],
+    "sourceName": "Deadline",
+    "sourceUrl": "https://deadline.com/video/being-heumann-disability-accessibility-hollywood-change",
+    "relatedSources": [
+      {
+        "name": "Deadline",
+        "url": "https://deadline.com/video/being-heumann-disability-accessibility-hollywood-change"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-6d440c43",
+    "status": "published",
+    "translationOf": "being-heumann-is-an-accessibility-example-to-all-6d440c43",
+    "publishedAt": "2026-12-09T20:51:47.000Z",
+    "fetchedAt": "2026-12-11T01:38:40.057Z",
+    "body": "Deadline 的影片評論指出《Being Heumann》應成為好萊塢的標竿，呼籲影視產業提升殘障無障礙設計與真實呈現。\n\n原文來源： [Deadline](https://deadline.com/video/being-heumann-disability-accessibility-hollywood-change)"
+  },
+  {
+    "title": "哈里亞納允許私立學校選擇安裝升降機或坡道",
+    "slug": "haryana-allows-private-schools-to-opt-for-lifts-or-ramps-zh-b20aeaf3",
+    "lang": "zh-TW",
+    "summary": "哈里亞納州修訂學校規則，允許私立學校安裝升降機或坡道，以提升對身障學生的無障礙環境，並規定被開除學生可向區教育官員申訴。",
+    "category": "laws-rights",
+    "tags": [
+      "lifts",
+      "ramps",
+      "schools",
+      "accessibility",
+      "India"
+    ],
+    "sourceName": "The Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-allows-private-schools-to-opt-for-lifts-or-ramps/articleshow/136604090.cms",
+    "relatedSources": [
+      {
+        "name": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-allows-private-schools-to-opt-for-lifts-or-ramps/articleshow/136604090.cms"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-b20aeaf3",
+    "status": "published",
+    "translationOf": "haryana-allows-private-schools-to-opt-for-lifts-or-ramps-b20aeaf3",
+    "publishedAt": "2026-12-09T19:18:32.000Z",
+    "fetchedAt": "2026-12-11T01:38:48.976Z",
+    "body": "哈里亞納州修訂學校規則，允許私立學校安裝升降機或坡道，以提升對身障學生的無障礙環境，並規定被開除學生可向區教育官員申訴。\n\n原文來源： [The Times of India](https://timesofindia.indiatimes.com/city/gurgaon/haryana-allows-private-schools-to-opt-for-lifts-or-ramps/articleshow/136604090.cms)"
+  },
+  {
+    "title": "屏大生陳冠廷敲出智慧導航 跨越肢體限制",
+    "slug": "pingtung-university-student-develops-smart-navigation-system-for-wheelchair-user-zh-1689c3b2",
+    "lang": "zh-TW",
+    "summary": "屏東大學資訊管理系四年級生陳冠廷開發「智行無礙─即時視覺避障與智慧導航系統」，專為輪椅族設計，克服肌肉萎縮以單指點選程式碼，於資訊學院實務專題成果競賽奪得亞軍。",
+    "category": "assistive-tech",
+    "tags": [
+      "wheelchair",
+      "navigation",
+      "assistive technology",
+      "student",
+      "Taiwan"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_76fb143e-ebb2-45b6-b4bb-6f346468e4a1",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_76fb143e-ebb2-45b6-b4bb-6f346468e4a1"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-1689c3b2",
+    "status": "published",
+    "translationOf": "pingtung-university-student-develops-smart-navigation-system-for-wheelchair-user-1689c3b2",
+    "publishedAt": "2026-12-09T12:59:24.000Z",
+    "fetchedAt": "2026-12-11T01:38:49.004Z",
+    "body": "屏東大學資訊管理系四年級生陳冠廷開發「智行無礙─即時視覺避障與智慧導航系統」，專為輪椅族設計，克服肌肉萎縮以單指點選程式碼，於資訊學院實務專題成果競賽奪得亞軍。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_76fb143e-ebb2-45b6-b4bb-6f346468e4a1)"
+  },
+  {
+    "title": "電梯鏡子竟是後視鏡！不只整理儀容　背後藏貼心無障礙設計",
+    "slug": "elevator-mirrors-serve-as-rearview-mirrors-more-than-grooming-they-hide-thoughtf-zh-dfba1b33",
+    "lang": "zh-TW",
+    "summary": "本文指出，住宅大樓電梯內的鏡子除了讓乘客整理儀容外，亦具備無障礙設計意義，提供視覺提示與方向感，協助有視力或行動需求的使用者，提升整體友善性。",
+    "category": "physical-design",
+    "tags": [
+      "elevator",
+      "mirror",
+      "accessibility",
+      "design",
+      "built environment"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E6%A2%AF%E9%8F%A1%E5%AD%90%E7%AB%9F%E6%98%AF%E5%BE%8C%E8%A6%96%E9%8F%A1%EF%BC%81%E4%B8%8D%E5%8F%AA%E6%95%B4%E7%90%86%E5%84%80%E5%AE%B9-%E8%83%8C%E5%BE%8C%E8%97%8F%E8%B2%BC%E5%BF%83%E7%84%A1%E9%9A%9C%E7%A4%99%E8%A8%AD%E8%A8%88-060640214.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E6%A2%AF%E9%8F%A1%E5%AD%90%E7%AB%9F%E6%98%AF%E5%BE%8C%E8%A6%96%E9%8F%A1%EF%BC%81%E4%B8%8D%E5%8F%AA%E6%95%B4%E7%90%86%E5%84%80%E5%AE%B9-%E8%83%8C%E5%BE%8C%E8%97%8F%E8%B2%BC%E5%BF%83%E7%84%A1%E9%9A%9C%E7%A4%99%E8%A8%AD%E8%A8%88-060640214.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-dfba1b33",
+    "status": "published",
+    "translationOf": "elevator-mirrors-serve-as-rearview-mirrors-more-than-grooming-they-hide-thoughtf-dfba1b33",
+    "publishedAt": "2026-12-09T06:06:40.000Z",
+    "fetchedAt": "2026-12-11T01:38:57.667Z",
+    "body": "本文指出，住宅大樓電梯內的鏡子除了讓乘客整理儀容外，亦具備無障礙設計意義，提供視覺提示與方向感，協助有視力或行動需求的使用者，提升整體友善性。\n\n原文來源： [Yahoo Entertainment](https://tw.stock.yahoo.com/news/%E9%9B%BB%E6%A2%AF%E9%8F%A1%E5%AD%90%E7%AB%9F%E6%98%AF%E5%BE%8C%E8%A6%96%E9%8F%A1%EF%BC%81%E4%B8%8D%E5%8F%AA%E6%95%B4%E7%90%86%E5%84%80%E5%AE%B9-%E8%83%8C%E5%BE%8C%E8%97%8F%E8%B2%BC%E5%BF%83%E7%84%A1%E9%9A%9C%E7%A4%99%E8%A8%AD%E8%A8%88-060640214.html)"
   }
 ]
