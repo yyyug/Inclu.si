@@ -17478,5 +17478,972 @@
     "publishedAt": "2026-12-12T00:02:03.000Z",
     "fetchedAt": "2026-12-12T01:40:30.732Z",
     "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/meghanne-storey-sock-drive-youthcare)"
+  },
+  {
+    "title": "就業與殘疾：法國失業數字為何上升",
+    "slug": "employment-and-disability-why-unemployment-figures-are-rising-in-france-zh-e867d454",
+    "lang": "zh-TW",
+    "summary": "2025年，法國失業者中殘疾人士的註冊量激增11.8%，達到57萬名符合雇傭義務的申請者。但這一增長主要歸因於自動註冊制度的改革，而非就業狀況惡化。",
+    "category": "laws-rights",
+    "tags": [
+      "employment",
+      "disability rights",
+      "france",
+      "statistics"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-emploi-et-handicap-pourquoi-les-chiffres-du-chomage-montent-40128.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-emploi-et-handicap-pourquoi-les-chiffres-du-chomage-montent-40128.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-e867d454",
+    "status": "published",
+    "translationOf": "employment-and-disability-why-unemployment-figures-are-rising-in-france-e867d454",
+    "publishedAt": "2026-12-11T13:03:49.000Z",
+    "fetchedAt": "2026-12-12T03:41:45.703Z",
+    "body": "2025年，法國失業者中殘疾人士的註冊量激增11.8%，達到57萬名符合雇傭義務的申請者。但這一增長主要歸因於自動註冊制度的改革，而非就業狀況惡化。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-emploi-et-handicap-pourquoi-les-chiffres-du-chomage-montent-40128.php)"
+  },
+  {
+    "title": "里昂舉辦公民會議，構建適合所有殘疾人使用的城市",
+    "slug": "lyon-launches-citizens-convention-to-design-a-city-accessible-to-all-zh-9c462cb7",
+    "lang": "zh-TW",
+    "summary": "里昂舉行了一場公民會議，100名居民參與（其中三分之一受影響），正在起草更具包容性城市的建議。相關成果將於4月6日提交給市長。",
+    "category": "physical-design",
+    "tags": [
+      "urban planning",
+      "inclusion",
+      "lyon",
+      "citizen participation"
+    ],
+    "sourceName": "faire-face.fr",
+    "sourceUrl": "https://www.faire-face.fr/2026/12/11/a-lyon-une-convention-citoyenne-imagine-une-ville-adaptee-a-tous-les-handicaps",
+    "relatedSources": [
+      {
+        "name": "faire-face.fr",
+        "url": "https://www.faire-face.fr/2026/12/11/a-lyon-une-convention-citoyenne-imagine-une-ville-adaptee-a-tous-les-handicaps"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://faire-face.fr/feed",
+    "ingestProvider": "faire-face.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-9c462cb7",
+    "status": "published",
+    "translationOf": "lyon-launches-citizens-convention-to-design-a-city-accessible-to-all-9c462cb7",
+    "publishedAt": "2026-12-11T10:31:50.000Z",
+    "fetchedAt": "2026-12-12T03:41:45.732Z",
+    "body": "里昂舉行了一場公民會議，100名居民參與（其中三分之一受影響），正在起草更具包容性城市的建議。相關成果將於4月6日提交給市長。\n\n原文來源： [faire-face.fr](https://www.faire-face.fr/2026/12/11/a-lyon-une-convention-citoyenne-imagine-une-ville-adaptee-a-tous-les-handicaps)"
+  },
+  {
+    "title": "巴斯底ESAT殘疾工作者因低工資發起首次罷工",
+    "slug": "disabled-workers-at-esat-bastille-launch-first-strike-over-low-wages-zh-bf0722f9",
+    "lang": "zh-TW",
+    "summary": "巴斯底ESAT（殘疾人支援就業機構）的工作者發起首次罷工。他們指出，儘管每週工作35小時，仍依賴補貼維持生計。值得注意的是，此类機構的工作者罷工權利直到2024年才獲正式承認。",
+    "category": "laws-rights",
+    "tags": [
+      "labor rights",
+      "esat",
+      "strikes",
+      "wage equality"
+    ],
+    "sourceName": "lemonde.fr",
+    "sourceUrl": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html",
+    "relatedSources": [
+      {
+        "name": "lemonde.fr",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.lemonde.fr/handicap/rss_full.xml",
+    "ingestProvider": "lemonde.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-bf0722f9",
+    "status": "published",
+    "translationOf": "disabled-workers-at-esat-bastille-launch-first-strike-over-low-wages-bf0722f9",
+    "publishedAt": "2026-12-11T16:32:52.000Z",
+    "fetchedAt": "2026-12-12T03:41:45.758Z",
+    "body": "巴斯底ESAT（殘疾人支援就業機構）的工作者發起首次罷工。他們指出，儘管每週工作35小時，仍依賴補貼維持生計。值得注意的是，此类機構的工作者罷工權利直到2024年才獲正式承認。\n\n原文來源： [lemonde.fr](https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html)"
+  },
+  {
+    "title": "CERMI 婦女基金會要求將交叉歧視列為殘疾政策優先事項",
+    "slug": "fundacion-cermi-mujeres-demands-intersectional-discrimination-be-a-priority-in-d-zh-67b4c0d4",
+    "lang": "zh-TW",
+    "summary": "CERMI 婦女基金會主張公共政策應將交叉歧視置於優先地位，特別關注殘障女性和女童面臨的障礙。該組織強調需落實《殘疾人權公約》，重點關注司法准入、暴力保護和生育自主權，確保支持服務是可及且獨立的。",
+    "category": "laws-rights",
+    "tags": [
+      "women with disabilities",
+      "intersectional discrimination",
+      "UN CRPD",
+      "access to justice",
+      "reproductive rights"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/fundacion-cermi-mujeres-reclama-que-la-discriminacion-interseccional-sea-una-prioridad-en",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/fundacion-cermi-mujeres-reclama-que-la-discriminacion-interseccional-sea-una-prioridad-en"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-67b4c0d4",
+    "status": "published",
+    "translationOf": "fundacion-cermi-mujeres-demands-intersectional-discrimination-be-a-priority-in-d-67b4c0d4",
+    "publishedAt": "2026-12-11T10:16:55.000Z",
+    "fetchedAt": "2026-12-12T03:41:53.304Z",
+    "body": "CERMI 婦女基金會主張公共政策應將交叉歧視置於優先地位，特別關注殘障女性和女童面臨的障礙。該組織強調需落實《殘疾人權公約》，重點關注司法准入、暴力保護和生育自主權，確保支持服務是可及且獨立的。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/fundacion-cermi-mujeres-reclama-que-la-discriminacion-interseccional-sea-una-prioridad-en)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-2a74ebb7-zh-2a74ebb7",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d9%89-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%89-%d9%8a%d8%b3%d8%aa%d8%b6%d9%8a",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d9%89-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%89-%d9%8a%d8%b3%d8%aa%d8%b6%d9%8a"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-2a74ebb7",
+    "status": "draft",
+    "translationOf": "story-2a74ebb7-2a74ebb7",
+    "publishedAt": "2026-12-11T14:46:46.000Z",
+    "fetchedAt": "2026-12-12T03:41:53.345Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d9%89-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%89-%d9%8a%d8%b3%d8%aa%d8%b6%d9%8a)"
+  },
+  {
+    "title": "加薩的殘障問題：戰爭使殘障人數翻倍，恢復日常生活是一場持久戰",
+    "slug": "disability-in-gaza-a-daily-battle-to-restore-life-as-war-duplicates-disability-n-zh-669b08a9",
+    "lang": "zh-TW",
+    "summary": "一名巴勒斯坦官員指出，加薩戰爭使殘障人士數量顯著增加，使殘障問題成為超越醫療層面的國家議題。目前的情況被描述為一場恢復正常生活和應對擴大的殘障危機的日常鬥爭。",
+    "category": "general",
+    "tags": [
+      "Gaza",
+      "conflict",
+      "disability crisis",
+      "humanitarian"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.youm7.com/story/2026/12/11/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AD%D8%B1%D8%A8-%D9%84%D8%A7-%D8%AA%D9%86%D8%AA%D9%87%D9%89-%D8%B9%D9%86%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%88%D9%85%D8%B9%D8%B1%D9%83%D8%A9/7651071",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.youm7.com/story/2026/12/11/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AD%D8%B1%D8%A8-%D9%84%D8%A7-%D8%AA%D9%86%D8%AA%D9%87%D9%89-%D8%B9%D9%86%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%88%D9%85%D8%B9%D8%B1%D9%83%D8%A9/7651071"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-669b08a9",
+    "status": "published",
+    "translationOf": "disability-in-gaza-a-daily-battle-to-restore-life-as-war-duplicates-disability-n-669b08a9",
+    "publishedAt": "2026-12-11T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T03:41:53.381Z",
+    "body": "一名巴勒斯坦官員指出，加薩戰爭使殘障人士數量顯著增加，使殘障問題成為超越醫療層面的國家議題。目前的情況被描述為一場恢復正常生活和應對擴大的殘障危機的日常鬥爭。\n\n原文來源： [news.google.com](https://www.youm7.com/story/2026/12/11/%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AD%D8%B1%D8%A8-%D9%84%D8%A7-%D8%AA%D9%86%D8%AA%D9%87%D9%89-%D8%B9%D9%86%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%88%D9%85%D8%B9%D8%B1%D9%83%D8%A9/7651071)"
+  },
+  {
+    "title": "Play AFL 支持残障人士",
+    "slug": "play-afl-supports-people-with-disability-zh-14f7077f",
+    "lang": "zh-TW",
+    "summary": "Play AFL 概述了專為支持殘障人士而設的計劃和資源，促進其參與澳洲欖球聯賽活動。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "sports",
+      "inclusion",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://play.afl/ar/play/local-footy/disability-inclusion/supporting-people-with-disability",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://play.afl/ar/play/local-footy/disability-inclusion/supporting-people-with-disability"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-14f7077f",
+    "status": "published",
+    "translationOf": "play-afl-supports-people-with-disability-14f7077f",
+    "publishedAt": "2026-12-12T00:01:10.000Z",
+    "fetchedAt": "2026-12-12T03:41:59.194Z",
+    "body": "Play AFL 概述了專為支持殘障人士而設的計劃和資源，促進其參與澳洲欖球聯賽活動。\n\n原文來源： [news.google.com](https://play.afl/ar/play/local-footy/disability-inclusion/supporting-people-with-disability)"
+  },
+  {
+    "title": "亞美尼亞國民議會分享賦能殘障人士經驗",
+    "slug": "armenian-national-assembly-exchanges-experience-on-empowering-persons-with-disab-zh-5410b07f",
+    "lang": "zh-TW",
+    "summary": "亞美尼亞國民議會指出，分享賦能殘障人士的經驗有助於豐富與阿聯酋的双邊關係。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "diplomacy",
+      "empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wam.ae/ar/article/3d0zeg06-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%AE%D8%A8%D8%B1%D8%A7%D8%AA-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wam.ae/ar/article/3d0zeg06-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%AE%D8%A8%D8%B1%D8%A7%D8%AA-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5410b07f",
+    "status": "published",
+    "translationOf": "armenian-national-assembly-exchanges-experience-on-empowering-persons-with-disab-5410b07f",
+    "publishedAt": "2026-12-11T21:04:27.000Z",
+    "fetchedAt": "2026-12-12T03:41:59.231Z",
+    "body": "亞美尼亞國民議會指出，分享賦能殘障人士的經驗有助於豐富與阿聯酋的双邊關係。\n\n原文來源： [news.google.com](https://www.wam.ae/ar/article/3d0zeg06-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%AE%D8%A8%D8%B1%D8%A7%D8%AA-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "organoides-des-mini-organes-pour-tester-les-traitements-zh-159d1543",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-organoides-des-mini-organes-pour-tester-les-traitements-40125.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-organoides-des-mini-organes-pour-tester-les-traitements-40125.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-159d1543",
+    "status": "draft",
+    "translationOf": "organoides-des-mini-organes-pour-tester-les-traitements-159d1543",
+    "publishedAt": "2026-12-11T07:00:53.000Z",
+    "fetchedAt": "2026-12-12T03:42:21.683Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-organoides-des-mini-organes-pour-tester-les-traitements-40125.php)"
+  },
+  {
+    "title": "El Saliente 協會開放阿爾梅里亞農村地區個人協助計劃申請",
+    "slug": "el-saliente-association-opens-applications-for-rural-personal-assistance-program-zh-99966606",
+    "lang": "zh-TW",
+    "summary": "El Saliente 協會已開放申請阿爾梅里亞省農村地區的個人協助計劃，提供 30 個免費名額給有身心障礙或依賴狀態的居民。該計劃由 +RURAL 2025 倡議資助，旨在透過居家支援強化自主性、社會融入及生活品質，同時亦促進當地照顧領域的就業機會。",
+    "category": "laws-rights",
+    "tags": [
+      "personal-assistance",
+      "rural-accessibility",
+      "social-inclusion",
+      "autonomy",
+      "disability-services"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/el-saliente-abre-el-plazo-para-solicitar-las-plazas-del-programa-de-asistencia-personal-en",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/el-saliente-abre-el-plazo-para-solicitar-las-plazas-del-programa-de-asistencia-personal-en"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-99966606",
+    "status": "published",
+    "translationOf": "el-saliente-association-opens-applications-for-rural-personal-assistance-program-99966606",
+    "publishedAt": "2026-12-11T09:56:54.000Z",
+    "fetchedAt": "2026-12-12T03:42:21.721Z",
+    "body": "El Saliente 協會已開放申請阿爾梅里亞省農村地區的個人協助計劃，提供 30 個免費名額給有身心障礙或依賴狀態的居民。該計劃由 +RURAL 2025 倡議資助，旨在透過居家支援強化自主性、社會融入及生活品質，同時亦促進當地照顧領域的就業機會。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/el-saliente-abre-el-plazo-para-solicitar-las-plazas-del-programa-de-asistencia-personal-en)"
+  },
+  {
+    "title": "沙爾基亞省長接收身心障礙者輔助器具及支援物資",
+    "slug": "sharqia-governor-receives-assistive-devices-and-support-for-persons-with-disabil-zh-79677a35",
+    "lang": "zh-TW",
+    "summary": "沙爾基亞省長見證了向省內身心障礙者發放賠償性輔助器具及行動與聽力輔助設備的儀式。該計劃由 Misr Al-Khair 基金會與 Misr 銀行提供 200 萬埃及鎊資助，旨在滿足使用者需求，改善生活品質，並促進殘障人士的社会融入與參與。",
+    "category": "assistive-tech",
+    "tags": [
+      "assistive-devices",
+      "mobility-aid",
+      "hearing-aid",
+      "social-integration",
+      "governance-support"
+    ],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%a8%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d9%88%d8%a8%d9%82%d9%8a%d9%85%d8%a9-2-%d9%85",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%a8%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d9%88%d8%a8%d9%82%d9%8a%d9%85%d8%a9-2-%d9%85"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-79677a35",
+    "status": "published",
+    "translationOf": "sharqia-governor-receives-assistive-devices-and-support-for-persons-with-disabil-79677a35",
+    "publishedAt": "2026-12-11T14:44:25.000Z",
+    "fetchedAt": "2026-12-12T03:42:21.758Z",
+    "body": "沙爾基亞省長見證了向省內身心障礙者發放賠償性輔助器具及行動與聽力輔助設備的儀式。該計劃由 Misr Al-Khair 基金會與 Misr 銀行提供 200 萬埃及鎊資助，旨在滿足使用者需求，改善生活品質，並促進殘障人士的社会融入與參與。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%a8%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d9%88%d8%a8%d9%82%d9%8a%d9%85%d8%a9-2-%d9%85)"
+  },
+  {
+    "title": "疑似侵犯身障者",
+    "slug": "alleged-sexual-assault-of-a-person-with-a-disability-zh-28e64a9f",
+    "lang": "zh-TW",
+    "summary": "報導指出一名三十多歲的身障人士疑似遭受性侵犯，凸顯身心障礙者面臨的弱勢與被侵害風險。",
+    "category": "case-studies",
+    "tags": [
+      "sexual-violence",
+      "disability-crisis",
+      "abuse"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.hespress.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86%D9%8A-%D8%B0%D9%8A-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-1854123.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.hespress.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86%D9%8A-%D8%B0%D9%8A-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-1854123.html"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-28e64a9f",
+    "status": "published",
+    "translationOf": "alleged-sexual-assault-of-a-person-with-a-disability-28e64a9f",
+    "publishedAt": "2026-12-11T15:35:42.000Z",
+    "fetchedAt": "2026-12-12T03:42:23.894Z",
+    "body": "報導指出一名三十多歲的身障人士疑似遭受性侵犯，凸顯身心障礙者面臨的弱勢與被侵害風險。\n\n原文來源： [news.google.com](https://www.hespress.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86%D9%8A-%D8%B0%D9%8A-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-1854123.html)"
+  },
+  {
+    "title": "身障者因照護人員行為開始吸菸",
+    "slug": "person-with-disability-starts-smoking-due-to-care-workers-behavior-zh-7a6fe9ef",
+    "lang": "zh-TW",
+    "summary": "報導討論一名身障者因照護人員的行為或疏忽而開始吸菸，引發對照護品質及對身障者支持措施的關注。",
+    "category": "case-studies",
+    "tags": [
+      "care-quality",
+      "behavioral-issues",
+      "disability-support"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alkompis.se/news/%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%85%D9%88",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alkompis.se/news/%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%85%D9%88"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-7a6fe9ef",
+    "status": "published",
+    "translationOf": "person-with-disability-starts-smoking-due-to-care-workers-behavior-7a6fe9ef",
+    "publishedAt": "2026-12-11T14:36:02.000Z",
+    "fetchedAt": "2026-12-12T03:42:23.919Z",
+    "body": "報導討論一名身障者因照護人員的行為或疏忽而開始吸菸，引發對照護品質及對身障者支持措施的關注。\n\n原文來源： [news.google.com](https://alkompis.se/news/%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%85%D9%88)"
+  },
+  {
+    "title": "CERMI 與 CERMI 女性基金會推動由殘疾人士主導的包容性志願服務模式",
+    "slug": "cermi-and-cermi-womens-foundation-promote-inclusive-volunteerism-led-by-persons--zh-74e9fa8f",
+    "lang": "zh-TW",
+    "summary": "CERMI 與 CERMI 女性基金會主張從傳統輔助型志願服務轉向包容性模式，讓殘疾人士成為主動參與者而非僅為受助者。該舉措於「國際人權日」推出，強調在平等條件下參與，並指出組織與文化障礙。2030 年戰略重點在於無障礙、鄉村包容性及保護志願者權利。最新研究《CERMI 志願動力》支持將殘疾人視為社會變革推動者。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "volunteering",
+      "inclusion",
+      "disability-rights",
+      "CERMI",
+      "social-participation"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/cermi-y-fundacion-cermi-mujeres-impulsan-un-modelo-de-voluntariado-liderado-por-personas",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/cermi-y-fundacion-cermi-mujeres-impulsan-un-modelo-de-voluntariado-liderado-por-personas"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-74e9fa8f",
+    "status": "published",
+    "translationOf": "cermi-and-cermi-womens-foundation-promote-inclusive-volunteerism-led-by-persons--74e9fa8f",
+    "publishedAt": "2026-12-11T09:52:11.000Z",
+    "fetchedAt": "2026-12-12T03:42:26.762Z",
+    "body": "CERMI 與 CERMI 女性基金會主張從傳統輔助型志願服務轉向包容性模式，讓殘疾人士成為主動參與者而非僅為受助者。該舉措於「國際人權日」推出，強調在平等條件下參與，並指出組織與文化障礙。2030 年戰略重點在於無障礙、鄉村包容性及保護志願者權利。最新研究《CERMI 志願動力》支持將殘疾人視為社會變革推動者。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/cermi-y-fundacion-cermi-mujeres-impulsan-un-modelo-de-voluntariado-liderado-por-personas)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-e12c6871-zh-e12c6871",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d8%ac%d8%a7%d8%a6%d8%b2%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%85%d9%86-%d8%af%d9%85%d9%8a",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d8%ac%d8%a7%d8%a6%d8%b2%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%85%d9%86-%d8%af%d9%85%d9%8a"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e12c6871",
+    "status": "draft",
+    "translationOf": "story-e12c6871-e12c6871",
+    "publishedAt": "2026-12-11T14:38:03.000Z",
+    "fetchedAt": "2026-12-12T03:42:26.787Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d8%ac%d8%a7%d8%a6%d8%b2%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%85%d9%86-%d8%af%d9%85%d9%8a)"
+  },
+  {
+    "title": "殘疾人身份證將依據醫療、社會及功能評估發給",
+    "slug": "disability-card-issuance-to-be-based-on-medical-social-and-functional-assessment-zh-f63106bb",
+    "lang": "zh-TW",
+    "summary": "官員宣布，殘疾人身份證將依據包括醫療、社會及功能評估在內的綜合評估流程發給，以確保對殘疾類別進行更準確的界定。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "assessment",
+      "identification",
+      "regulation"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alalam24.press.ma/273562",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alalam24.press.ma/273562"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f63106bb",
+    "status": "published",
+    "translationOf": "disability-card-issuance-to-be-based-on-medical-social-and-functional-assessment-f63106bb",
+    "publishedAt": "2026-12-11T13:56:14.000Z",
+    "fetchedAt": "2026-12-12T03:42:29.281Z",
+    "body": "官員宣布，殘疾人身份證將依據包括醫療、社會及功能評估在內的綜合評估流程發給，以確保對殘疾類別進行更準確的界定。\n\n原文來源： [news.google.com](https://alalam24.press.ma/273562)"
+  },
+  {
+    "title": "Ijlan活動呼籲消除障礙以促進身心障礙人士融入",
+    "slug": "events-in-ijlan-call-for-removing-barriers-to-inclusion-of-people-with-disabilit-zh-c3847910",
+    "lang": "zh-TW",
+    "summary": "約旦Ijlan舉行的社區活動呼籲消除各種阻礙身心障礙人士參與公共生活與社會融合的障礙。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "inclusion",
+      "advocacy",
+      "community",
+      "barriers"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://menafn.com/arabic/1112100685/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%95%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://menafn.com/arabic/1112100685/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%95%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c3847910",
+    "status": "published",
+    "translationOf": "events-in-ijlan-call-for-removing-barriers-to-inclusion-of-people-with-disabilit-c3847910",
+    "publishedAt": "2026-12-11T12:11:12.000Z",
+    "fetchedAt": "2026-12-12T03:42:29.306Z",
+    "body": "約旦Ijlan舉行的社區活動呼籲消除各種阻礙身心障礙人士參與公共生活與社會融合的障礙。\n\n原文來源： [news.google.com](https://menafn.com/arabic/1112100685/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%95%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "當融合成為文化：殘疾人接納觀念的範式轉移",
+    "slug": "when-inclusion-becomes-culture-shifting-paradigms-in-disability-acceptance-zh-f45b33aa",
+    "lang": "zh-TW",
+    "summary": "一篇評論文章探討殘疾人融合如何從法律要求轉變為根深蒂固的文化規範，強調社會態度在促進真正接納方面的重要性。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "cultural shift",
+      "attitudes",
+      "inclusion",
+      "opinion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.albayan.ae/opinions/articles/1571055",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.albayan.ae/opinions/articles/1571055"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f45b33aa",
+    "status": "published",
+    "translationOf": "when-inclusion-becomes-culture-shifting-paradigms-in-disability-acceptance-f45b33aa",
+    "publishedAt": "2026-12-10T22:03:00.000Z",
+    "fetchedAt": "2026-12-12T03:42:29.329Z",
+    "body": "一篇評論文章探討殘疾人融合如何從法律要求轉變為根深蒂固的文化規範，強調社會態度在促進真正接納方面的重要性。\n\n原文來源： [news.google.com](https://www.albayan.ae/opinions/articles/1571055)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "red-soledades-reconoce-cinco-iniciativas-innovadoras-para-combatir-la-soledad-no-zh-7817e6ea",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/red-soledades-reconoce-cinco-iniciativas-innovadoras-para-combatir-la-soledad-no-deseada",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/red-soledades-reconoce-cinco-iniciativas-innovadoras-para-combatir-la-soledad-no-deseada"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-7817e6ea",
+    "status": "draft",
+    "translationOf": "red-soledades-reconoce-cinco-iniciativas-innovadoras-para-combatir-la-soledad-no-7817e6ea",
+    "publishedAt": "2026-12-11T09:43:03.000Z",
+    "fetchedAt": "2026-12-12T03:42:31.484Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/red-soledades-reconoce-cinco-iniciativas-innovadoras-para-combatir-la-soledad-no-deseada)"
+  },
+  {
+    "title": "費尤姆省長向一名患有多種障礙的少女捐贈電動輪椅",
+    "slug": "faiyum-governor-delivers-electric-wheelchair-to-girl-with-multiple-disabilities-zh-f80d2859",
+    "lang": "zh-TW",
+    "summary": "埃及費尤姆省長向一名患有表皮鬆解症、重度貧血和肌肉萎縮的年輕女性提供了一台電動輪椅。此輔助器材是由「Misr Al-Khair」基金會於公民服務會議上響應其請求後提供的，突顯了社會福利在為重度障礙人士提供行動支持方面發揮的作用。",
+    "category": "assistive-tech",
+    "tags": [
+      "wheelchair",
+      "mobility",
+      "social-welfare",
+      "egypt",
+      "epidermolysis-bullosa"
+    ],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a7%d9%84%d9%81%d9%8a%d9%88%d9%85-%d9%8a%d9%8f%d8%b3%d9%84%d9%85-%d9%83%d8%b1%d8%b3%d9%8a-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a6%d9%8a-%d9%84%d9%81%d8%aa%d8%a7%d8%a9",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a7%d9%84%d9%81%d9%8a%d9%88%d9%85-%d9%8a%d9%8f%d8%b3%d9%84%d9%85-%d9%83%d8%b1%d8%b3%d9%8a-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a6%d9%8a-%d9%84%d9%81%d8%aa%d8%a7%d8%a9"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f80d2859",
+    "status": "published",
+    "translationOf": "faiyum-governor-delivers-electric-wheelchair-to-girl-with-multiple-disabilities-f80d2859",
+    "publishedAt": "2026-12-11T14:33:47.000Z",
+    "fetchedAt": "2026-12-12T03:42:31.515Z",
+    "body": "埃及費尤姆省長向一名患有表皮鬆解症、重度貧血和肌肉萎縮的年輕女性提供了一台電動輪椅。此輔助器材是由「Misr Al-Khair」基金會於公民服務會議上響應其請求後提供的，突顯了社會福利在為重度障礙人士提供行動支持方面發揮的作用。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a7%d9%84%d9%81%d9%8a%d9%88%d9%85-%d9%8a%d9%8f%d8%b3%d9%84%d9%85-%d9%83%d8%b1%d8%b3%d9%8a-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a6%d9%8a-%d9%84%d9%81%d8%aa%d8%a7%d8%a9)"
+  },
+  {
+    "title": "涉嫌對殘障人士的性侵犯導致達赫拉安全部門出動",
+    "slug": "alleged-sexual-assault-against-a-person-with-a-disability-prompts-security-actio-zh-d6f0bb8d",
+    "lang": "zh-TW",
+    "summary": "安全部隊已採取行動，回應在達赫拉對一名殘障人士涉嫌性侵犯的指控，突顯了殘障人士在脆弱情境下面臨的嚴重事件。",
+    "category": "case-studies",
+    "tags": [
+      "disability",
+      "security",
+      "victimology"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://ahdatdakhla.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%B4%D8%AE%D8%B5-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://ahdatdakhla.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%B4%D8%AE%D8%B5-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-d6f0bb8d",
+    "status": "published",
+    "translationOf": "alleged-sexual-assault-against-a-person-with-a-disability-prompts-security-actio-d6f0bb8d",
+    "publishedAt": "2026-12-11T16:32:51.000Z",
+    "fetchedAt": "2026-12-12T03:42:34.157Z",
+    "body": "安全部隊已採取行動，回應在達赫拉對一名殘障人士涉嫌性侵犯的指控，突顯了殘障人士在脆弱情境下面臨的嚴重事件。\n\n原文來源： [news.google.com](https://ahdatdakhla.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%B4%D8%AE%D8%B5-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "「影響力日」將大學志工活動從學分要求轉向賦能殘障人士",
+    "slug": "impact-day-shifts-university-volunteering-from-academic-hours-to-empowering-peop-zh-8ad5593a",
+    "lang": "zh-TW",
+    "summary": "「影響力日」計畫正在改變大學志工項目，使其超越傳統學分要求，專注於賦能和支援殘障人士。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "volunteering",
+      "university",
+      "empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alyaum.com/articles/6694049/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1-%D9%8A%D9%86%D9%82%D9%84-%D8%AA%D8%B7%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alyaum.com/articles/6694049/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1-%D9%8A%D9%86%D9%82%D9%84-%D8%AA%D8%B7%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-8ad5593a",
+    "status": "published",
+    "translationOf": "impact-day-shifts-university-volunteering-from-academic-hours-to-empowering-peop-8ad5593a",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "fetchedAt": "2026-12-12T03:42:34.188Z",
+    "body": "「影響力日」計畫正在改變大學志工項目，使其超越傳統學分要求，專注於賦能和支援殘障人士。\n\n原文來源： [news.google.com](https://www.alyaum.com/articles/6694049/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1-%D9%8A%D9%86%D9%82%D9%84-%D8%AA%D8%B7%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "阿曼佐法尔地区年度残疾人節慶獲廣泛參與",
+    "slug": "widespread-participation-in-annual-festival-for-people-with-disabilities-in-dhof-zh-60a0f6de",
+    "lang": "zh-TW",
+    "summary": "阿曼佐法爾地區年度殘疾人節慶活動吸引了廣泛參與，突顯了社區對殘疾人士的關注與支持。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "festival",
+      "community",
+      "oman",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.omandaily.om/article/1216762",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.omandaily.om/article/1216762"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-60a0f6de",
+    "status": "published",
+    "translationOf": "widespread-participation-in-annual-festival-for-people-with-disabilities-in-dhof-60a0f6de",
+    "publishedAt": "2026-12-11T11:12:09.000Z",
+    "fetchedAt": "2026-12-12T03:42:36.011Z",
+    "body": "阿曼佐法爾地區年度殘疾人節慶活動吸引了廣泛參與，突顯了社區對殘疾人士的關注與支持。\n\n原文來源： [news.google.com](https://www.omandaily.om/article/1216762)"
+  },
+  {
+    "title": "高等教育委員會批准敘利亞大學殘障學生直接平級轉學",
+    "slug": "higher-education-council-allows-direct-lateral-transfers-for-students-with-disab-zh-0c48fb24",
+    "lang": "zh-TW",
+    "summary": "敘利亞高等教育委員會批准相關規定，允許殘障學生在敘利亞大學之間進行平級轉學，提升了高等教育的可及性。",
+    "category": "laws-rights",
+    "tags": [
+      "disability",
+      "education",
+      "policy",
+      "syria",
+      "accessibility"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sana.sy/infographic/2662187",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sana.sy/infographic/2662187"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0c48fb24",
+    "status": "published",
+    "translationOf": "higher-education-council-allows-direct-lateral-transfers-for-students-with-disab-0c48fb24",
+    "publishedAt": "2026-12-11T14:24:08.000Z",
+    "fetchedAt": "2026-12-12T03:42:36.043Z",
+    "body": "敘利亞高等教育委員會批准相關規定，允許殘障學生在敘利亞大學之間進行平級轉學，提升了高等教育的可及性。\n\n原文來源： [news.google.com](https://sana.sy/infographic/2662187)"
+  },
+  {
+    "title": "支援殘疾人士存取數位公共服務",
+    "slug": "supporting-people-with-disabilities-in-accessing-digital-public-services-zh-5d513b47",
+    "lang": "zh-TW",
+    "summary": "本文探討了支持殘疾人士存取數位公共服務的措施，並強調了數位無障礙的努力。",
+    "category": "digital-a11y",
+    "tags": [
+      "digital accessibility",
+      "public services",
+      "Vietnam"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.vietnam.vn/ar/ho-tro-nguoi-khuyet-tat-tiep-can-dich-vu-cong-so",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.vietnam.vn/ar/ho-tro-nguoi-khuyet-tat-tiep-can-dich-vu-cong-so"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5d513b47",
+    "status": "published",
+    "translationOf": "supporting-people-with-disabilities-in-accessing-digital-public-services-5d513b47",
+    "publishedAt": "2026-12-10T06:52:07.000Z",
+    "fetchedAt": "2026-12-12T03:42:37.177Z",
+    "body": "本文探討了支持殘疾人士存取數位公共服務的措施，並強調了數位無障礙的努力。\n\n原文來源： [news.google.com](https://www.vietnam.vn/ar/ho-tro-nguoi-khuyet-tat-tiep-can-dich-vu-cong-so)"
+  },
+  {
+    "title": "AFL地區足球運動中的參與及殘障融合",
+    "slug": "participation-and-disability-inclusion-in-afl-local-footy-zh-4bb21234",
+    "lang": "zh-TW",
+    "summary": "本文討論了澳足聯（AFL）在當地足球計劃中推動殘障融合和參與的舉措，專注於為殘障人士提供可及的體育環境。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability-inclusion",
+      "sports",
+      "AFL",
+      "participation"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://play.afl/ar/play/local-footy/disability-inclusion/participation",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://play.afl/ar/play/local-footy/disability-inclusion/participation"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4bb21234",
+    "status": "published",
+    "translationOf": "participation-and-disability-inclusion-in-afl-local-footy-4bb21234",
+    "publishedAt": "2026-12-11T23:59:05.000Z",
+    "fetchedAt": "2026-12-12T03:42:39.366Z",
+    "body": "本文討論了澳足聯（AFL）在當地足球計劃中推動殘障融合和參與的舉措，專注於為殘障人士提供可及的體育環境。\n\n原文來源： [news.google.com](https://play.afl/ar/play/local-footy/disability-inclusion/participation)"
+  },
+  {
+    "title": "阿曼杜庫拉州第七屆年度殘障人士節慶啟動",
+    "slug": "start-of-the-7th-annual-festival-for-people-with-disabilities-in-al-dakhiliyah-g-zh-9faea22f",
+    "lang": "zh-TW",
+    "summary": "阿曼新聞社報導了阿曼杜庫拉州第七屆年度殘障人士節慶的啟動，重點介紹了社區活動及對阿曼殘障領域的支持。",
+    "category": "general",
+    "tags": [
+      "Oman",
+      "festival",
+      "disability-community",
+      "annual-event"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://omannews.gov.om/topics/ar/119/show/478023",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://omannews.gov.om/topics/ar/119/show/478023"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-9faea22f",
+    "status": "published",
+    "translationOf": "start-of-the-7th-annual-festival-for-people-with-disabilities-in-al-dakhiliyah-g-9faea22f",
+    "publishedAt": "2026-12-11T14:27:05.000Z",
+    "fetchedAt": "2026-12-12T03:42:39.395Z",
+    "body": "阿曼新聞社報導了阿曼杜庫拉州第七屆年度殘障人士節慶的啟動，重點介紹了社區活動及對阿曼殘障領域的支持。\n\n原文來源： [news.google.com](https://omannews.gov.om/topics/ar/119/show/478023)"
+  },
+  {
+    "title": "貝特雷姆論壇呼籲殘障人士融入勞動力市場",
+    "slug": "betrem-forum-calls-for-integration-of-people-with-disabilities-into-the-labor-ma-zh-dd13d738",
+    "lang": "zh-TW",
+    "summary": "亞丁的貝特雷姆論壇發出倡議，要求將残障人士整合進就業市場，推動包容性的就業機會。",
+    "category": "laws-rights",
+    "tags": [
+      "disability",
+      "employment",
+      "inclusion",
+      "arab-world"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alayyam.info/news/AUMO882N-VEY2Q8-93B3",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alayyam.info/news/AUMO882N-VEY2Q8-93B3"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-dd13d738",
+    "status": "published",
+    "translationOf": "betrem-forum-calls-for-integration-of-people-with-disabilities-into-the-labor-ma-dd13d738",
+    "publishedAt": "2026-12-11T21:01:10.000Z",
+    "fetchedAt": "2026-12-12T03:42:40.657Z",
+    "body": "亞丁的貝特雷姆論壇發出倡議，要求將残障人士整合進就業市場，推動包容性的就業機會。\n\n原文來源： [news.google.com](https://www.alayyam.info/news/AUMO882N-VEY2Q8-93B3)"
+  },
+  {
+    "title": "阿聯酋紅新月會為毛里塔尼亞40名視障男性舉辦集體婚禮",
+    "slug": "uae-red-crescent-organizes-mass-wedding-for-40-visually-impaired-men-in-mauritan-zh-b404259e",
+    "lang": "zh-TW",
+    "summary": "阿聯酋紅新月會在毛里塔尼亞為40名視障男性舉辦了集體婚禮，促進社會包容並支持殘障人士的生活方式。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "visually-impaired",
+      "wedding",
+      "social-inclusion",
+      "UAE-Red-Crescent",
+      "Mauritania"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alwiam.info/ar/53974",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alwiam.info/ar/53974"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-b404259e",
+    "status": "published",
+    "translationOf": "uae-red-crescent-organizes-mass-wedding-for-40-visually-impaired-men-in-mauritan-b404259e",
+    "publishedAt": "2026-12-11T10:33:18.000Z",
+    "fetchedAt": "2026-12-12T03:42:42.212Z",
+    "body": "阿聯酋紅新月會在毛里塔尼亞為40名視障男性舉辦了集體婚禮，促進社會包容並支持殘障人士的生活方式。\n\n原文來源： [news.google.com](https://alwiam.info/ar/53974)"
   }
 ]
