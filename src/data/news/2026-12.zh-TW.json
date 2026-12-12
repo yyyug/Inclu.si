@@ -17384,5 +17384,99 @@
     "publishedAt": "2026-12-09T12:59:24.000Z",
     "fetchedAt": "2026-12-12T01:37:31.164Z",
     "body": "嘉義市政府結合無障礙與全齡通用設計，訂定性別友善廁所設計原則與指引，提升公共廁所的包容性與安全感，讓包括身障者在內的所有使用者安心使用。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_67fcc22a-44f7-4dbf-8a56-1c39f5ea1c81)"
+  },
+  {
+    "title": "推出 Disability Media Requests：為殘障媒體提供尋找嘉賓、來源與演講者的免費資源",
+    "slug": "introducing-disability-media-requests-a-free-resource-for-disability-media-to-fi-zh-097820f4",
+    "lang": "zh-TW",
+    "summary": "AT‑Newswire 推出「Disability Media Requests」免費平台，讓殘障媒體記者、播客等可發布尋找嘉賓、來源、引述或演講者的需求，符合條件的人士可直接回覆。",
+    "category": "general",
+    "tags": [
+      "media",
+      "disability",
+      "resource",
+      "journalism"
+    ],
+    "sourceName": "at-newswire.com",
+    "sourceUrl": "https://at-newswire.com/introducing-disability-media-requests",
+    "relatedSources": [
+      {
+        "name": "at-newswire.com",
+        "url": "https://at-newswire.com/introducing-disability-media-requests"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://at-newswire.com/feed",
+    "ingestProvider": "at-newswire.com",
+    "clusterId": "cluster-097820f4",
+    "status": "published",
+    "translationOf": "introducing-disability-media-requests-a-free-resource-for-disability-media-to-fi-097820f4",
+    "publishedAt": "2026-12-12T01:28:00.000Z",
+    "fetchedAt": "2026-12-12T01:40:30.660Z",
+    "body": "AT‑Newswire 推出「Disability Media Requests」免費平台，讓殘障媒體記者、播客等可發布尋找嘉賓、來源、引述或演講者的需求，符合條件的人士可直接回覆。\n\n原文來源： [at-newswire.com](https://at-newswire.com/introducing-disability-media-requests)"
+  },
+  {
+    "title": "NVDA 2026.3.2 版發布",
+    "slug": "nvda-202632-released-zh-b47a46be",
+    "lang": "zh-TW",
+    "summary": "NV Access 發布 NVDA 2026.3.2 版，這款免費的 Windows 螢幕閱讀器修復了安全漏洞與相容性問題，並呼籲使用者升級。",
+    "category": "assistive-tech",
+    "tags": [
+      "NVDA",
+      "screen reader",
+      "software",
+      "update"
+    ],
+    "sourceName": "nvaccess.org",
+    "sourceUrl": "https://www.nvaccess.org/post/nvda-2026-3-2",
+    "relatedSources": [
+      {
+        "name": "nvaccess.org",
+        "url": "https://www.nvaccess.org/post/nvda-2026-3-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://nvaccess.org/rss",
+    "ingestProvider": "nvaccess.org",
+    "clusterId": "cluster-b47a46be",
+    "status": "published",
+    "translationOf": "nvda-202632-released-b47a46be",
+    "publishedAt": "2026-12-02T06:20:15.000Z",
+    "fetchedAt": "2026-12-12T01:40:30.695Z",
+    "body": "NV Access 發布 NVDA 2026.3.2 版，這款免費的 Windows 螢幕閱讀器修復了安全漏洞與相容性問題，並呼籲使用者升級。\n\n原文來源： [nvaccess.org](https://www.nvaccess.org/post/nvda-2026-3-2)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "seattle-washington-usa-once-homeless-herself-meghanne-storey-is-collecting-5000--zh-ff3a65c3",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "accessinformationnews.com",
+    "sourceUrl": "https://accessinformationnews.com/meghanne-storey-sock-drive-youthcare",
+    "relatedSources": [
+      {
+        "name": "accessinformationnews.com",
+        "url": "https://accessinformationnews.com/meghanne-storey-sock-drive-youthcare"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://accessinformationnews.com/feed",
+    "ingestProvider": "accessinformationnews.com",
+    "clusterId": "cluster-ff3a65c3",
+    "status": "draft",
+    "translationOf": "seattle-washington-usa-once-homeless-herself-meghanne-storey-is-collecting-5000--ff3a65c3",
+    "publishedAt": "2026-12-12T00:02:03.000Z",
+    "fetchedAt": "2026-12-12T01:40:30.732Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/meghanne-storey-sock-drive-youthcare)"
   }
 ]
