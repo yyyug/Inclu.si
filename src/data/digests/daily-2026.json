@@ -18271,5 +18271,30 @@
         }
       ]
     }
+  },
+  "2026-12-13": {
+    "generatedAt": "2026-12-13T01:04:40.185Z",
+    "en": {
+      "title": "Free Platform Launched for Disability Media Professionals to Find Sources",
+      "summary": "AT-Newswire introduced a dedicated free resource for disability media professionals to locate guests, sources, and speakers. This new platform aims to streamline the process of finding qualified voices within the disability community for media projects.",
+      "highlights": [
+        {
+          "title": "Introducing Disability Media Requests: A Free Resource for Disability Media to Find Guests, Sources and Speakers",
+          "slug": "introducing-disability-media-requests-a-free-resource-for-disability-media-to-fi-097820f4",
+          "url": "https://at-newswire.com/introducing-disability-media-requests"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "AT-Newswire 推出免費平台協助殘障媒體尋找專家與嘉賓",
+      "summary": "AT-Newswire 推出了免費的「Disability Media Requests」資源，專為殘障媒體專業人士設計。此平台讓記者與播客節目製作者能夠更方便地尋找合適的嘉賓、資訊來源或演講者。",
+      "highlights": [
+        {
+          "title": "推出 Disability Media Requests：為殘障媒體提供尋找嘉賓、來源與演講者的免費資源",
+          "slug": "introducing-disability-media-requests-a-free-resource-for-disability-media-to-fi-zh-097820f4",
+          "url": "https://at-newswire.com/introducing-disability-media-requests"
+        }
+      ]
+    }
   }
 }
