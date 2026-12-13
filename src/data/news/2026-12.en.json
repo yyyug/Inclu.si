@@ -18445,5 +18445,242 @@
     "publishedAt": "2026-12-11T10:33:18.000Z",
     "fetchedAt": "2026-12-12T03:42:42.212Z",
     "body": "The UAE Red Crescent organized a group wedding ceremony for 40 men with visual impairments in Mauritania, promoting social inclusion and lifestyle support for individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://alwiam.info/ar/53974)"
+  },
+  {
+    "title": "Our national members mark the International Day of Persons with Disabilities",
+    "slug": "our-national-members-mark-the-international-day-of-persons-with-disabilities-5e3a79fc",
+    "lang": "en",
+    "summary": "National disability organisations across Europe highlighted self‑determination, financial independence and personal assistance, and launched campaigns urging concrete commitments for disability rights.",
+    "category": "general",
+    "tags": [
+      "International Day of Persons with Disabilities",
+      "disability rights",
+      "advocacy",
+      "self-determination"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.edf-feph.org/our-national-members-mark-the-international-day-of-persons-with-disabilities",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.edf-feph.org/our-national-members-mark-the-international-day-of-persons-with-disabilities"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.edf-feph.org/feed",
+    "ingestProvider": "edf-feph.org",
+    "clusterId": "cluster-5e3a79fc",
+    "status": "published",
+    "translationOf": "our-national-members-mark-the-international-day-of-persons-with-disabilities-zh-5e3a79fc",
+    "publishedAt": "2026-12-09T15:31:51.000Z",
+    "fetchedAt": "2026-12-13T00:09:35.799Z",
+    "body": "National disability organisations across Europe highlighted self‑determination, financial independence and personal assistance, and launched campaigns urging concrete commitments for disability rights.\n\nRead more from the original source: [Unknown source](https://www.edf-feph.org/our-national-members-mark-the-international-day-of-persons-with-disabilities)"
+  },
+  {
+    "title": "Participate in the European Commission’s public consultation on passenger rights",
+    "slug": "participate-in-the-european-commissions-public-consultation-on-passenger-rights-8bb09f9a",
+    "lang": "en",
+    "summary": "The EU invites feedback on improving travel conditions for passengers with disabilities, aiming to shape new legislation and initiatives.",
+    "category": "laws-rights",
+    "tags": [
+      "public consultation",
+      "passenger rights",
+      "disability travel",
+      "EU legislation"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.edf-feph.org/participate-in-the-european-commissions-public-consultation-on-passenger-rights",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.edf-feph.org/participate-in-the-european-commissions-public-consultation-on-passenger-rights"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.edf-feph.org/feed",
+    "ingestProvider": "edf-feph.org",
+    "clusterId": "cluster-8bb09f9a",
+    "status": "published",
+    "translationOf": "participate-in-the-european-commissions-public-consultation-on-passenger-rights-zh-8bb09f9a",
+    "publishedAt": "2026-12-07T18:20:21.000Z",
+    "fetchedAt": "2026-12-13T00:09:35.833Z",
+    "body": "The EU invites feedback on improving travel conditions for passengers with disabilities, aiming to shape new legislation and initiatives.\n\nRead more from the original source: [Unknown source](https://www.edf-feph.org/participate-in-the-european-commissions-public-consultation-on-passenger-rights)"
+  },
+  {
+    "title": "a11y-toolkit 5.60.0",
+    "slug": "a11y-toolkit-5600-b10604b2",
+    "lang": "en",
+    "summary": "A Python package providing WCAG 2.2 compliance checks, contrast analysis, target size testing and other accessibility audits for developers.",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility tool",
+      "WCAG 2.2",
+      "audit",
+      "Python",
+      "a11y-toolkit"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/a11y-toolkit/5.60.0",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/a11y-toolkit/5.60.0"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-b10604b2",
+    "status": "published",
+    "translationOf": "a11y-toolkit-5600-zh-b10604b2",
+    "publishedAt": "2026-12-11T23:57:29.000Z",
+    "fetchedAt": "2026-12-13T00:09:35.871Z",
+    "body": "A Python package providing WCAG 2.2 compliance checks, contrast analysis, target size testing and other accessibility audits for developers.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/a11y-toolkit/5.60.0)"
+  },
+  {
+    "title": "a11y-toolkit 5.58.0",
+    "slug": "a11y-toolkit-5580-a5e60582",
+    "lang": "en",
+    "summary": "Release of a11y-toolkit version 5.58.0, a tool providing an accessibility layer for AI coding agents, offering WCAG 2.2 static and rendered audits, contrast analysis, target size checks, focus management, and compliance declarations.",
+    "category": "digital-a11y",
+    "tags": [
+      "WCAG 2.2",
+      "accessibility audit",
+      "contrast",
+      "focus",
+      "AI coding",
+      "toolkit"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/a11y-toolkit/5.58.0",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/a11y-toolkit/5.58.0"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-a5e60582",
+    "status": "published",
+    "translationOf": "a11y-toolkit-5580-zh-a5e60582",
+    "publishedAt": "2026-12-11T21:18:18.000Z",
+    "fetchedAt": "2026-12-13T00:10:01.329Z",
+    "body": "Release of a11y-toolkit version 5.58.0, a tool providing an accessibility layer for AI coding agents, offering WCAG 2.2 static and rendered audits, contrast analysis, target size checks, focus management, and compliance declarations.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/a11y-toolkit/5.58.0)"
+  },
+  {
+    "title": "Hsinchu County Opens Delegated Purchasing Service for Elderly and Disabled Cardholders",
+    "slug": "hsinchu-county-opens-delegated-purchasing-service-for-elderly-and-disabled-cardh-2bedadac",
+    "lang": "en",
+    "summary": "The Hsinchu County government announced that holders of the Elderly Card and Love Card who are unable to shop due to disability or mobility limitations can apply for a delegated purchasing mechanism. After verification and receiving a security sticker, they may authorize relatives or friends to buy daily necessities, health products, and medical registration fees at partnered farms, pharmacies and medical institutions, with monthly subsidies up to specified points.",
+    "category": "case-studies",
+    "tags": [
+      "delegated purchasing",
+      "elderly",
+      "disabled",
+      "Hsinchu County",
+      "accessibility services"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_54148dfa-afb4-4228-885c-011b0e6337dd",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_54148dfa-afb4-4228-885c-011b0e6337dd"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-2bedadac",
+    "status": "published",
+    "translationOf": "hsinchu-county-opens-delegated-purchasing-service-for-elderly-and-disabled-cardh-zh-2bedadac",
+    "publishedAt": "2026-12-11T13:26:23.000Z",
+    "fetchedAt": "2026-12-13T00:10:18.175Z",
+    "body": "The Hsinchu County government announced that holders of the Elderly Card and Love Card who are unable to shop due to disability or mobility limitations can apply for a delegated purchasing mechanism. After verification and receiving a security sticker, they may authorize relatives or friends to buy daily necessities, health products, and medical registration fees at partnered farms, pharmacies and medical institutions, with monthly subsidies up to specified points.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_54148dfa-afb4-4228-885c-011b0e6337dd)"
+  },
+  {
+    "title": "Hsinchu County Allows Delegated Purchasing for Disabled Seniors",
+    "slug": "hsinchu-county-allows-delegated-purchasing-for-disabled-seniors-4c600435",
+    "lang": "en",
+    "summary": "To support seniors and persons with disabilities who cannot shop independently, Hsinchu County launched a delegated purchasing program for Elderly and Love Card holders. Eligible users submit documents, receive a security sticker, and can have friends or family purchase groceries, health items, and medical registration fees at designated partners, with monthly point discounts.",
+    "category": "case-studies",
+    "tags": [
+      "delegated purchasing",
+      "senior care",
+      "disability assistance",
+      "Hsinchu",
+      "policy"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%95%AC%E8%80%81%E5%8D%A1-%E6%84%9B%E5%BF%83%E5%8D%A1%E9%96%8B%E6%94%BE%E5%A7%94%E8%A8%97%E4%BB%A3%E8%B2%B7-%E5%A4%B1%E8%83%BD%E9%95%B7%E8%BC%A9%E5%8F%AF%E8%AB%8B%E8%A6%AA%E5%8F%8B%E4%BB%A3%E8%B3%BC-120359543.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%95%AC%E8%80%81%E5%8D%A1-%E6%84%9B%E5%BF%83%E5%8D%A1%E9%96%8B%E6%94%BE%E5%A7%94%E8%A8%97%E4%BB%A3%E8%B2%B7-%E5%A4%B1%E8%83%BD%E9%95%B7%E8%BC%A9%E5%8F%AF%E8%AB%8B%E8%A6%AA%E5%8F%8B%E4%BB%A3%E8%B3%BC-120359543.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-4c600435",
+    "status": "published",
+    "translationOf": "hsinchu-county-allows-delegated-purchasing-for-disabled-seniors-zh-4c600435",
+    "publishedAt": "2026-12-11T12:03:59.000Z",
+    "fetchedAt": "2026-12-13T00:10:18.208Z",
+    "body": "To support seniors and persons with disabilities who cannot shop independently, Hsinchu County launched a delegated purchasing program for Elderly and Love Card holders. Eligible users submit documents, receive a security sticker, and can have friends or family purchase groceries, health items, and medical registration fees at designated partners, with monthly point discounts.\n\nRead more from the original source: [Yahoo Entertainment](https://tw.news.yahoo.com/%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%95%AC%E8%80%81%E5%8D%A1-%E6%84%9B%E5%BF%83%E5%8D%A1%E9%96%8B%E6%94%BE%E5%A7%94%E8%A8%97%E4%BB%A3%E8%B2%B7-%E5%A4%B1%E8%83%BD%E9%95%B7%E8%BC%A9%E5%8F%AF%E8%AB%8B%E8%A6%AA%E5%8F%8B%E4%BB%A3%E8%B3%BC-120359543.html)"
+  },
+  {
+    "title": "Hsinchu County’s Delegated Purchasing Helps Disabled and Mobility‑Limited Residents",
+    "slug": "hsinchu-countys-delegated-purchasing-helps-disabled-and-mobilitylimited-resident-d7d0dc3b",
+    "lang": "en",
+    "summary": "The county’s new delegated purchasing scheme enables disabled and mobility‑limited residents holding Elderly or Love Cards to have relatives or friends shop on their behalf. After approval and a security sticker, purchases at partner farms, pharmacies and medical facilities receive point‑based subsidies, easing daily living costs.",
+    "category": "case-studies",
+    "tags": [
+      "accessibility",
+      "delegated purchasing",
+      "disabled services",
+      "Hsinchu County",
+      "social welfare"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3ee7572b-504e-4427-9491-dbb0b2a746c1",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3ee7572b-504e-4427-9491-dbb0b2a746c1"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-d7d0dc3b",
+    "status": "published",
+    "translationOf": "hsinchu-countys-delegated-purchasing-helps-disabled-and-mobilitylimited-resident-zh-d7d0dc3b",
+    "publishedAt": "2026-12-11T10:22:06.000Z",
+    "fetchedAt": "2026-12-13T00:10:18.235Z",
+    "body": "The county’s new delegated purchasing scheme enables disabled and mobility‑limited residents holding Elderly or Love Cards to have relatives or friends shop on their behalf. After approval and a security sticker, purchases at partner farms, pharmacies and medical facilities receive point‑based subsidies, easing daily living costs.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3ee7572b-504e-4427-9491-dbb0b2a746c1)"
   }
 ]
