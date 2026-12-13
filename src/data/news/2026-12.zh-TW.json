@@ -18777,5 +18777,745 @@
     "publishedAt": "2026-12-10T09:01:07.000Z",
     "fetchedAt": "2026-12-13T00:18:11.531Z",
     "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/listener-negative-julian-recommends-on-device-ai-apps-lexo-and-sight-buddy)"
+  },
+  {
+    "title": "先天性肌僵硬：胎內運動受限與照護挑戰",
+    "slug": "arthrogrypose-when-movement-becomes-rare-in-utero-zh-2b8a3129",
+    "lang": "zh-TW",
+    "summary": "本文解釋先天性關節僵硬（Arthrogrypose）的狀況，該症狀導致出生時多個關節僵硬，並討論可協助患者日常活動的照護選項。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "arthrogryposis",
+      "congenital-disability",
+      "care",
+      "mobility"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-arthrogrypose-quand-le-mouvement-se-fait-rare-in-utero-40131.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-arthrogrypose-quand-le-mouvement-se-fait-rare-in-utero-40131.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-2b8a3129",
+    "status": "published",
+    "translationOf": "arthrogrypose-when-movement-becomes-rare-in-utero-2b8a3129",
+    "publishedAt": "2026-12-12T10:15:09.000Z",
+    "fetchedAt": "2026-12-13T02:16:28.594Z",
+    "body": "本文解釋先天性關節僵硬（Arthrogrypose）的狀況，該症狀導致出生時多個關節僵硬，並討論可協助患者日常活動的照護選項。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-arthrogrypose-quand-le-mouvement-se-fait-rare-in-utero-40131.php)"
+  },
+  {
+    "title": "特殊教育術語系列 – 第二部分：替代評估與修改課程",
+    "slug": "special-education-terminology-series-part-2-alternative-assessment-and-modified--zh-011097b4",
+    "lang": "zh-TW",
+    "summary": "特殊教育術語系列第二部分，重點解釋「替代評估」與「修改課程」等術語，這些是針對無法透過標準紙筆測驗評估的學生所設定的調整方案。",
+    "category": "laws-rights",
+    "tags": [
+      "special-education",
+      "accommodations",
+      "assessment",
+      "curriculum"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70894",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70894"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-011097b4",
+    "status": "published",
+    "translationOf": "special-education-terminology-series-part-2-alternative-assessment-and-modified--011097b4",
+    "publishedAt": "2026-12-12T20:37:32.000Z",
+    "fetchedAt": "2026-12-13T02:16:28.634Z",
+    "body": "特殊教育術語系列第二部分，重點解釋「替代評估」與「修改課程」等術語，這些是針對無法透過標準紙筆測驗評估的學生所設定的調整方案。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70894)"
+  },
+  {
+    "title": "加薩帳篷淹水之際，長者與身障者的生存戰",
+    "slug": "when-gaza-tents-flood-survival-becomes-a-battle-for-the-elderly-and-disabled-zh-0d39cde6",
+    "lang": "zh-TW",
+    "summary": "報導指出加薩地區的洪水使老年人和身心障礙者面臨更嚴峻的生存挑戰，強調他们在危機情境中的脆弱性。",
+    "category": "case-studies",
+    "tags": [
+      "gaza",
+      "crisis",
+      "vulnerability",
+      "elderly",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.ajnet.me/politics/2026/12/6/%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B3%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.ajnet.me/politics/2026/12/6/%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B3%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0d39cde6",
+    "status": "published",
+    "translationOf": "when-gaza-tents-flood-survival-becomes-a-battle-for-the-elderly-and-disabled-0d39cde6",
+    "publishedAt": "2026-12-06T14:13:12.000Z",
+    "fetchedAt": "2026-12-13T02:16:28.661Z",
+    "body": "報導指出加薩地區的洪水使老年人和身心障礙者面臨更嚴峻的生存挑戰，強調他们在危機情境中的脆弱性。\n\n原文來源： [news.google.com](https://www.ajnet.me/politics/2026/12/6/%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B3%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1)"
+  },
+  {
+    "title": "沙特残障人士权利委员会庆祝《联合国残疾人权利公约》通过20周年",
+    "slug": "council-celebrates-20th-anniversary-of-un-convention-on-the-rights-of-persons-wi-zh-0c83943e",
+    "lang": "zh-TW",
+    "summary": "沙特阿拉伯残疾人权利委员会庆祝《联合国残疾人权利公约》通过20周年，强调法律保障和社会包容方面的进展。",
+    "category": "laws-rights",
+    "tags": [
+      "disability",
+      "UN Convention",
+      "rights",
+      "Saudi Arabia"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9415201",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9415201"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0c83943e",
+    "status": "published",
+    "translationOf": "council-celebrates-20th-anniversary-of-un-convention-on-the-rights-of-persons-wi-0c83943e",
+    "publishedAt": "2026-12-12T19:06:30.000Z",
+    "fetchedAt": "2026-12-13T02:16:29.896Z",
+    "body": "沙特阿拉伯残疾人权利委员会庆祝《联合国残疾人权利公约》通过20周年，强调法律保障和社会包容方面的进展。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9415201)"
+  },
+  {
+    "title": "法國審計署揭露瓜德羅普地區社保失靈，影響身心障礙者醫療存取",
+    "slug": "french-audit-highlights-security-disruptions-affecting-care-access-for-disabled--zh-500d97cb",
+    "lang": "zh-TW",
+    "summary": "法國審計署報告指出瓜德羅普和聖馬丁的社保系統出現嚴重失靈，包括報銷延遲和組織混亂。這些缺陷已被指為削弱身心障礙者獲取醫療服務的途徑。",
+    "category": "laws-rights",
+    "tags": [
+      "social-security",
+      "healthcare-access",
+      "audit",
+      "disability-rights"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-handicap-les-dysfonctionnements-de-la-secu-en-guadeloupe-40127.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-handicap-les-dysfonctionnements-de-la-secu-en-guadeloupe-40127.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-500d97cb",
+    "status": "published",
+    "translationOf": "french-audit-highlights-security-disruptions-affecting-care-access-for-disabled--500d97cb",
+    "publishedAt": "2026-12-12T07:00:41.000Z",
+    "fetchedAt": "2026-12-13T02:16:36.232Z",
+    "body": "法國審計署報告指出瓜德羅普和聖馬丁的社保系統出現嚴重失靈，包括報銷延遲和組織混亂。這些缺陷已被指為削弱身心障礙者獲取醫療服務的途徑。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-handicap-les-dysfonctionnements-de-la-secu-en-guadeloupe-40127.php)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-ab1bb771-zh-ab1bb771",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70891",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70891"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-ab1bb771",
+    "status": "draft",
+    "translationOf": "story-ab1bb771-ab1bb771",
+    "publishedAt": "2026-12-12T19:10:47.000Z",
+    "fetchedAt": "2026-12-13T02:16:36.276Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70891)"
+  },
+  {
+    "title": "Maya Mursi：重度殘障人士自動化更新整合服務卡",
+    "slug": "maya-mursi-announces-automatic-renewal-of-integrated-service-cards-for-severely--zh-bad8a82b",
+    "lang": "zh-TW",
+    "summary": "Maya Mursi 宣布，持有電子卡的殘障程度較重的人士將自動更新其整合服務卡，旨在簡化身障人士的行政流程。",
+    "category": "laws-rights",
+    "tags": [
+      "disability",
+      "government-services",
+      "cards"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9424749",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9424749"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-bad8a82b",
+    "status": "published",
+    "translationOf": "maya-mursi-announces-automatic-renewal-of-integrated-service-cards-for-severely--bad8a82b",
+    "publishedAt": "2026-12-12T23:03:44.000Z",
+    "fetchedAt": "2026-12-13T02:16:42.154Z",
+    "body": "Maya Mursi 宣布，持有電子卡的殘障程度較重的人士將自動更新其整合服務卡，旨在簡化身障人士的行政流程。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9424749)"
+  },
+  {
+    "title": "最高殘障權利委員會慶祝世界日並表揚人物與機構",
+    "slug": "high-council-for-disability-rights-celebrates-world-day-and-honors-individuals-zh-56cf5d61",
+    "lang": "zh-TW",
+    "summary": "最高殘障權利委員會舉行了世界殘障日慶祝活動，並表揚了對殘障權利及無障礙建設有貢獻的人物和機構。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-rights",
+      "advocacy",
+      "celebration"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://menafn.com/arabic/1112106076/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A7%D9%94%D8%B9%D9%84%D9%89-%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%88%D9%8A%D9%83%D8%B1%D9%85-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D9%88%D9%85%D9%88%D9%94%D8%B3%D8%B3%D8%A7%D8%AA",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://menafn.com/arabic/1112106076/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A7%D9%94%D8%B9%D9%84%D9%89-%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%88%D9%8A%D9%83%D8%B1%D9%85-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D9%88%D9%85%D9%88%D9%94%D8%B3%D8%B3%D8%A7%D8%AA"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-56cf5d61",
+    "status": "published",
+    "translationOf": "high-council-for-disability-rights-celebrates-world-day-and-honors-individuals-56cf5d61",
+    "publishedAt": "2026-12-12T07:34:51.000Z",
+    "fetchedAt": "2026-12-13T02:16:42.195Z",
+    "body": "最高殘障權利委員會舉行了世界殘障日慶祝活動，並表揚了對殘障權利及無障礙建設有貢獻的人物和機構。\n\n原文來源： [news.google.com](https://menafn.com/arabic/1112106076/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A7%D9%94%D8%B9%D9%84%D9%89-%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%88%D9%8A%D9%83%D8%B1%D9%85-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D9%88%D9%85%D9%88%D9%94%D8%B3%D8%B3%D8%A7%D8%AA)"
+  },
+  {
+    "title": "殘障人士面臨的藥物風險與預防措施",
+    "slug": "the-dangers-of-medication-risks-for-people-with-disabilities-zh-9f1f100e",
+    "lang": "zh-TW",
+    "summary": "法國「Erasme」計劃正在支持奧克西塔尼地區的醫療社會機構，以預防殘障人士面臨的藥物相關風險。文章指出，在重新評估處方時，該群體仍面臨重重障礙。",
+    "category": "laws-rights",
+    "tags": [
+      "healthcare",
+      "medication",
+      "france"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-handicap-quand-les-medicaments-font-aussi-du-mal-40130.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-handicap-quand-les-medicaments-font-aussi-du-mal-40130.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-9f1f100e",
+    "status": "published",
+    "translationOf": "the-dangers-of-medication-risks-for-people-with-disabilities-9f1f100e",
+    "publishedAt": "2026-12-12T07:00:18.000Z",
+    "fetchedAt": "2026-12-13T02:16:49.874Z",
+    "body": "法國「Erasme」計劃正在支持奧克西塔尼地區的醫療社會機構，以預防殘障人士面臨的藥物相關風險。文章指出，在重新評估處方時，該群體仍面臨重重障礙。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-handicap-quand-les-medicaments-font-aussi-du-mal-40130.php)"
+  },
+  {
+    "title": "「無卡廷世代」組織服務殘障人士的傑出努力",
+    "slug": "generations-without-khat-organizations-efforts-in-serving-people-with-disabiliti-zh-c69d9826",
+    "lang": "zh-TW",
+    "summary": "文章讚揚了「無卡廷世代」組織，該組織通過具體項目和活動，在改善殘障人士的生活、強化其權利以及解決教育、健康、就業和社會融合挑戰方面發揮了重要作用。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "ngo",
+      "social-inclusion",
+      "rights",
+      "arabia"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70888",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70888"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-c69d9826",
+    "status": "published",
+    "translationOf": "generations-without-khat-organizations-efforts-in-serving-people-with-disabiliti-c69d9826",
+    "publishedAt": "2026-12-12T19:06:38.000Z",
+    "fetchedAt": "2026-12-13T02:16:49.917Z",
+    "body": "文章讚揚了「無卡廷世代」組織，該組織通過具體項目和活動，在改善殘障人士的生活、強化其權利以及解決教育、健康、就業和社會融合挑戰方面發揮了重要作用。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70888)"
+  },
+  {
+    "title": "七國將於「白色穹頂」裝點艾魯斯世界殘障日節",
+    "slug": "seven-countries-to-adorn-white-dome-at-al-ras-world-disability-day-festival-zh-5b57ac89",
+    "lang": "zh-TW",
+    "summary": "七個國家將在艾魯斯舉行的世界殘障日節慶活動中，共同裝飾「白色穹頂」設施，展現國際參與並慶祝每年為殘障人士舉辦的節日。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "festival",
+      "awareness",
+      "international",
+      "saudi-arabia"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://al-kas.com/170790",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://al-kas.com/170790"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-5b57ac89",
+    "status": "published",
+    "translationOf": "seven-countries-to-adorn-white-dome-at-al-ras-world-disability-day-festival-5b57ac89",
+    "publishedAt": "2026-12-12T16:50:42.000Z",
+    "fetchedAt": "2026-12-13T02:16:49.955Z",
+    "body": "七個國家將在艾魯斯舉行的世界殘障日節慶活動中，共同裝飾「白色穹頂」設施，展現國際參與並慶祝每年為殘障人士舉辦的節日。\n\n原文來源： [news.google.com](https://al-kas.com/170790)"
+  },
+  {
+    "title": "荷德拉莫特學校透過參訪「希姆姆」中心促進融合教育與社群連結",
+    "slug": "schools-in-hadramout-foster-inclusion-by-visiting-al-himmam-center-for-disabilit-zh-0d88f592",
+    "lang": "zh-TW",
+    "summary": "荷德拉莫特的「孟娜拉·艾爾姆」學校師生在東迪茲的「希姆姆」身心障礙訓練與復健中心進行參訪。此次活動旨在加強社群聯繫，並培養與身心障礙人士互動及融合的文化。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "inclusion",
+      "community",
+      "education"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/70885",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/70885"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-0d88f592",
+    "status": "published",
+    "translationOf": "schools-in-hadramout-foster-inclusion-by-visiting-al-himmam-center-for-disabilit-0d88f592",
+    "publishedAt": "2026-12-12T19:04:33.000Z",
+    "fetchedAt": "2026-12-13T02:16:52.813Z",
+    "body": "荷德拉莫特的「孟娜拉·艾爾姆」學校師生在東迪茲的「希姆姆」身心障礙訓練與復健中心進行參訪。此次活動旨在加強社群聯繫，並培養與身心障礙人士互動及融合的文化。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/70885)"
+  },
+  {
+    "title": "因貧困與寒冷，伊德利卜北方 Qah 營區三名身心障礙兒童在火災中受傷",
+    "slug": "fire-injures-three-children-with-disabilities-in-qah-camps-in-north-idlib-amid-p-zh-94478d01",
+    "lang": "zh-TW",
+    "summary": "在伊德利卜北方的 Qah 難民營，由於嚴寒與貧困導致使用簡陋取暖設備，三名身心障礙兒童在火災中受傷。此事件凸顯了難民營中身心障礙人士面臨的嚴重安全脆弱性。",
+    "category": "physical-design",
+    "tags": [
+      "displacement",
+      "safety",
+      "vulnerability",
+      "physical-access"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.syriahr.com/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%B1-%D9%88%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D9%81%D8%A6",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.syriahr.com/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%B1-%D9%88%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D9%81%D8%A6"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-94478d01",
+    "status": "published",
+    "translationOf": "fire-injures-three-children-with-disabilities-in-qah-camps-in-north-idlib-amid-p-94478d01",
+    "publishedAt": "2026-12-12T18:58:48.000Z",
+    "fetchedAt": "2026-12-13T02:16:52.841Z",
+    "body": "在伊德利卜北方的 Qah 難民營，由於嚴寒與貧困導致使用簡陋取暖設備，三名身心障礙兒童在火災中受傷。此事件凸顯了難民營中身心障礙人士面臨的嚴重安全脆弱性。\n\n原文來源： [news.google.com](https://www.syriahr.com/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%B1-%D9%88%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D9%81%D8%A6)"
+  },
+  {
+    "title": "敘利亞北部阿勒頗難民營火災致三名殘障兒童受傷",
+    "slug": "three-children-with-disabilities-injured-in-camp-fire-in-northern-idlib-zh-f8c3225b",
+    "lang": "zh-TW",
+    "summary": "敘利亞阿勒頗北部難民營發生火災，導致三名殘障兒童被燒傷。此事件突顯了在危機和流離失所環境中殘障人士所面臨的脆弱性。",
+    "category": "general",
+    "tags": [
+      "disaster",
+      "injury",
+      "syria",
+      "children-with-disabilities"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-3-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%AD%D8%B1%D9%88%D9%82-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-3-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%AD%D8%B1%D9%88%D9%82-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f8c3225b",
+    "status": "published",
+    "translationOf": "three-children-with-disabilities-injured-in-camp-fire-in-northern-idlib-f8c3225b",
+    "publishedAt": "2026-12-12T22:07:02.000Z",
+    "fetchedAt": "2026-12-13T02:16:54.340Z",
+    "body": "敘利亞阿勒頗北部難民營發生火災，導致三名殘障兒童被燒傷。此事件突顯了在危機和流離失所環境中殘障人士所面臨的脆弱性。\n\n原文來源： [news.google.com](https://www.syria.tv/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-3-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%AD%D8%B1%D9%88%D9%82-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8)"
+  },
+  {
+    "title": "侯賽姆省費拉扎鎮聖誕活動邀請身心障礙者參與",
+    "slug": "christmas-event-in-firaiza-includes-people-with-disabilities-zh-0ecfdb5d",
+    "lang": "zh-TW",
+    "summary": "一場在侯賽姆省費拉扎鎮舉行的聖誕慶祝活動，邀請了身心障礙者參與，彰顯了社區的包容性。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "inclusion",
+      "community-event",
+      "disability-participation"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sana.sy/governorates/homs/2662947",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sana.sy/governorates/homs/2662947"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0ecfdb5d",
+    "status": "published",
+    "translationOf": "christmas-event-in-firaiza-includes-people-with-disabilities-0ecfdb5d",
+    "publishedAt": "2026-12-12T16:20:58.000Z",
+    "fetchedAt": "2026-12-13T02:16:56.439Z",
+    "body": "一場在侯賽姆省費拉扎鎮舉行的聖誕慶祝活動，邀請了身心障礙者參與，彰顯了社區的包容性。\n\n原文來源： [news.google.com](https://sana.sy/governorates/homs/2662947)"
+  },
+  {
+    "title": "開羅男子因恐嚇身心障礙者被捕",
+    "slug": "cairo-car-horn-blazer-arrested-for-extorting-a-disabled-man-zh-8f7d2b5c",
+    "lang": "zh-TW",
+    "summary": "開羅當局逮捕了一名利用汽車喇叭進行恐嚇的嫌犯，該嫌犯針對一名身心障礙人士作案，凸顯了身障者遭受犯罪的風險。",
+    "category": "laws-rights",
+    "tags": [
+      "crime-victimization",
+      "rights",
+      "protection",
+      "egypt"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://daralmaref.com/News/2618477.aspx",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://daralmaref.com/News/2618477.aspx"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-8f7d2b5c",
+    "status": "published",
+    "translationOf": "cairo-car-horn-blazer-arrested-for-extorting-a-disabled-man-8f7d2b5c",
+    "publishedAt": "2026-12-12T18:08:19.000Z",
+    "fetchedAt": "2026-12-13T02:16:57.102Z",
+    "body": "開羅當局逮捕了一名利用汽車喇叭進行恐嚇的嫌犯，該嫌犯針對一名身心障礙人士作案，凸顯了身障者遭受犯罪的風險。\n\n原文來源： [news.google.com](https://daralmaref.com/News/2618477.aspx)"
+  },
+  {
+    "title": "傅蒂姆会议建议加强残疾人的康复与职业赋权",
+    "slug": "fortim-meet-recommends-strengthening-rehabilitation-and-professional-empowerment-zh-c5b3295c",
+    "lang": "zh-TW",
+    "summary": "傅蒂姆举行的一次会议发出建议，旨在加强残疾人的康复服务和职业赋权计划，以促进其社会与经济融合。",
+    "category": "laws-rights",
+    "tags": [
+      "rehabilitation",
+      "professional-empowerment",
+      "disability-rights",
+      "policies"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9390291",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9390291"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c5b3295c",
+    "status": "published",
+    "translationOf": "fortim-meet-recommends-strengthening-rehabilitation-and-professional-empowerment-c5b3295c",
+    "publishedAt": "2026-12-12T11:28:50.000Z",
+    "fetchedAt": "2026-12-13T02:16:58.333Z",
+    "body": "傅蒂姆举行的一次会议发出建议，旨在加强残疾人的康复服务和职业赋权计划，以促进其社会与经济融合。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9390291)"
+  },
+  {
+    "title": "「WAS」學術院推出「媒體啟示」系列 聚焦媒體行業中身障人士的專業能力",
+    "slug": "was-academy-launches-media-inspiration-series-highlighting-competent-individuals-zh-2a963422",
+    "lang": "zh-TW",
+    "summary": "「WAS」學術院推出了名為「媒體啟示」的新系列，旨在展示在媒體行業工作的残障人士的技能與貢獻。該計劃重點在於彰顯其專業能力，並促進媒體行業中的包容性。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "media",
+      "employment",
+      "inclusion",
+      "Saudi Arabia",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9386410",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9386410"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-2a963422",
+    "status": "published",
+    "translationOf": "was-academy-launches-media-inspiration-series-highlighting-competent-individuals-2a963422",
+    "publishedAt": "2026-12-12T10:16:13.000Z",
+    "fetchedAt": "2026-12-13T02:17:00.815Z",
+    "body": "「WAS」學術院推出了名為「媒體啟示」的新系列，旨在展示在媒體行業工作的残障人士的技能與貢獻。該計劃重點在於彰顯其專業能力，並促進媒體行業中的包容性。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9386410)"
+  },
+  {
+    "title": "身障人士新便利：瑪雅·莫爾西宣布自動續領綜合服務卡並揭示兒童心理支持中心地圖",
+    "slug": "new-ease-for-persons-with-disabilities-mayah-morsi-announces-automatic-renewal-o-zh-e950827e",
+    "lang": "zh-TW",
+    "summary": "瑪雅·莫爾西宣布為殘障人士提供新的便利措施，包括自動續領綜合服務卡以減少行政負擔。她還發布了專為兒童提供心理支持中心的地圖，提升了殘障社群獲取心理健康服務的可及性。",
+    "category": "laws-rights",
+    "tags": [
+      "Egypt",
+      "government services",
+      "policy",
+      "mental health",
+      "disability rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9424174",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9424174"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e950827e",
+    "status": "published",
+    "translationOf": "new-ease-for-persons-with-disabilities-mayah-morsi-announces-automatic-renewal-o-e950827e",
+    "publishedAt": "2026-12-12T22:41:57.000Z",
+    "fetchedAt": "2026-12-13T02:17:00.845Z",
+    "body": "瑪雅·莫爾西宣布為殘障人士提供新的便利措施，包括自動續領綜合服務卡以減少行政負擔。她還發布了專為兒童提供心理支持中心的地圖，提升了殘障社群獲取心理健康服務的可及性。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9424174)"
+  },
+  {
+    "title": "以藝術挑戰殘障：基克萊里學生與特殊需要人士的藝術作品展覽",
+    "slug": "challenging-disability-through-art-kirkelari-students-and-works-by-people-with-s-zh-a0717923",
+    "lang": "zh-TW",
+    "summary": "基克萊里的一場藝術展覽結合了學生與身心障礙人士的創作，展現了創意表達如何幫助他們挑戰社會對殘障的刻板印象，並展示其才華。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "art-exhibition",
+      "disability",
+      "inclusion",
+      "kirkelari"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9383793",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9383793"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-a0717923",
+    "status": "published",
+    "translationOf": "challenging-disability-through-art-kirkelari-students-and-works-by-people-with-s-a0717923",
+    "publishedAt": "2026-12-12T09:26:57.000Z",
+    "fetchedAt": "2026-12-13T02:17:02.413Z",
+    "body": "基克萊里的一場藝術展覽結合了學生與身心障礙人士的創作，展現了創意表達如何幫助他們挑戰社會對殘障的刻板印象，並展示其才華。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9383793)"
+  },
+  {
+    "title": "塔里姆地方當局讚賞Hemm協會與Irada中心在賦權身障者方面的努力",
+    "slug": "tareem-local-authority-praises-hemm-association-and-irada-center-for-empowering--zh-6d88bb22",
+    "lang": "zh-TW",
+    "summary": "塔里姆地方當局對Hemm協會與Irada中心的努力給予高度評價，強調它們在該地區支援與賦權身障人士方面所做出的貢獻。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "local-government",
+      "ngos",
+      "disability-support",
+      "yemen"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9375407",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9375407"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-6d88bb22",
+    "status": "published",
+    "translationOf": "tareem-local-authority-praises-hemm-association-and-irada-center-for-empowering--6d88bb22",
+    "publishedAt": "2026-12-12T06:07:51.000Z",
+    "fetchedAt": "2026-12-13T02:17:04.590Z",
+    "body": "塔里姆地方當局對Hemm協會與Irada中心的努力給予高度評價，強調它們在該地區支援與賦權身障人士方面所做出的貢獻。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9375407)"
+  },
+  {
+    "title": "社會團結署：「綜合服務卡」專為需要協助的殘障人士而設",
+    "slug": "social-solidarity-agency-integrated-services-card-for-disabled-individuals-requi-zh-2bcc0983",
+    "lang": "zh-TW",
+    "summary": "社會團結署副部長宣布，「綜合服務卡」專為無法獨立執行基本生活機能、需要協助的殘障人士而設。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-card",
+      "social-welfare",
+      "government-policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://twaslnews1.twaslnews.com/9428053",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://twaslnews1.twaslnews.com/9428053"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-2bcc0983",
+    "status": "published",
+    "translationOf": "social-solidarity-agency-integrated-services-card-for-disabled-individuals-requi-2bcc0983",
+    "publishedAt": "2026-12-13T01:13:56.000Z",
+    "fetchedAt": "2026-12-13T02:17:05.891Z",
+    "body": "社會團結署副部長宣布，「綜合服務卡」專為無法獨立執行基本生活機能、需要協助的殘障人士而設。\n\n原文來源： [news.google.com](https://twaslnews1.twaslnews.com/9428053)"
   }
 ]
