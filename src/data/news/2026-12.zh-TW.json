@@ -19789,5 +19789,142 @@
     "publishedAt": "2026-12-12T19:58:28.000Z",
     "fetchedAt": "2026-12-13T23:50:25.202Z",
     "body": "印度國會議員 Dr Ajeet Gopchade 提出的私人成員法案，建議修改第80條，將上議院12個提名席位中的3個保留給殘障與跨性別的傑出人士。\n\n原文來源： [The Times of India](https://timesofindia.indiatimes.com/city/aurangabad/bill-seeks-at-least-3-rajya-sabha-nominated-seats-for-disabled-transgender-eminent-persons/articleshow/136689173.cms)"
+  },
+  {
+    "title": "為何僅使 PDF 可存取不足以解決網站無障礙問題",
+    "slug": "why-accessible-pdfs-wont-save-you-if-your-website-is-inaccessible-zh-c5a7b3d3",
+    "lang": "zh-TW",
+    "summary": "本文指出僅使 PDF 可存取不足以解決問題，若網站本身無障礙，使用者仍無法完成任務，必須同時改善網站、表單與文件的無障礙設計。",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "website",
+      "accessibility",
+      "documents"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/why-accessible-pdfs-wont-save-you-if-your-website-is-inaccessible",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/why-accessible-pdfs-wont-save-you-if-your-website-is-inaccessible"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-c5a7b3d3",
+    "status": "published",
+    "translationOf": "why-accessible-pdfs-wont-save-you-if-your-website-is-inaccessible-c5a7b3d3",
+    "publishedAt": "2026-12-07T15:00:44.000Z",
+    "fetchedAt": "2026-12-13T23:55:53.964Z",
+    "body": "本文指出僅使 PDF 可存取不足以解決問題，若網站本身無障礙，使用者仍無法完成任務，必須同時改善網站、表單與文件的無障礙設計。\n\n原文來源： [theaccessibilityguy.com](https://theaccessibilityguy.com/why-accessible-pdfs-wont-save-you-if-your-website-is-inaccessible)"
+  },
+  {
+    "title": "Meta Muse Charm 實機體驗：TalkBack、即時 AI 示範與任務",
+    "slug": "meta-muse-charm-hands-on-talkback-live-ai-demo-and-agent-tasks-zh-59e73e88",
+    "lang": "zh-TW",
+    "summary": "評測介紹 Meta Muse Charm 口袋 AI 裝置內建 TalkBack，示範盲人使用者如何設定、執行即時 AI 任務，評估其作為輔助科技的效能。",
+    "category": "assistive-tech",
+    "tags": [
+      "Meta Muse Charm",
+      "TalkBack",
+      "assistive technology",
+      "AI"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/meta-muse-charm-hands-on-talkback-live-ai-demo-and-agent-tasks",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/meta-muse-charm-hands-on-talkback-live-ai-demo-and-agent-tasks"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-59e73e88",
+    "status": "published",
+    "translationOf": "meta-muse-charm-hands-on-talkback-live-ai-demo-and-agent-tasks-59e73e88",
+    "publishedAt": "2026-12-10T17:00:06.000Z",
+    "fetchedAt": "2026-12-13T23:55:54.026Z",
+    "body": "評測介紹 Meta Muse Charm 口袋 AI 裝置內建 TalkBack，示範盲人使用者如何設定、執行即時 AI 任務，評估其作為輔助科技的效能。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/meta-muse-charm-hands-on-talkback-live-ai-demo-and-agent-tasks)"
+  },
+  {
+    "title": "從離線 AI 應用到 Sight Tech Global：輔助科技的未來走向",
+    "slug": "from-offline-ai-apps-to-sight-tech-global-where-assistive-tech-goes-next-zh-432f0167",
+    "lang": "zh-TW",
+    "summary": "本集討論了本機 AI、轉向 LibreOffice，以及即將於 2026 年舉行的 Sight Tech Global，邀請專家探討盲人如何塑造下一波輔助科技。",
+    "category": "assistive-tech",
+    "tags": [
+      "AI",
+      "on-device",
+      "LibreOffice",
+      "Sight Tech Global",
+      "blind",
+      "assistive technology"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/from-offline-ai-apps-to-sight-tech-global-where-assistive-tech-goes-next-2",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/from-offline-ai-apps-to-sight-tech-global-where-assistive-tech-goes-next-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-432f0167",
+    "status": "published",
+    "translationOf": "from-offline-ai-apps-to-sight-tech-global-where-assistive-tech-goes-next-432f0167",
+    "publishedAt": "2026-12-09T17:00:22.000Z",
+    "fetchedAt": "2026-12-13T23:56:43.936Z",
+    "body": "本集討論了本機 AI、轉向 LibreOffice，以及即將於 2026 年舉行的 Sight Tech Global，邀請專家探討盲人如何塑造下一波輔助科技。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/from-offline-ai-apps-to-sight-tech-global-where-assistive-tech-goes-next-2)"
+  },
+  {
+    "title": "Sight Tech Global 2026：AI、智慧眼鏡與輔助科技的未來",
+    "slug": "sight-tech-global-2026-ai-smart-glasses-and-the-future-of-assistive-tech-zh-e84b5c49",
+    "lang": "zh-TW",
+    "summary": "Sight Tech Global 2026 會議聚焦於為盲人與低視力使用者打造的技術。會前訪談中，專家談論 AI 與智慧眼鏡的成本下降、最新創新，以及殘障社群對未來輔助解決方案的需求。",
+    "category": "assistive-tech",
+    "tags": [
+      "AI",
+      "smart glasses",
+      "assistive technology",
+      "blind",
+      "low vision",
+      "conference",
+      "2026"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/sight-tech-global-2026-ai-smart-glasses-and-the-future-of-assistive-tech",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/sight-tech-global-2026-ai-smart-glasses-and-the-future-of-assistive-tech"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-e84b5c49",
+    "status": "published",
+    "translationOf": "sight-tech-global-2026-ai-smart-glasses-and-the-future-of-assistive-tech-e84b5c49",
+    "publishedAt": "2026-12-09T17:00:16.000Z",
+    "fetchedAt": "2026-12-13T23:56:51.457Z",
+    "body": "Sight Tech Global 2026 會議聚焦於為盲人與低視力使用者打造的技術。會前訪談中，專家談論 AI 與智慧眼鏡的成本下降、最新創新，以及殘障社群對未來輔助解決方案的需求。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/sight-tech-global-2026-ai-smart-glasses-and-the-future-of-assistive-tech)"
   }
 ]
