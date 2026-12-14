@@ -18386,5 +18386,40 @@
         }
       ]
     }
+  },
+  "2026-12-14": {
+    "generatedAt": "2026-12-14T00:44:31.378Z",
+    "en": {
+      "title": "Disability Advocates Push Back on Medical Assistance in Dying Expansion in Canada",
+      "summary": "Canadian disability rights organizations are campaigning to freeze the expansion of medical assistance in dying, arguing it poses risks to people with disabilities. Meanwhile, a new integrated services card was announced for individuals with severe disabilities requiring assistance.",
+      "highlights": [
+        {
+          "title": "Disability Rights Organizations Call for Freeze on Expansion of Medical Assistance in Dying in Canada",
+          "slug": "disability-rights-organizations-call-for-freeze-on-expansion-of-medical-assistan-8a026616",
+          "url": "https://arabcanadanews.ca/article/mnthmat-hkok-thoy-alaaaak-ttalb-btgmyd-tosyaa-almsaaad-altby-aal-almot-fy-knda"
+        },
+        {
+          "title": "Social Solidarity Agency: Integrated Services Card For Disabled Individuals Requiring Assistance",
+          "slug": "social-solidarity-agency-integrated-services-card-for-disabled-individuals-requi-2bcc0983",
+          "url": "https://twaslnews1.twaslnews.com/9428053"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "加拿大殘障權益組織要求凍結擴大醫療協助安樂死法案",
+      "summary": "加拿大殘障權益組織呼籲政府凍結擴大醫療協助安樂死的計畫，認為其對殘障人士有不公影響。與此同時，社會團結署宣布推出專為需要協助的殘障人士設計的綜合服務卡。",
+      "highlights": [
+        {
+          "title": "殘障權益組織要求凍結加拿大擴大安樂死醫療協助的計畫",
+          "slug": "disability-rights-organizations-call-for-freeze-on-expansion-of-medical-assistan-zh-8a026616",
+          "url": "https://arabcanadanews.ca/article/mnthmat-hkok-thoy-alaaaak-ttalb-btgmyd-tosyaa-almsaaad-altby-aal-almot-fy-knda"
+        },
+        {
+          "title": "社會團結署：「綜合服務卡」專為需要協助的殘障人士而設",
+          "slug": "social-solidarity-agency-integrated-services-card-for-disabled-individuals-requi-zh-2bcc0983",
+          "url": "https://twaslnews1.twaslnews.com/9428053"
+        }
+      ]
+    }
   }
 }
