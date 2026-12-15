@@ -18501,5 +18501,60 @@
         }
       ]
     }
+  },
+  "2026-12-15": {
+    "generatedAt": "2026-12-15T06:29:38.698Z",
+    "en": {
+      "title": "Accessible Pathway Failures And New Inclusive Services Shape Disability Digest",
+      "summary": "A blocked barrier-free pathway in Hong Kong causing falls among seniors highlights ongoing maintenance challenges in physical accessibility. Meanwhile, new initiatives from cultural centers and global insurance firms aim to improve service access for people with disabilities.",
+      "highlights": [
+        {
+          "title": "‘Barrier‑free’ pathway blocked, causing three seniors to fall in Hong Kong",
+          "slug": "barrierfree-pathway-blocked-causing-three-seniors-to-fall-in-hong-kong-5595368d",
+          "url": "https://www.wenweipo.com/a/202612/15/AP6b205354e4b028ec01981c90.html"
+        },
+        {
+          "title": "Cultural Center breaks ground on accessible renovations",
+          "slug": "cultural-center-breaks-ground-on-accessible-renovations-946dfe14",
+          "url": "https://dartmouth.theweektoday.com/article/cultural-center-breaks-ground-accessible-renovations/160792"
+        },
+        {
+          "title": "From NASA to iBUG Today: Free Tech Training for Blind People",
+          "slug": "from-nasa-to-ibug-today-free-tech-training-for-blind-people-2f56a25d",
+          "url": "https://doubletaponair.com/from-nasa-to-ibug-today-free-tech-training-for-blind-people-2"
+        },
+        {
+          "title": "Global Life Insurance launches accessible policy service to promote inclusive finance",
+          "slug": "global-life-insurance-launches-accessible-policy-service-to-promote-inclusive-fi-2a10d1ec",
+          "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E6%8E%A8%E5%87%BA%E7%84%A1%E9%9A%9C%E7%A4%99%E4%BF%9D%E5%96%AE%E6%9C%8D%E5%8B%99-%E8%90%BD%E5%AF%A6%E5%85%AC%E5%B9%B3%E5%BE%85%E5%AE%A2%E8%88%87%E6%99%AE%E6%83%A0%E9%87%91%E8%9E%8D-065508557.html"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "無障礙通道失守與新型包容服務主導身心障礙資訊摘要",
+      "summary": "香港無障礙通道受阻導致長者跌倒，凸顯實體無障礙設施維護的持續挑戰。同時，文化中心與全球保險公司推出新舉措，致力於改善服務對身心障礙者的可及性。",
+      "highlights": [
+        {
+          "title": "「無障礙」變有障礙通道被封累3長者跌倒- 香港",
+          "slug": "barrierfree-pathway-blocked-causing-three-seniors-to-fall-in-hong-kong-zh-5595368d",
+          "url": "https://www.wenweipo.com/a/202612/15/AP6b205354e4b028ec01981c90.html"
+        },
+        {
+          "title": "文化中心啟動無障礙翻修工程",
+          "slug": "cultural-center-breaks-ground-on-accessible-renovations-zh-946dfe14",
+          "url": "https://dartmouth.theweektoday.com/article/cultural-center-breaks-ground-accessible-renovations/160792"
+        },
+        {
+          "title": "從 NASA 到 iBUG Today：為盲人提供免費技術培訓",
+          "slug": "from-nasa-to-ibug-today-free-tech-training-for-blind-people-zh-2f56a25d",
+          "url": "https://doubletaponair.com/from-nasa-to-ibug-today-free-tech-training-for-blind-people-2"
+        },
+        {
+          "title": "全球人壽推出無障礙保單服務 落實公平待客與普惠金融",
+          "slug": "global-life-insurance-launches-accessible-policy-service-to-promote-inclusive-fi-zh-2a10d1ec",
+          "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E6%8E%A8%E5%87%BA%E7%84%A1%E9%9A%9C%E7%A4%99%E4%BF%9D%E5%96%AE%E6%9C%8D%E5%8B%99-%E8%90%BD%E5%AF%A6%E5%85%AC%E5%B9%B3%E5%BE%85%E5%AE%A2%E8%88%87%E6%99%AE%E6%83%A0%E9%87%91%E8%9E%8D-065508557.html"
+        }
+      ]
+    }
   }
 }
