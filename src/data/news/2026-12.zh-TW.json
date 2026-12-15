@@ -21188,5 +21188,74 @@
     "publishedAt": "2026-12-11T06:14:50.000Z",
     "fetchedAt": "2026-12-15T05:13:56.793Z",
     "body": "符合資格的長者與身心障礙者可使用敬老卡或愛心卡委託親友代購日常物資，並取得防偽貼紙作為授權憑證。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a1033173-c0fb-4c54-b961-4a6b15261cc1)"
+  },
+  {
+    "title": "從 NASA 到 iBUG Today：為盲人提供免費技術培訓",
+    "slug": "from-nasa-to-ibug-today-free-tech-training-for-blind-people-zh-2f56a25d",
+    "lang": "zh-TW",
+    "summary": "iBUG Today 是一家位於休斯頓的志願非營利組織，為全球盲人與視障人士提供免費的技術培訓。該計畫由 Michael McCulloch 與 Sandhya Rao 發起，從最初的五人 iPhone 小組成長至每年服務超過 7,000 人，內容涵蓋 Siri AI、觸控式 MacBook、離線導航應用等工具。",
+    "category": "assistive-tech",
+    "tags": [
+      "blind",
+      "visual impairment",
+      "technology training",
+      "iPhone",
+      "Siri",
+      "accessibility",
+      "nonprofit"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/from-nasa-to-ibug-today-free-tech-training-for-blind-people-2",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/from-nasa-to-ibug-today-free-tech-training-for-blind-people-2"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-2f56a25d",
+    "status": "published",
+    "translationOf": "from-nasa-to-ibug-today-free-tech-training-for-blind-people-2f56a25d",
+    "publishedAt": "2026-12-14T17:00:11.000Z",
+    "fetchedAt": "2026-12-15T05:21:47.551Z",
+    "body": "iBUG Today 是一家位於休斯頓的志願非營利組織，為全球盲人與視障人士提供免費的技術培訓。該計畫由 Michael McCulloch 與 Sandhya Rao 發起，從最初的五人 iPhone 小組成長至每年服務超過 7,000 人，內容涵蓋 Siri AI、觸控式 MacBook、離線導航應用等工具。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/from-nasa-to-ibug-today-free-tech-training-for-blind-people-2)"
+  },
+  {
+    "title": "自訂式 Word 無障礙訓練課程預覽",
+    "slug": "self-paced-word-accessibility-training-course-preview-zh-7d1663a9",
+    "lang": "zh-TW",
+    "summary": "此篇文章介紹 Limina11y Academy 提供的自訂式線上課程，教導如何使 Microsoft Word 文件符合無障礙標準，包含 17 個課程、練習檔案，並頒發結業證書。",
+    "category": "digital-a11y",
+    "tags": [
+      "training",
+      "Microsoft Word",
+      "accessibility",
+      "online course"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/self-paced-word-accessibility-training-course-preview",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/self-paced-word-accessibility-training-course-preview"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-7d1663a9",
+    "status": "published",
+    "translationOf": "self-paced-word-accessibility-training-course-preview-7d1663a9",
+    "publishedAt": "2026-12-11T15:00:05.000Z",
+    "fetchedAt": "2026-12-15T05:22:46.266Z",
+    "body": "此篇文章介紹 Limina11y Academy 提供的自訂式線上課程，教導如何使 Microsoft Word 文件符合無障礙標準，包含 17 個課程、練習檔案，並頒發結業證書。\n\n原文來源： [theaccessibilityguy.com](https://theaccessibilityguy.com/self-paced-word-accessibility-training-course-preview)"
   }
 ]
