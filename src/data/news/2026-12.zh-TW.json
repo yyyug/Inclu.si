@@ -22200,5 +22200,143 @@
     "publishedAt": "2026-12-14T16:47:00.000Z",
     "fetchedAt": "2026-12-15T07:56:58.966Z",
     "body": "大學將於週六專為殘障人士舉辦一場跑步比賽及展覽，旨在促進社群活動中的包容性與意識。\n\n原文來源： [news.google.com](https://www.aljarida.com/article/153480)"
+  },
+  {
+    "title": "Pneuma Solutions 推出《Title II Today》播客，服務 ADA Title II 合規人員",
+    "slug": "pneuma-solutions-launches-title-ii-today-podcast-for-ada-title-ii-compliance-pro-zh-6899edfd",
+    "lang": "zh-TW",
+    "summary": "盲人擁有的無障礙技術公司 Pneuma Solutions 宣布推出每週播客《Title II Today》，針對負責 ADA Title II 合規的官員與工作人員，討論法規更新、實施策略與案例，協助機構達成無障礙要求。",
+    "category": "laws-rights",
+    "tags": [
+      "ADA",
+      "Title II",
+      "podcast",
+      "accessibility",
+      "compliance"
+    ],
+    "sourceName": "pneumasolutions.com",
+    "sourceUrl": "https://pneumasolutions.com/pneuma-solutions-launches-title-ii-today-a-weekly-podcast-for-the-people-responsible-for-ada-title-ii-compliance",
+    "relatedSources": [
+      {
+        "name": "pneumasolutions.com",
+        "url": "https://pneumasolutions.com/pneuma-solutions-launches-title-ii-today-a-weekly-podcast-for-the-people-responsible-for-ada-title-ii-compliance"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://pneumasolutions.com/feed",
+    "ingestProvider": "pneumasolutions.com",
+    "clusterId": "cluster-6899edfd",
+    "status": "published",
+    "translationOf": "pneuma-solutions-launches-title-ii-today-podcast-for-ada-title-ii-compliance-pro-6899edfd",
+    "publishedAt": "2026-12-04T00:57:05.000Z",
+    "fetchedAt": "2026-12-16T03:48:41.651Z",
+    "body": "盲人擁有的無障礙技術公司 Pneuma Solutions 宣布推出每週播客《Title II Today》，針對負責 ADA Title II 合規的官員與工作人員，討論法規更新、實施策略與案例，協助機構達成無障礙要求。\n\n原文來源： [pneumasolutions.com](https://pneumasolutions.com/pneuma-solutions-launches-title-ii-today-a-weekly-podcast-for-the-people-responsible-for-ada-title-ii-compliance)"
+  },
+  {
+    "title": "在無障礙會議上被忽視：Barry 談 a11yTO 與包容性活動",
+    "slug": "ignored-at-an-accessibility-conference-barry-on-a11yto-and-inclusive-events-zh-3ff0562e",
+    "lang": "zh-TW",
+    "summary": "討論 Barry 在無障礙會議上被忽視的經驗，檢視 a11yTO 及活動的包容性，呼籲提升對殘障人士的參與與設計。",
+    "category": "case-studies",
+    "tags": [
+      "accessibility",
+      "conference",
+      "inclusion",
+      "a11yTO",
+      "events"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/ignored-at-an-accessibility-conference-barry-on-a11yto-and-inclusive-events",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/ignored-at-an-accessibility-conference-barry-on-a11yto-and-inclusive-events"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-3ff0562e",
+    "status": "published",
+    "translationOf": "ignored-at-an-accessibility-conference-barry-on-a11yto-and-inclusive-events-3ff0562e",
+    "publishedAt": "2026-12-11T17:00:30.000Z",
+    "fetchedAt": "2026-12-16T03:49:56.897Z",
+    "body": "討論 Barry 在無障礙會議上被忽視的經驗，檢視 a11yTO 及活動的包容性，呼籲提升對殘障人士的參與與設計。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/ignored-at-an-accessibility-conference-barry-on-a11yto-and-inclusive-events)"
+  },
+  {
+    "title": "協助完成《SEEING STARS》：關於視力喪失女性的音樂電影",
+    "slug": "help-finish-seeing-stars-ellen-goulds-musical-film-about-women-facing-sight-loss-zh-e49eca3b",
+    "lang": "zh-TW",
+    "summary": "介紹由 Ellen Gould 執導、聚焦患有 Stargardt 病的女性的音樂電影《SEEING STARS》，說明募資目標與預計於 2027 年首映及 2028 年 PBS 播出。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "film",
+      "vision loss",
+      "Stargardt disease",
+      "fundraising",
+      "music",
+      "disability arts"
+    ],
+    "sourceName": "accessinformationnews.com",
+    "sourceUrl": "https://accessinformationnews.com/seeing-stars-final-fundraising-drive",
+    "relatedSources": [
+      {
+        "name": "accessinformationnews.com",
+        "url": "https://accessinformationnews.com/seeing-stars-final-fundraising-drive"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://accessinformationnews.com/feed",
+    "ingestProvider": "accessinformationnews.com",
+    "clusterId": "cluster-e49eca3b",
+    "status": "published",
+    "translationOf": "help-finish-seeing-stars-ellen-goulds-musical-film-about-women-facing-sight-loss-e49eca3b",
+    "publishedAt": "2026-12-14T05:01:00.000Z",
+    "fetchedAt": "2026-12-16T03:49:56.943Z",
+    "body": "介紹由 Ellen Gould 執導、聚焦患有 Stargardt 病的女性的音樂電影《SEEING STARS》，說明募資目標與預計於 2027 年首映及 2028 年 PBS 播出。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/seeing-stars-final-fundraising-drive)"
+  },
+  {
+    "title": "AGIGA EchoVision 智慧眼鏡與盲人單獨參加會議的體驗",
+    "slug": "agiga-echovision-smart-glasses-and-going-to-a-conference-alone-as-a-blind-person-zh-b384756f",
+    "lang": "zh-TW",
+    "summary": "報導中，Steven Scott 體驗了專為盲人與低視力使用者設計的 AGIGA EchoVision 智慧眼鏡，同時 Barry Toner 分享了他單獨參加 a11yTO 無障礙會議的經驗，指出因缺乏支援而感到孤立，並提出改善會議無障礙的建議。",
+    "category": "assistive-tech",
+    "tags": [
+      "smart glasses",
+      "blind",
+      "low vision",
+      "conference accessibility",
+      "a11yTO",
+      "assistive technology"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/agiga-echovision-smart-glasses-and-going-to-a-conference-alone-as-a-blind-person",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/agiga-echovision-smart-glasses-and-going-to-a-conference-alone-as-a-blind-person"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-b384756f",
+    "status": "published",
+    "translationOf": "agiga-echovision-smart-glasses-and-going-to-a-conference-alone-as-a-blind-person-b384756f",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-16T03:50:12.153Z",
+    "body": "報導中，Steven Scott 體驗了專為盲人與低視力使用者設計的 AGIGA EchoVision 智慧眼鏡，同時 Barry Toner 分享了他單獨參加 a11yTO 無障礙會議的經驗，指出因缺乏支援而感到孤立，並提出改善會議無障礙的建議。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/agiga-echovision-smart-glasses-and-going-to-a-conference-alone-as-a-blind-person)"
   }
 ]
