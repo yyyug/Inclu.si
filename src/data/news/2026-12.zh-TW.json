@@ -24131,5 +24131,578 @@
     "publishedAt": "2026-12-16T13:16:42.000Z",
     "fetchedAt": "2026-12-16T20:01:56.082Z",
     "body": "Meta與ONCE合作測試由人工智能驅動的眼鏡和神經帶，旨在提高盲人或低視力人士的自主性和可及性，並收集用戶反饋以優化設計。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/meta-y-once-prueban-gafas-con-ia-para-personas-con-discapacidad-visual)"
+  },
+  {
+    "title": "《俠盜獵車手 VI》對聾、低視力與身體障礙玩家的無障礙承諾",
+    "slug": "grand-theft-auto-vis-commitment-to-deaf-lowvision-and-physically-disabled-gamers-zh-79a911b2",
+    "lang": "zh-TW",
+    "summary": "文章說明《俠盜獵車手 VI》加入字幕、視覺提示與可自訂控制等功能，提升聾、低視力與身體障礙玩家的遊戲體驗，並呼籲其他開發商跟進。",
+    "category": "digital-a11y",
+    "tags": [
+      "video games",
+      "subtitles",
+      "visual cues",
+      "custom controls",
+      "deaf",
+      "low vision",
+      "physical disability"
+    ],
+    "sourceName": "The Conversation",
+    "sourceUrl": "https://theconversation.com/grand-theft-auto-vis-commitment-to-deaf-low-vision-and-physically-disabled-gamers-sends-a-message-to-all-game-developers-295225",
+    "relatedSources": [
+      {
+        "name": "The Conversation",
+        "url": "https://theconversation.com/grand-theft-auto-vis-commitment-to-deaf-low-vision-and-physically-disabled-gamers-sends-a-message-to-all-game-developers-295225"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-79a911b2",
+    "status": "published",
+    "translationOf": "grand-theft-auto-vis-commitment-to-deaf-lowvision-and-physically-disabled-gamers-79a911b2",
+    "publishedAt": "2026-12-14T13:44:27.000Z",
+    "fetchedAt": "2026-12-17T15:05:56.698Z",
+    "body": "文章說明《俠盜獵車手 VI》加入字幕、視覺提示與可自訂控制等功能，提升聾、低視力與身體障礙玩家的遊戲體驗，並呼籲其他開發商跟進。\n\n原文來源： [The Conversation](https://theconversation.com/grand-theft-auto-vis-commitment-to-deaf-low-vision-and-physically-disabled-gamers-sends-a-message-to-all-game-developers-295225)"
+  },
+  {
+    "title": "格林維爾高齡公寓住戶提出安全與無障礙問題",
+    "slug": "residents-of-senior-apartment-complex-in-greenville-voice-safety-accessibility-c-zh-9b4583e9",
+    "lang": "zh-TW",
+    "summary": "高齡住戶指出該公寓缺乏合適的坡道、扶手與緊急指示標示，造成行動不便者的安全與無障礙問題。",
+    "category": "physical-design",
+    "tags": [
+      "senior housing",
+      "ramps",
+      "handrails",
+      "emergency signage",
+      "mobility impairment",
+      "building codes"
+    ],
+    "sourceName": "WITN",
+    "sourceUrl": "https://www.witn.com/2026/12/14/residents-senior-apartment-complex-greenville-voice-safety-accessibility-concerns",
+    "relatedSources": [
+      {
+        "name": "WITN",
+        "url": "https://www.witn.com/2026/12/14/residents-senior-apartment-complex-greenville-voice-safety-accessibility-concerns"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-9b4583e9",
+    "status": "published",
+    "translationOf": "residents-of-senior-apartment-complex-in-greenville-voice-safety-accessibility-c-9b4583e9",
+    "publishedAt": "2026-12-14T23:57:00.000Z",
+    "fetchedAt": "2026-12-17T15:05:56.761Z",
+    "body": "高齡住戶指出該公寓缺乏合適的坡道、扶手與緊急指示標示，造成行動不便者的安全與無障礙問題。\n\n原文來源： [WITN](https://www.witn.com/2026/12/14/residents-senior-apartment-complex-greenville-voice-safety-accessibility-concerns)"
+  },
+  {
+    "title": "AI 不會削弱無障礙專業的重要性——它改變了專業的擴展方式",
+    "slug": "ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-s-zh-3a469b4f",
+    "lang": "zh-TW",
+    "summary": "文章指出，儘管 AI 可自動化部分無障礙檢測，但仍需人類專業判斷，無障礙專家的角色將轉變而非消失。",
+    "category": "digital-a11y",
+    "tags": [
+      "AI",
+      "accessibility testing",
+      "human expertise",
+      "scaling",
+      "digital inclusion"
+    ],
+    "sourceName": "TechRadar",
+    "sourceUrl": "https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales",
+    "relatedSources": [
+      {
+        "name": "TechRadar",
+        "url": "https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-3a469b4f",
+    "status": "published",
+    "translationOf": "ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-s-3a469b4f",
+    "publishedAt": "2026-12-17T10:09:17.000Z",
+    "fetchedAt": "2026-12-17T15:05:56.821Z",
+    "body": "文章指出，儘管 AI 可自動化部分無障礙檢測，但仍需人類專業判斷，無障礙專家的角色將轉變而非消失。\n\n原文來源： [TechRadar](https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales)"
+  },
+  {
+    "title": "凱爾特足球會啟動全新無障礙合作夥伴關係",
+    "slug": "celtic-fc-launches-new-accessibility-partnership-zh-d9d5aa5d",
+    "lang": "zh-TW",
+    "summary": "凱爾特足球會宣布與合作夥伴共同提升球場及觀眾區的無障礙設施，著重於實體設計改造與友善服務。",
+    "category": "case-studies",
+    "tags": [
+      "accessibility",
+      "partnership",
+      "Celtic FC",
+      "stadium",
+      "physical-design"
+    ],
+    "sourceName": "Celtic FC",
+    "sourceUrl": "https://www.celticfc.com/news/2026/december/17/celtic-launch-new-accessibility-partnership",
+    "relatedSources": [
+      {
+        "name": "Celtic FC",
+        "url": "https://www.celticfc.com/news/2026/december/17/celtic-launch-new-accessibility-partnership"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-d9d5aa5d",
+    "status": "published",
+    "translationOf": "celtic-fc-launches-new-accessibility-partnership-d9d5aa5d",
+    "publishedAt": "2026-12-17T10:00:00.000Z",
+    "fetchedAt": "2026-12-17T15:07:12.655Z",
+    "body": "凱爾特足球會宣布與合作夥伴共同提升球場及觀眾區的無障礙設施，著重於實體設計改造與友善服務。\n\n原文來源： [Celtic FC](https://www.celticfc.com/news/2026/december/17/celtic-launch-new-accessibility-partnership)"
+  },
+  {
+    "title": "無障礙：SaaS 企業 AI 準備的缺失環節",
+    "slug": "accessibility-a-missing-piece-of-aireadiness-for-saas-companies-zh-30b4c26c",
+    "lang": "zh-TW",
+    "summary": "文章指出，數位無障礙對採用 AI 的 SaaS 供應商至關重要，強調若忽視無障礙會帶來合規、使用者體驗與法律風險。",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility",
+      "AI",
+      "SaaS",
+      "digital",
+      "compliance"
+    ],
+    "sourceName": "KVIA",
+    "sourceUrl": "https://kvia.com/stacker-ai/2026/12/17/accessibility-a-missing-piece-of-ai-readiness-for-saas-companies",
+    "relatedSources": [
+      {
+        "name": "KVIA",
+        "url": "https://kvia.com/stacker-ai/2026/12/17/accessibility-a-missing-piece-of-ai-readiness-for-saas-companies"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-30b4c26c",
+    "status": "published",
+    "translationOf": "accessibility-a-missing-piece-of-aireadiness-for-saas-companies-30b4c26c",
+    "publishedAt": "2026-12-17T10:17:14.000Z",
+    "fetchedAt": "2026-12-17T15:07:12.710Z",
+    "body": "文章指出，數位無障礙對採用 AI 的 SaaS 供應商至關重要，強調若忽視無障礙會帶來合規、使用者體驗與法律風險。\n\n原文來源： [KVIA](https://kvia.com/stacker-ai/2026/12/17/accessibility-a-missing-piece-of-ai-readiness-for-saas-companies)"
+  },
+  {
+    "title": "從無障礙課程到神祕客體驗：南山董事實踐平權與友善服務",
+    "slug": "from-accessibility-training-to-mysteryshopper-tests-nanshan-board-implements-equ-zh-d14915f7",
+    "lang": "zh-TW",
+    "summary": "報導說明南山董事如何運用無障礙課程與神祕客體驗，落實對身障者的平權與友善服務。",
+    "category": "case-studies",
+    "tags": [
+      "無障礙",
+      "平權",
+      "友善服務",
+      "南山",
+      "企業案例"
+    ],
+    "sourceName": "工商時報",
+    "sourceUrl": "https://www.ctee.com.tw/news/20261217700183-439901",
+    "relatedSources": [
+      {
+        "name": "工商時報",
+        "url": "https://www.ctee.com.tw/news/20261217700183-439901"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-d14915f7",
+    "status": "published",
+    "translationOf": "from-accessibility-training-to-mysteryshopper-tests-nanshan-board-implements-equ-d14915f7",
+    "publishedAt": "2026-12-16T19:00:00.000Z",
+    "fetchedAt": "2026-12-17T15:07:12.766Z",
+    "body": "報導說明南山董事如何運用無障礙課程與神祕客體驗，落實對身障者的平權與友善服務。\n\n原文來源： [工商時報](https://www.ctee.com.tw/news/20261217700183-439901)"
+  },
+  {
+    "title": "高雄友善身障店家突破 290 家，新增 35 家認證打造無障礙消費環境",
+    "slug": "kaohsiung-reaches-over-290-disability-friendly-stores-35-new-certifications-crea-zh-732b4c8b",
+    "lang": "zh-TW",
+    "summary": "高雄市友善身障的店家數量突破 290 家，近期再新增 35 家取得無障礙認證，致力於營造便利的消費環境，提升身障者的購物體驗。",
+    "category": "case-studies",
+    "tags": [
+      "Kaohsiung",
+      "accessible stores",
+      "disability certification",
+      "barrier-free",
+      "consumer environment"
+    ],
+    "sourceName": "蕃新聞",
+    "sourceUrl": "https://n.yam.com/Article/20261217617855",
+    "relatedSources": [
+      {
+        "name": "蕃新聞",
+        "url": "https://n.yam.com/Article/20261217617855"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-732b4c8b",
+    "status": "published",
+    "translationOf": "kaohsiung-reaches-over-290-disability-friendly-stores-35-new-certifications-crea-732b4c8b",
+    "publishedAt": "2026-12-17T09:15:36.000Z",
+    "fetchedAt": "2026-12-17T15:07:39.330Z",
+    "body": "高雄市友善身障的店家數量突破 290 家，近期再新增 35 家取得無障礙認證，致力於營造便利的消費環境，提升身障者的購物體驗。\n\n原文來源： [蕃新聞](https://n.yam.com/Article/20261217617855)"
+  },
+  {
+    "title": "慈光身障協會辦理多元友善運輸研討會 近150人共議無障礙公車服務",
+    "slug": "cijiang-disability-association-holds-inclusive-transportation-seminar-150-discus-zh-5da9d027",
+    "lang": "zh-TW",
+    "summary": "約150人參加慈光身障協會舉辦的多元友善運輸研討會，討論並推動無障礙公車服務與包容性交通方案。",
+    "category": "physical-design",
+    "tags": [
+      "transport",
+      "bus",
+      "accessibility",
+      "Taiwan",
+      "seminar"
+    ],
+    "sourceName": "蕃新聞",
+    "sourceUrl": "https://n.yam.com/Article/20261217830910",
+    "relatedSources": [
+      {
+        "name": "蕃新聞",
+        "url": "https://n.yam.com/Article/20261217830910"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-5da9d027",
+    "status": "published",
+    "translationOf": "cijiang-disability-association-holds-inclusive-transportation-seminar-150-discus-5da9d027",
+    "publishedAt": "2026-12-17T08:55:32.000Z",
+    "fetchedAt": "2026-12-17T15:09:04.798Z",
+    "body": "約150人參加慈光身障協會舉辦的多元友善運輸研討會，討論並推動無障礙公車服務與包容性交通方案。\n\n原文來源： [蕃新聞](https://n.yam.com/Article/20261217830910)"
+  },
+  {
+    "title": "謝國樑頒獎表揚有愛店家 攜手推動無障礙共融城市",
+    "slug": "mayor-hsieh-guoliang-awards-compassionate-stores-for-advancing-an-accessible-inc-zh-ca3e8d0d",
+    "lang": "zh-TW",
+    "summary": "謝國樑市長頒獎表揚支持無障礙倡議的店家，鼓勵共同推動更具包容性的城市環境。",
+    "category": "case-studies",
+    "tags": [
+      "awards",
+      "business",
+      "inclusive city",
+      "accessibility",
+      "Taiwan"
+    ],
+    "sourceName": "墨新聞-MORE News",
+    "sourceUrl": "https://more-news.tw/793959",
+    "relatedSources": [
+      {
+        "name": "墨新聞-MORE News",
+        "url": "https://more-news.tw/793959"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-ca3e8d0d",
+    "status": "published",
+    "translationOf": "mayor-hsieh-guoliang-awards-compassionate-stores-for-advancing-an-accessible-inc-ca3e8d0d",
+    "publishedAt": "2026-12-15T11:26:01.000Z",
+    "fetchedAt": "2026-12-17T15:09:04.848Z",
+    "body": "謝國樑市長頒獎表揚支持無障礙倡議的店家，鼓勵共同推動更具包容性的城市環境。\n\n原文來源： [墨新聞-MORE News](https://more-news.tw/793959)"
+  },
+  {
+    "title": "基隆表揚156家有愛店家 攜手推動無障礙環境",
+    "slug": "keelung-honors-156-compassionate-stores-for-promoting-barrierfree-environments-zh-03d94b9a",
+    "lang": "zh-TW",
+    "summary": "基隆市表揚156家有愛店家，肯定其打造無障礙環境的努力，彰顯全社會對身障友善的承諾。",
+    "category": "case-studies",
+    "tags": [
+      "Keelung",
+      "business",
+      "accessibility",
+      "awards",
+      "community"
+    ],
+    "sourceName": "台灣大紀元",
+    "sourceUrl": "http://www.epochtimes.com.tw/n520645/%E5%9F%BA%E9%9A%86%E8%A1%A8%E6%8F%9A156%E5%AE%B6%E6%9C%89%E6%84%9B%E5%BA%97%E5%AE%B6--%E6%94%9C%E6%89%8B%E6%8E%A8%E5%8B%95%E7%84%A1%E9%9A%9C%E7%A4%99%E7%92%B0%E5%A2%83.html",
+    "relatedSources": [
+      {
+        "name": "台灣大紀元",
+        "url": "http://www.epochtimes.com.tw/n520645/%E5%9F%BA%E9%9A%86%E8%A1%A8%E6%8F%9A156%E5%AE%B6%E6%9C%89%E6%84%9B%E5%BA%97%E5%AE%B6--%E6%94%9C%E6%89%8B%E6%8E%A8%E5%8B%95%E7%84%A1%E9%9A%9C%E7%A4%99%E7%92%B0%E5%A2%83.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-03d94b9a",
+    "status": "published",
+    "translationOf": "keelung-honors-156-compassionate-stores-for-promoting-barrierfree-environments-03d94b9a",
+    "publishedAt": "2026-12-16T02:44:13.000Z",
+    "fetchedAt": "2026-12-17T15:09:04.891Z",
+    "body": "基隆市表揚156家有愛店家，肯定其打造無障礙環境的努力，彰顯全社會對身障友善的承諾。\n\n原文來源： [台灣大紀元](http://www.epochtimes.com.tw/n520645/%E5%9F%BA%E9%9A%86%E8%A1%A8%E6%8F%9A156%E5%AE%B6%E6%9C%89%E6%84%9B%E5%BA%97%E5%AE%B6--%E6%94%9C%E6%89%8B%E6%8E%A8%E5%8B%95%E7%84%A1%E9%9A%9C%E7%A4%99%E7%92%B0%E5%A2%83.html)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "new-guidance-for-more-inclusive-health-and-medical-research-zh-3aca5881",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/17/health/new-guidance-for-more-inclusive-health-and-medical-research",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/17/health/new-guidance-for-more-inclusive-health-and-medical-research"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-3aca5881",
+    "status": "draft",
+    "translationOf": "new-guidance-for-more-inclusive-health-and-medical-research-3aca5881",
+    "publishedAt": "2026-12-17T01:22:28.000Z",
+    "fetchedAt": "2026-12-17T15:10:28.219Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/17/health/new-guidance-for-more-inclusive-health-and-medical-research)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "childcare-centers-may-hold-key-to-early-autism-intervention-zh-ded7bb9a",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/15/health/childcare-centers-may-hold-key-to-early-autism-intervention",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/15/health/childcare-centers-may-hold-key-to-early-autism-intervention"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-ded7bb9a",
+    "status": "draft",
+    "translationOf": "childcare-centers-may-hold-key-to-early-autism-intervention-ded7bb9a",
+    "publishedAt": "2026-12-15T04:52:52.000Z",
+    "fetchedAt": "2026-12-17T15:10:35.803Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/15/health/childcare-centers-may-hold-key-to-early-autism-intervention)"
+  },
+  {
+    "title": "CRPD 20周年：董事會多語言見證",
+    "slug": "20-years-of-crpd-multilingual-testimonies-from-our-board-zh-309b4922",
+    "lang": "zh-TW",
+    "summary": "歐洲殘障論壇以影片慶祝《聯合國殘障人士權利公約》20 年，邀請董事會成員以多語言分享公約對全球殘障人士生活的影響。",
+    "category": "laws-rights",
+    "tags": [
+      "CRPD",
+      "anniversary",
+      "testimonies",
+      "disability rights",
+      "UN"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.edf-feph.org/20-years-of-crpd-multilingual-testimonies-from-our-board",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.edf-feph.org/20-years-of-crpd-multilingual-testimonies-from-our-board"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.edf-feph.org/feed",
+    "ingestProvider": "edf-feph.org",
+    "clusterId": "cluster-309b4922",
+    "status": "published",
+    "translationOf": "20-years-of-crpd-multilingual-testimonies-from-our-board-309b4922",
+    "publishedAt": "2026-12-17T10:38:46.000Z",
+    "fetchedAt": "2026-12-17T15:11:27.009Z",
+    "body": "歐洲殘障論壇以影片慶祝《聯合國殘障人士權利公約》20 年，邀請董事會成員以多語言分享公約對全球殘障人士生活的影響。\n\n原文來源： [Unknown source](https://www.edf-feph.org/20-years-of-crpd-multilingual-testimonies-from-our-board)"
+  },
+  {
+    "title": "與歐洲議員 Miriam Lexmann 與 Marc Angel 的訪談：「我們必須確保殘障人士能獲得普遍權利」",
+    "slug": "interview-with-meps-miriam-lexmann-and-marc-angel-we-need-to-make-sure-persons-w-zh-74c8895f",
+    "lang": "zh-TW",
+    "summary": "在歐洲議會殘障權利週期間，議員討論如何提升歐洲議會的可及性、保護殘障權利，並確保歐盟資金支持包容，活動於「數位可及性日 2.0」舉行。",
+    "category": "digital-a11y",
+    "tags": [
+      "European Parliament",
+      "disability rights",
+      "digital accessibility",
+      "EU funding",
+      "MEPs"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.edf-feph.org/interview-with-meps-miriam-lexmann-and-marc-angel-we-need-to-make-sure-persons-with-disabilities-can-access-their-universal-rights",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.edf-feph.org/interview-with-meps-miriam-lexmann-and-marc-angel-we-need-to-make-sure-persons-with-disabilities-can-access-their-universal-rights"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.edf-feph.org/feed",
+    "ingestProvider": "edf-feph.org",
+    "clusterId": "cluster-74c8895f",
+    "status": "published",
+    "translationOf": "interview-with-meps-miriam-lexmann-and-marc-angel-we-need-to-make-sure-persons-w-74c8895f",
+    "publishedAt": "2026-12-16T16:32:57.000Z",
+    "fetchedAt": "2026-12-17T15:11:27.059Z",
+    "body": "在歐洲議會殘障權利週期間，議員討論如何提升歐洲議會的可及性、保護殘障權利，並確保歐盟資金支持包容，活動於「數位可及性日 2.0」舉行。\n\n原文來源： [Unknown source](https://www.edf-feph.org/interview-with-meps-miriam-lexmann-and-marc-angel-we-need-to-make-sure-persons-with-disabilities-can-access-their-universal-rights)"
+  },
+  {
+    "title": "台電台中供電區營運處前進惠明盲校　致贈獎學金傳遞愛與希望",
+    "slug": "taiwan-power-company-taichung-operations-office-visits-hui-ming-blind-school-don-zh-de24e429",
+    "lang": "zh-TW",
+    "summary": "台電台中供電區營運處前往大雅區惠明盲校，頒發獎學金給視障及視多重障礙學童，展現企業對特殊教育的關懷與支持。",
+    "category": "case-studies",
+    "tags": [
+      "blind",
+      "visual-impairment",
+      "scholarship",
+      "special-education",
+      "corporate-social-responsibility",
+      "Taiwan"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB%E5%8F%B0%E4%B8%AD%E4%BE%9B%E9%9B%BB%E5%8D%80%E7%87%9F%E9%81%8B%E8%99%95%E5%89%8D%E9%80%B2%E6%83%A0%E6%98%8E%E7%9B%B2%E6%A0%A1-%E8%87%B4%E8%B4%88%E7%8D%8E%E5%AD%B8%E9%87%91%E5%82%B3%E9%81%9E%E6%84%9B%E8%88%87%E5%B8%8C%E6%9C%9B-082105038.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB%E5%8F%B0%E4%B8%AD%E4%BE%9B%E9%9B%BB%E5%8D%80%E7%87%9F%E9%81%8B%E8%99%95%E5%89%8D%E9%80%B2%E6%83%A0%E6%98%8E%E7%9B%B2%E6%A0%A1-%E8%87%B4%E8%B4%88%E7%8D%8E%E5%AD%B8%E9%87%91%E5%82%B3%E9%81%9E%E6%84%9B%E8%88%87%E5%B8%8C%E6%9C%9B-082105038.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-de24e429",
+    "status": "published",
+    "translationOf": "taiwan-power-company-taichung-operations-office-visits-hui-ming-blind-school-don-de24e429",
+    "publishedAt": "2026-12-16T08:21:05.000Z",
+    "fetchedAt": "2026-12-17T15:12:13.101Z",
+    "body": "台電台中供電區營運處前往大雅區惠明盲校，頒發獎學金給視障及視多重障礙學童，展現企業對特殊教育的關懷與支持。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB%E5%8F%B0%E4%B8%AD%E4%BE%9B%E9%9B%BB%E5%8D%80%E7%87%9F%E9%81%8B%E8%99%95%E5%89%8D%E9%80%B2%E6%83%A0%E6%98%8E%E7%9B%B2%E6%A0%A1-%E8%87%B4%E8%B4%88%E7%8D%8E%E5%AD%B8%E9%87%91%E5%82%B3%E9%81%9E%E6%84%9B%E8%88%87%E5%B8%8C%E6%9C%9B-082105038.html)"
+  },
+  {
+    "title": "玻璃娃娃攜手聽障父 基隆「旺餃手工水餃專賣店」12/16日暖心開幕　打造「不用先打電話問」的無障礙餐廳",
+    "slug": "glass-doll-partners-with-deaf-father-to-open-accessible-restaurant-in-keelung-zh-4b00e8bd",
+    "lang": "zh-TW",
+    "summary": "基隆八斗子「旺餃手工水餃專賣店」與聽障父親合作開幕，打造「不用先打電話問」的無障礙餐廳，提供聽障者友善用餐環境。",
+    "category": "case-studies",
+    "tags": [
+      "deaf",
+      "hearing-impaired",
+      "accessible-restaurant",
+      "Keelung",
+      "inclusive-dining",
+      "barrier-free"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7b11afdc-6ed5-457e-83a3-b9e3fea2dd20",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7b11afdc-6ed5-457e-83a3-b9e3fea2dd20"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-4b00e8bd",
+    "status": "published",
+    "translationOf": "glass-doll-partners-with-deaf-father-to-open-accessible-restaurant-in-keelung-4b00e8bd",
+    "publishedAt": "2026-12-16T08:05:03.000Z",
+    "fetchedAt": "2026-12-17T15:12:13.150Z",
+    "body": "基隆八斗子「旺餃手工水餃專賣店」與聽障父親合作開幕，打造「不用先打電話問」的無障礙餐廳，提供聽障者友善用餐環境。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7b11afdc-6ed5-457e-83a3-b9e3fea2dd20)"
+  },
+  {
+    "title": "旅宿「智慧化、無障礙設施」補助明年元旦上路　最高領120萬",
+    "slug": "travel-industry-grants-for-smart-and-accessible-hotel-facilities-to-launch-jan-1-zh-d5d66e8b",
+    "lang": "zh-TW",
+    "summary": "觀光署修正補助要點，允許旅宿業每年申請最高120萬元，用於智慧化與無障礙設施，提升友善旅遊環境。",
+    "category": "laws-rights",
+    "tags": [
+      "tourism",
+      "hotel",
+      "accessibility",
+      "subsidy",
+      "smart-facilities",
+      "policy",
+      "Taiwan"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8729aa3-1be8-421d-aad3-7f923404172e",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8729aa3-1be8-421d-aad3-7f923404172e"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-d5d66e8b",
+    "status": "published",
+    "translationOf": "travel-industry-grants-for-smart-and-accessible-hotel-facilities-to-launch-jan-1-d5d66e8b",
+    "publishedAt": "2026-12-16T07:49:23.000Z",
+    "fetchedAt": "2026-12-17T15:12:13.194Z",
+    "body": "觀光署修正補助要點，允許旅宿業每年申請最高120萬元，用於智慧化與無障礙設施，提升友善旅遊環境。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8729aa3-1be8-421d-aad3-7f923404172e)"
   }
 ]
