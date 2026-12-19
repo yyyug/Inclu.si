@@ -29844,5 +29844,73 @@
     "publishedAt": "2026-12-19T11:25:40.000Z",
     "fetchedAt": "2026-12-19T15:36:36.249Z",
     "body": "The Aswan Social Solidarity Department participated in the Egypt Public Libraries Forum, featuring an exhibition of traditional crafts and products made by individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://daralmaref.com/News/2620886.aspx)"
+  },
+  {
+    "title": "Kaohsiung pushes education equality: 28,000 teaching assistance slots, campus barrier‑free facilities rank first among six municipalities",
+    "slug": "kaohsiung-pushes-education-equality-28000-teaching-assistance-slots-campus-barri-d460b1b7",
+    "lang": "en",
+    "summary": "Kaohsiung city announced measures to promote educational equity, including 28,000 teaching‑assistant positions and highlighted that its school campuses now have the most barrier‑free facilities compared with Taiwan’s other major cities.",
+    "category": "physical-design",
+    "tags": [
+      "education",
+      "barrier-free",
+      "Kaohsiung",
+      "Taiwan",
+      "accessibility"
+    ],
+    "sourceName": "中時新聞網",
+    "sourceUrl": "https://www.chinatimes.com/realtimenews/20261218002668-260421",
+    "relatedSources": [
+      {
+        "name": "中時新聞網",
+        "url": "https://www.chinatimes.com/realtimenews/20261218002668-260421"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-d460b1b7",
+    "status": "published",
+    "translationOf": "kaohsiung-pushes-education-equality-28000-teaching-assistance-slots-campus-barri-zh-d460b1b7",
+    "publishedAt": "2026-12-18T04:45:33.000Z",
+    "fetchedAt": "2026-12-19T20:17:09.562Z",
+    "body": "Kaohsiung city announced measures to promote educational equity, including 28,000 teaching‑assistant positions and highlighted that its school campuses now have the most barrier‑free facilities compared with Taiwan’s other major cities.\n\nRead more from the original source: [中時新聞網](https://www.chinatimes.com/realtimenews/20261218002668-260421)"
+  },
+  {
+    "title": "Digital Accessible Healthcare: Technology with Warmth, Steady Progress – Health Bureau",
+    "slug": "digital-accessible-healthcare-technology-with-warmth-steady-progress-health-bure-763a08d1",
+    "lang": "en",
+    "summary": "The Hong Kong Health Bureau outlines initiatives to make digital medical services accessible for people with disabilities, showcasing new technologies and implementation steps that aim to provide inclusive healthcare.",
+    "category": "digital-a11y",
+    "tags": [
+      "digital accessibility",
+      "healthcare",
+      "Hong Kong",
+      "technology",
+      "assistive technology"
+    ],
+    "sourceName": "香港01",
+    "sourceUrl": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60423482/%E6%95%B8%E7%A2%BC%E7%84%A1%E9%9A%9C%E7%A4%99%E9%86%AB%E7%99%82-%E7%A7%91%E6%8A%80%E6%9C%89%E6%BA%AB%E5%BA%A6-%E6%AD%A5%E4%BC%90%E7%A9%A9%E8%80%8C%E5%AF%A6-%E9%86%AB%E5%8B%99%E8%A1%9E%E7%94%9F%E5%B1%80",
+    "relatedSources": [
+      {
+        "name": "香港01",
+        "url": "https://www.hk01.com/01%E8%AB%96%E5%A3%87/60423482/%E6%95%B8%E7%A2%BC%E7%84%A1%E9%9A%9C%E7%A4%99%E9%86%AB%E7%99%82-%E7%A7%91%E6%8A%80%E6%9C%89%E6%BA%AB%E5%BA%A6-%E6%AD%A5%E4%BC%90%E7%A9%A9%E8%80%8C%E5%AF%A6-%E9%86%AB%E5%8B%99%E8%A1%9E%E7%94%9F%E5%B1%80"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-763a08d1",
+    "status": "published",
+    "translationOf": "digital-accessible-healthcare-technology-with-warmth-steady-progress-health-bure-zh-763a08d1",
+    "publishedAt": "2026-12-18T10:00:36.000Z",
+    "fetchedAt": "2026-12-19T20:17:09.618Z",
+    "body": "The Hong Kong Health Bureau outlines initiatives to make digital medical services accessible for people with disabilities, showcasing new technologies and implementation steps that aim to provide inclusive healthcare.\n\nRead more from the original source: [香港01](https://www.hk01.com/01%E8%AB%96%E5%A3%87/60423482/%E6%95%B8%E7%A2%BC%E7%84%A1%E9%9A%9C%E7%A4%99%E9%86%AB%E7%99%82-%E7%A7%91%E6%8A%80%E6%9C%89%E6%BA%AB%E5%BA%A6-%E6%AD%A5%E4%BC%90%E7%A9%A9%E8%80%8C%E5%AF%A6-%E9%86%AB%E5%8B%99%E8%A1%9E%E7%94%9F%E5%B1%80)"
   }
 ]
