@@ -30412,5 +30412,39 @@
     "publishedAt": "2026-12-19T16:45:10.000Z",
     "fetchedAt": "2026-12-19T21:39:53.988Z",
     "body": "艾哈邁德·納比爾（Ahmed Nabil）因其對殘障權益倡導與推動的貢獻，獲頒以他命名首屆「無障礙權益論壇」（Disability Rights Forum），以表彰其對殘障社群的持續支持與社會影響。\n\n原文來源： [news.google.com](https://www.elwatannews.com/news/details/8420266)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "chrome-cdp-0101-zh-af75416c",
+    "lang": "zh-TW",
+    "summary": "chrome-cdp 0.10.1 是一個基於 Python 的命令列工具與 MCP 伺服器，可控制本機 Chrome 瀏覽器，產生可及性快照與差異，比對，協助數位無障礙測試。",
+    "category": "digital-a11y",
+    "tags": [
+      "chrome",
+      "cdp",
+      "accessibility",
+      "CLI",
+      "testing"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/chrome-cdp/0.10.1",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/chrome-cdp/0.10.1"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-af75416c",
+    "status": "draft",
+    "translationOf": "chrome-cdp-0101-af75416c",
+    "publishedAt": "2026-12-19T12:53:41.000Z",
+    "fetchedAt": "2026-12-20T14:35:31.567Z",
+    "body": "chrome-cdp 0.10.1 是一個基於 Python 的命令列工具與 MCP 伺服器，可控制本機 Chrome 瀏覽器，產生可及性快照與差異，比對，協助數位無障礙測試。\n\n原文來源： [Pypi.org](https://pypi.org/project/chrome-cdp/0.10.1)"
   }
 ]

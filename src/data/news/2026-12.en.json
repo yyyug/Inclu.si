@@ -30412,5 +30412,39 @@
     "publishedAt": "2026-12-19T16:45:10.000Z",
     "fetchedAt": "2026-12-19T21:39:53.988Z",
     "body": "Ahmed Nabil has been honored by naming the first edition of the Disability Rights Forum after him, recognizing his contributions to the advocacy and rights of people with disabilities.\n\nRead more from the original source: [news.google.com](https://www.elwatannews.com/news/details/8420266)"
+  },
+  {
+    "title": "chrome-cdp 0.10.1",
+    "slug": "chrome-cdp-0101-af75416c",
+    "lang": "en",
+    "summary": "chrome-cdp 0.10.1 is a Python‑based command‑line tool and MCP server that lets developers control a local Chrome browser and generate accessibility snapshots and diffs, aiding digital accessibility testing.",
+    "category": "digital-a11y",
+    "tags": [
+      "chrome",
+      "cdp",
+      "accessibility",
+      "CLI",
+      "testing"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/chrome-cdp/0.10.1",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/chrome-cdp/0.10.1"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-af75416c",
+    "status": "published",
+    "translationOf": "chrome-cdp-0101-zh-af75416c",
+    "publishedAt": "2026-12-19T12:53:41.000Z",
+    "fetchedAt": "2026-12-20T14:35:31.567Z",
+    "body": "chrome-cdp 0.10.1 is a Python‑based command‑line tool and MCP server that lets developers control a local Chrome browser and generate accessibility snapshots and diffs, aiding digital accessibility testing.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/chrome-cdp/0.10.1)"
   }
 ]
