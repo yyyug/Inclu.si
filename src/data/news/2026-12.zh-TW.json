@@ -30446,5 +30446,131 @@
     "publishedAt": "2026-12-19T12:53:41.000Z",
     "fetchedAt": "2026-12-20T14:35:31.567Z",
     "body": "chrome-cdp 0.10.1 是一個基於 Python 的命令列工具與 MCP 伺服器，可控制本機 Chrome 瀏覽器，產生可及性快照與差異，比對，協助數位無障礙測試。\n\n原文來源： [Pypi.org](https://pypi.org/project/chrome-cdp/0.10.1)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "happy-holidays-from-pneuma-solutions-rimfest-is-back-free-unlimited-access-to-ri-zh-a2bde2db",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "pneumasolutions.com",
+    "sourceUrl": "https://pneumasolutions.com/happy-holidays-from-pneuma-solutions-rimfest-is-back-free-unlimited-access-to-rim-now-through-january-2nd-2027",
+    "relatedSources": [
+      {
+        "name": "pneumasolutions.com",
+        "url": "https://pneumasolutions.com/happy-holidays-from-pneuma-solutions-rimfest-is-back-free-unlimited-access-to-rim-now-through-january-2nd-2027"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://pneumasolutions.com/feed",
+    "ingestProvider": "pneumasolutions.com",
+    "clusterId": "cluster-a2bde2db",
+    "status": "draft",
+    "translationOf": "happy-holidays-from-pneuma-solutions-rimfest-is-back-free-unlimited-access-to-ri-a2bde2db",
+    "publishedAt": "2026-12-20T05:00:00.000Z",
+    "fetchedAt": "2026-12-20T14:40:27.402Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [pneumasolutions.com](https://pneumasolutions.com/happy-holidays-from-pneuma-solutions-rimfest-is-back-free-unlimited-access-to-rim-now-through-january-2nd-2027)"
+  },
+  {
+    "title": "NVDA 2026.3.3rc1 可供測試",
+    "slug": "nvda-202633rc1-available-for-testing-zh-21a19171",
+    "lang": "zh-TW",
+    "summary": "NVDA 2026.3.3 的測試版（RC）現已可下載並測試。鼓勵使用者安裝並提供回饋；若未發現重大錯誤，將直接成為最終版。安裝 RC 會加入 NVDA 的測試/RC 通道。",
+    "category": "assistive-tech",
+    "tags": [
+      "NVDA",
+      "screen reader",
+      "release candidate",
+      "testing"
+    ],
+    "sourceName": "nvaccess.org",
+    "sourceUrl": "https://www.nvaccess.org/post/nvda-2026-3-3rc1",
+    "relatedSources": [
+      {
+        "name": "nvaccess.org",
+        "url": "https://www.nvaccess.org/post/nvda-2026-3-3rc1"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://nvaccess.org/rss",
+    "ingestProvider": "nvaccess.org",
+    "clusterId": "cluster-21a19171",
+    "status": "published",
+    "translationOf": "nvda-202633rc1-available-for-testing-21a19171",
+    "publishedAt": "2026-12-15T03:20:46.000Z",
+    "fetchedAt": "2026-12-20T14:40:50.649Z",
+    "body": "NVDA 2026.3.3 的測試版（RC）現已可下載並測試。鼓勵使用者安裝並提供回饋；若未發現重大錯誤，將直接成為最終版。安裝 RC 會加入 NVDA 的測試/RC 通道。\n\n原文來源： [nvaccess.org](https://www.nvaccess.org/post/nvda-2026-3-3rc1)"
+  },
+  {
+    "title": "2026年12月14日星期一的 Access Information 新聞 – 第 1097 期",
+    "slug": "access-information-news-for-monday-december-14-2026-volume-1097-zh-a9a816bd",
+    "lang": "zh-TW",
+    "summary": "Access Information News 每週匯總的與殘障相關的新聞與資源，涵蓋政策更新、技術進展與社群活動。",
+    "category": "general",
+    "tags": [
+      "newsletter",
+      "disability news",
+      "access information"
+    ],
+    "sourceName": "accessinformationnews.com",
+    "sourceUrl": "https://accessinformationnews.com/newsletter-12-14-2026",
+    "relatedSources": [
+      {
+        "name": "accessinformationnews.com",
+        "url": "https://accessinformationnews.com/newsletter-12-14-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://accessinformationnews.com/feed",
+    "ingestProvider": "accessinformationnews.com",
+    "clusterId": "cluster-a9a816bd",
+    "status": "published",
+    "translationOf": "access-information-news-for-monday-december-14-2026-volume-1097-a9a816bd",
+    "publishedAt": "2026-12-14T05:05:00.000Z",
+    "fetchedAt": "2026-12-20T14:40:50.686Z",
+    "body": "Access Information News 每週匯總的與殘障相關的新聞與資源，涵蓋政策更新、技術進展與社群活動。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/newsletter-12-14-2026)"
+  },
+  {
+    "title": "為包容而創新：Target 持續打造更友善的無障礙商店之旅",
+    "slug": "innovating-for-inclusion-targets-ongoing-journey-to-create-more-accessible-store-zh-c7264839",
+    "lang": "zh-TW",
+    "summary": "Target 說明其持續找出障礙、開發解決方案，使商店對有障礙的顧客與員工更友善，並介紹近期的設計改進與未來規劃。",
+    "category": "physical-design",
+    "tags": [
+      "Target",
+      "store accessibility",
+      "inclusive design",
+      "disability inclusion"
+    ],
+    "sourceName": "nod.org",
+    "sourceUrl": "https://nod.org/news/innovating-for-inclusion-targets-ongoing-journey-to-create-more-accessible-stores",
+    "relatedSources": [
+      {
+        "name": "nod.org",
+        "url": "https://nod.org/news/innovating-for-inclusion-targets-ongoing-journey-to-create-more-accessible-stores"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://nod.org/feed",
+    "ingestProvider": "nod.org",
+    "clusterId": "cluster-c7264839",
+    "status": "published",
+    "translationOf": "innovating-for-inclusion-targets-ongoing-journey-to-create-more-accessible-store-c7264839",
+    "publishedAt": "2026-12-03T16:23:44.000Z",
+    "fetchedAt": "2026-12-20T14:40:50.728Z",
+    "body": "Target 說明其持續找出障礙、開發解決方案，使商店對有障礙的顧客與員工更友善，並介紹近期的設計改進與未來規劃。\n\n原文來源： [nod.org](https://nod.org/news/innovating-for-inclusion-targets-ongoing-journey-to-create-more-accessible-stores)"
   }
 ]
