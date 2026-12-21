@@ -19286,5 +19286,100 @@
         }
       ]
     }
+  },
+  "2026-12-21": {
+    "generatedAt": "2026-12-21T18:50:45.882Z",
+    "en": {
+      "title": "Global Accessibility Advances: Policy, Tech, and Advocacy Take Center Stage",
+      "summary": "Egypt unveiled its first national strategy to empower people with disabilities, marking a major policy shift. In parallel, Be My Eyes and OpenAI introduced a real‑time live video AI for blind users, and NVDA announced its upcoming 2026.3.3 screen‑reader update. Additional highlights include a World Disability Day event in Aden, a Saudi minister’s inclusive gesture toward a visually impaired lawyer, a parents’ association showcase, and a guide on high‑risk ADA Title II documents.",
+      "highlights": [
+        {
+          "title": "Egypt Launches First National Strategy for Empowering People with Disabilities",
+          "slug": "egypt-launches-first-national-strategy-for-empowering-people-with-disabilities-1573021c",
+          "url": "https://gate.ahram.org.eg/News/6036839.aspx"
+        },
+        {
+          "title": "Be My Eyes and OpenAI Launch Real-Time Live Video AI for Blind Users",
+          "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-76ecddfe",
+          "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+        },
+        {
+          "title": "In-Process 21st December 2026",
+          "slug": "in-process-21st-december-2026-d6af3950",
+          "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+        },
+        {
+          "title": "Cairo Governor: Empowering People with Disabilities Is an Inherent Right and National Responsibility",
+          "slug": "cairo-governor-empowering-people-with-disabilities-is-an-inherent-right-and-nati-053f093d",
+          "url": "https://asdmag.org/archives/71070"
+        },
+        {
+          "title": "Disability Fund and International Handicap Org Hold World Disability Day Event in Aden",
+          "slug": "disability-fund-and-international-handicap-org-hold-world-disability-day-event-i-4ac2821f",
+          "url": "https://asdmag.org/archives/71082"
+        },
+        {
+          "title": "Saudi Minister of Justice Commended for Inclusive Gesture Toward Visually Impaired Lawyer",
+          "slug": "saudi-minister-of-justice-commended-for-inclusive-gesture-toward-visually-impair-44a5e0c2",
+          "url": "https://asdmag.org/archives/71095"
+        },
+        {
+          "title": "Parents Association of Persons with Disabilities Showcases Efforts in Empowerment and Future Opportunities",
+          "slug": "parents-association-of-persons-with-disabilities-showcases-efforts-in-empowermen-a6d0c19a",
+          "url": "https://www.okaz.com.sa/people-situations/na/2281757"
+        },
+        {
+          "title": "5 High-Risk Document Types for ADA Title II Compliance",
+          "slug": "5-high-risk-document-types-for-ada-title-ii-compliance-9cd12e20",
+          "url": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "全球無障礙新突破：政策、技術與倡議齊頭並進",
+      "summary": "埃及發布首個全國殘障人士賦能戰略，顯示重大政策進展。同步，Be My Eyes 與 OpenAI 推出即時視訊 AI 服務協助盲人，NVDA 公布 2026.3.3 版螢幕閱讀器更新。其他亮點包括亞丁世界殘疾人日活動、沙特司法部長對視障律師的包容舉措、父母協會的賦能展示，以及 ADA Title II 高風險文件指南。",
+      "highlights": [
+        {
+          "title": "埃及发布首个国家残障人士赋能战略",
+          "slug": "egypt-launches-first-national-strategy-for-empowering-people-with-disabilities-zh-1573021c",
+          "url": "https://gate.ahram.org.eg/News/6036839.aspx"
+        },
+        {
+          "title": "Be My Eyes 與 OpenAI 為盲人推出即時視訊 AI 服務",
+          "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-zh-76ecddfe",
+          "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+        },
+        {
+          "title": "NVDA 2026.3.3 版即將發布",
+          "slug": "in-process-21st-december-2026-zh-d6af3950",
+          "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+        },
+        {
+          "title": "开罗省省长：赋权残障人士是固有权利与国家责任",
+          "slug": "cairo-governor-empowering-people-with-disabilities-is-an-inherent-right-and-nati-zh-053f093d",
+          "url": "https://asdmag.org/archives/71070"
+        },
+        {
+          "title": "亚丁：残疾人护理基金与国际残障组织举办世界残疾人日庆祝活动",
+          "slug": "disability-fund-and-international-handicap-org-hold-world-disability-day-event-i-zh-4ac2821f",
+          "url": "https://asdmag.org/archives/71082"
+        },
+        {
+          "title": "沙特司法部長因對視障律師的包容性舉措獲讚",
+          "slug": "saudi-minister-of-justice-commended-for-inclusive-gesture-toward-visually-impair-zh-44a5e0c2",
+          "url": "https://asdmag.org/archives/71095"
+        },
+        {
+          "title": "残障人士父母协会展示赋能举措并拓展未来机会",
+          "slug": "parents-association-of-persons-with-disabilities-showcases-efforts-in-empowermen-zh-a6d0c19a",
+          "url": "https://www.okaz.com.sa/people-situations/na/2281757"
+        },
+        {
+          "title": "ADA Title II 合規的五大高風險文件類型",
+          "slug": "5-high-risk-document-types-for-ada-title-ii-compliance-zh-9cd12e20",
+          "url": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance"
+        }
+      ]
+    }
   }
 }
