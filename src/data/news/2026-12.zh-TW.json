@@ -32299,5 +32299,1306 @@
     "publishedAt": "2026-12-21T04:05:20.000Z",
     "fetchedAt": "2026-12-21T17:59:24.980Z",
     "body": "NVDA 公布即將推出的 2026.3.3 版，說明新功能與錯誤修正，對依賴螢幕閱讀器的使用者具有重要意義。\n\n原文來源： [nvaccess.org](https://www.nvaccess.org/post/in-process-21st-december-2026)"
+  },
+  {
+    "title": "貧窮：再分配保護無障礙成人",
+    "slug": "poverty-redistribution-protects-disabled-adults-zh-65bd1358",
+    "lang": "zh-TW",
+    "summary": "Drees的一項研究指出，財富再分配顯著降低了無障礙人士的貧窮率。然而，這一結論存在微妙的複雜性，因為財務上的不穩定仍是受影響者長期關注並強烈反對的問題。",
+    "category": "laws-rights",
+    "tags": [
+      "poverty",
+      "redistribution",
+      "disability rights",
+      "Drees",
+      "financial precarity"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-pauvrete-la-redistribution-protege-les-adultes-handicapees-40153.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-pauvrete-la-redistribution-protege-les-adultes-handicapees-40153.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-65bd1358",
+    "status": "published",
+    "translationOf": "poverty-redistribution-protects-disabled-adults-65bd1358",
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "fetchedAt": "2026-12-21T19:56:51.046Z",
+    "body": "Drees的一項研究指出，財富再分配顯著降低了無障礙人士的貧窮率。然而，這一結論存在微妙的複雜性，因為財務上的不穩定仍是受影響者長期關注並強烈反對的問題。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-pauvrete-la-redistribution-protege-les-adultes-handicapees-40153.php)"
+  },
+  {
+    "title": "國家與社會保障預算：小幅裁減，對身心障礙支持產生重大影響",
+    "slug": "state-and-social-security-budgets-minor-cuts-major-consequences-for-disability-s-zh-3d7fbf4c",
+    "lang": "zh-TW",
+    "summary": "12月18日批准的預算案凍結了部分社會福利並為住房援助設立新條件，對身心障礙者支援體系產生重大影響。",
+    "category": "laws-rights",
+    "tags": [
+      "budget",
+      "social-security",
+      "housing-aid",
+      "disability-benefits"
+    ],
+    "sourceName": "faire-face.fr",
+    "sourceUrl": "https://www.faire-face.fr/2026/12/21/budgets-de-letat-et-de-la-securite-sociale-petits-coups-de-rabot-grandes-consequences",
+    "relatedSources": [
+      {
+        "name": "faire-face.fr",
+        "url": "https://www.faire-face.fr/2026/12/21/budgets-de-letat-et-de-la-securite-sociale-petits-coups-de-rabot-grandes-consequences"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://faire-face.fr/feed",
+    "ingestProvider": "faire-face.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-3d7fbf4c",
+    "status": "published",
+    "translationOf": "state-and-social-security-budgets-minor-cuts-major-consequences-for-disability-s-3d7fbf4c",
+    "publishedAt": "2026-12-21T15:14:14.000Z",
+    "fetchedAt": "2026-12-21T19:56:52.366Z",
+    "body": "12月18日批准的預算案凍結了部分社會福利並為住房援助設立新條件，對身心障礙者支援體系產生重大影響。\n\n原文來源： [faire-face.fr](https://www.faire-face.fr/2026/12/21/budgets-de-letat-et-de-la-securite-sociale-petits-coups-de-rabot-grandes-consequences)"
+  },
+  {
+    "title": "殘障家長的支援：法國的創先模式",
+    "slug": "support-for-parents-with-disabilities-a-pioneering-model-in-france-zh-31ea327e",
+    "lang": "zh-TW",
+    "summary": "本文指出殘障家長長期面臨社會偏見與對其親職能力的不當質疑。文章介紹了巴黎一家創先機構四十年來的支援經驗，以及類似名為 CapParents 的服務近期在法國各地的推廣，旨在促進殘障人士家庭的權益與融入。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "parents with disabilities",
+      "inclusion",
+      "France",
+      "CapParents",
+      "social support"
+    ],
+    "sourceName": "la-croix.com",
+    "sourceUrl": "https://www.la-croix.com/societe/parents-avec-un-handicap-je-suis-maman-meme-un-peu-differemment-20261221",
+    "relatedSources": [
+      {
+        "name": "la-croix.com",
+        "url": "https://www.la-croix.com/societe/parents-avec-un-handicap-je-suis-maman-meme-un-peu-differemment-20261221"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.la-croix.com/feeds/rss/Dossiers-Dynamiques/Handicap.xml",
+    "ingestProvider": "la-croix.com",
+    "originalLang": "fr",
+    "clusterId": "cluster-31ea327e",
+    "status": "published",
+    "translationOf": "support-for-parents-with-disabilities-a-pioneering-model-in-france-31ea327e",
+    "publishedAt": "2026-12-21T15:43:11.000Z",
+    "fetchedAt": "2026-12-21T19:56:54.031Z",
+    "body": "本文指出殘障家長長期面臨社會偏見與對其親職能力的不當質疑。文章介紹了巴黎一家創先機構四十年來的支援經驗，以及類似名為 CapParents 的服務近期在法國各地的推廣，旨在促進殘障人士家庭的權益與融入。\n\n原文來源： [la-croix.com](https://www.la-croix.com/societe/parents-avec-un-handicap-je-suis-maman-meme-un-peu-differemment-20261221)"
+  },
+  {
+    "title": "IMPULSA IGUALDAD 在馬德里為高需求支持人士提供長達24小時的個人協助",
+    "slug": "impulsa-igualdad-offers-up-to-24-hour-personal-assistance-for-people-with-high-s-zh-dc92d7fc",
+    "lang": "zh-TW",
+    "summary": "IMPULSA IGUALDAD 已擴充其在馬德里的綜合個人協助服務 (SIAP)，為有嚴重殘疾或依賴狀況（III+級或極端）的人士提供每日長達24小時的支持。該服務旨在防止機構化，使殘障人士得以居住在家中並維持社區參與。該計劃由 0.7% 的 IRPF 稅收分配撥款，並配合新的《第 4/2026 號法律》，提供針對日常生活、行動和社會融合的個人化協助，賦能使用者管理自己的照顧決策。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "personal assistance",
+      "independent living",
+      "Madrid",
+      "Law 4/2026",
+      "dependency care"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/impulsa-igualdad-ofrece-asistencia-personal-de-hasta-24-horas-para-personas-con-grandes",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/impulsa-igualdad-ofrece-asistencia-personal-de-hasta-24-horas-para-personas-con-grandes"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-dc92d7fc",
+    "status": "published",
+    "translationOf": "impulsa-igualdad-offers-up-to-24-hour-personal-assistance-for-people-with-high-s-dc92d7fc",
+    "publishedAt": "2026-12-21T15:20:38.000Z",
+    "fetchedAt": "2026-12-21T19:56:58.130Z",
+    "body": "IMPULSA IGUALDAD 已擴充其在馬德里的綜合個人協助服務 (SIAP)，為有嚴重殘疾或依賴狀況（III+級或極端）的人士提供每日長達24小時的支持。該服務旨在防止機構化，使殘障人士得以居住在家中並維持社區參與。該計劃由 0.7% 的 IRPF 稅收分配撥款，並配合新的《第 4/2026 號法律》，提供針對日常生活、行動和社會融合的個人化協助，賦能使用者管理自己的照顧決策。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/impulsa-igualdad-ofrece-asistencia-personal-de-hasta-24-horas-para-personas-con-grandes)"
+  },
+  {
+    "title": "志工服務：付出時間並帶來社會影響",
+    "slug": "volunteering-giving-time-and-reaping-societal-impact-zh-b66e4da1",
+    "lang": "zh-TW",
+    "summary": "一篇探討志工服務價值的文章，強調人的價值不僅在於物質財富，更在於為服務他人所奉獻的時間和精力，側重於真誠的主動性以及幫助社會所帶來的精神和社會回報。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "volunteering",
+      "society",
+      "altruism"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/71116",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/71116"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-b66e4da1",
+    "status": "published",
+    "translationOf": "volunteering-giving-time-and-reaping-societal-impact-b66e4da1",
+    "publishedAt": "2026-12-21T19:48:32.000Z",
+    "fetchedAt": "2026-12-21T19:56:58.167Z",
+    "body": "一篇探討志工服務價值的文章，強調人的價值不僅在於物質財富，更在於為服務他人所奉獻的時間和精力，側重於真誠的主動性以及幫助社會所帶來的精神和社會回報。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/71116)"
+  },
+  {
+    "title": "QNB 埃及與歐洲重建發展銀行簽署本地貨幣永續債最大規模認購協議",
+    "slug": "qnb-egypt-and-ebrd-sign-subscription-agreement-for-largest-local-currency-sustai-zh-4049e366",
+    "lang": "zh-TW",
+    "summary": "中東和非洲領先金融集團旗下的 QNB 埃及簽署了一項認購協議，與歐洲重建和發展銀行 (EBRD) 共同發行價值 150 億埃及鎊的企業永續債。這代表了本地貨幣永續債的最大規模發行，凸顯了 QNB 埃及在永續融資領域的領導地位，並反映出全球市場對其未來願景的信心。",
+    "category": "general",
+    "tags": [
+      "finance",
+      "sustainable bonds",
+      "QNB Egypt",
+      "EBRD"
+    ],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%a7%d9%83%d8%aa%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-qnb-%d9%85%d8%b5%d8%b1-%d9%88-%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%a7%d9%83%d8%aa%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-qnb-%d9%85%d8%b5%d8%b1-%d9%88-%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4049e366",
+    "status": "published",
+    "translationOf": "qnb-egypt-and-ebrd-sign-subscription-agreement-for-largest-local-currency-sustai-4049e366",
+    "publishedAt": "2026-12-21T15:29:11.000Z",
+    "fetchedAt": "2026-12-21T19:56:58.211Z",
+    "body": "中東和非洲領先金融集團旗下的 QNB 埃及簽署了一項認購協議，與歐洲重建和發展銀行 (EBRD) 共同發行價值 150 億埃及鎊的企業永續債。這代表了本地貨幣永續債的最大規模發行，凸顯了 QNB 埃及在永續融資領域的領導地位，並反映出全球市場對其未來願景的信心。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%a7%d9%83%d8%aa%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-qnb-%d9%85%d8%b5%d8%b1-%d9%88-%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7)"
+  },
+  {
+    "title": "羅傑斯批評裁判在主場比賽中忽視守門員的残障狀況",
+    "slug": "rogers-criticizes-referee-for-disregarding-goalkeepers-disability-in-match-zh-e88e6581",
+    "lang": "zh-TW",
+    "summary": "足球經理羅傑斯對一場敗局發表感想，稱球隊因對手經驗豐富而輸球，並指控裁判忽視了其守門員的殘障情況。",
+    "category": "case-studies",
+    "tags": [
+      "sports",
+      "discrimination",
+      "football"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://arriyadiyah.com/907493/%D8%B1%D9%88%D8%AF%D8%AC%D8%B1%D8%B2-%D9%87%D8%B2%D9%85%D9%88%D9%86%D8%A7-%D8%A8%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A9..-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%AA%D8%AC%D8%A7%D9%87%D9%84-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AD%D8%A7%D8%B1%D8%B3%D9%86%D8%A7",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://arriyadiyah.com/907493/%D8%B1%D9%88%D8%AF%D8%AC%D8%B1%D8%B2-%D9%87%D8%B2%D9%85%D9%88%D9%86%D8%A7-%D8%A8%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A9..-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%AA%D8%AC%D8%A7%D9%87%D9%84-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AD%D8%A7%D8%B1%D8%B3%D9%86%D8%A7"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e88e6581",
+    "status": "published",
+    "translationOf": "rogers-criticizes-referee-for-disregarding-goalkeepers-disability-in-match-e88e6581",
+    "publishedAt": "2026-12-19T19:20:10.000Z",
+    "fetchedAt": "2026-12-21T19:57:00.703Z",
+    "body": "足球經理羅傑斯對一場敗局發表感想，稱球隊因對手經驗豐富而輸球，並指控裁判忽視了其守門員的殘障情況。\n\n原文來源： [news.google.com](https://arriyadiyah.com/907493/%D8%B1%D9%88%D8%AF%D8%AC%D8%B1%D8%B2-%D9%87%D8%B2%D9%85%D9%88%D9%86%D8%A7-%D8%A8%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A9..-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%AA%D8%AC%D8%A7%D9%87%D9%84-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AD%D8%A7%D8%B1%D8%B3%D9%86%D8%A7)"
+  },
+  {
+    "title": "大學活動探討融合與賦能殘障人士的挑戰",
+    "slug": "university-event-discusses-challenges-of-integrating-and-empowering-people-with--zh-46a91218",
+    "lang": "zh-TW",
+    "summary": "在托爾托斯大學舉辦的一場活動集中討論了殘障人士社會融合的挑戰以及如何增強他們的能力。",
+    "category": "general",
+    "tags": [
+      "education",
+      "inclusion",
+      "empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sana.sy/education/2671566",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sana.sy/education/2671566"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-46a91218",
+    "status": "published",
+    "translationOf": "university-event-discusses-challenges-of-integrating-and-empowering-people-with--46a91218",
+    "publishedAt": "2026-12-21T18:18:24.000Z",
+    "fetchedAt": "2026-12-21T19:57:00.738Z",
+    "body": "在托爾托斯大學舉辦的一場活動集中討論了殘障人士社會融合的挑戰以及如何增強他們的能力。\n\n原文來源： [news.google.com](https://sana.sy/education/2671566)"
+  },
+  {
+    "title": "賈伊德決策人士機構培訓家屬應對殘障人士行為危機",
+    "slug": "zayed-authority-trains-families-to-manage-behavioral-crises-in-persons-with-disa-zh-911b99d3",
+    "lang": "zh-TW",
+    "summary": "賈伊德決策人士機構正在培訓家屬，使其能夠有效應對殘障人士所經歷的行為危機。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "family support",
+      "behavioral health",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.albayan.ae/news/1573372",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.albayan.ae/news/1573372"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-911b99d3",
+    "status": "published",
+    "translationOf": "zayed-authority-trains-families-to-manage-behavioral-crises-in-persons-with-disa-911b99d3",
+    "publishedAt": "2026-12-21T09:10:00.000Z",
+    "fetchedAt": "2026-12-21T19:57:00.773Z",
+    "body": "賈伊德決策人士機構正在培訓家屬，使其能夠有效應對殘障人士所經歷的行為危機。\n\n原文來源： [news.google.com](https://www.albayan.ae/news/1573372)"
+  },
+  {
+    "title": "視障文化中心為視障人士舉辦技術講座",
+    "slug": "blindness-cultural-center-organizes-technical-lecture-for-visually-impaired-indi-zh-aeaa3c4c",
+    "lang": "zh-TW",
+    "summary": "卡達視障文化中心專門針對視覺障礙人士舉辦了一場技術講座，重點關注輔助技術與數位無障礙性，賦能參與者。",
+    "category": "assistive-tech",
+    "tags": [
+      "visual-impairment",
+      "technical-lecture",
+      "qatar",
+      "accessibility-training"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://al-sharq.com/article/21/12/2026/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://al-sharq.com/article/21/12/2026/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-aeaa3c4c",
+    "status": "published",
+    "translationOf": "blindness-cultural-center-organizes-technical-lecture-for-visually-impaired-indi-aeaa3c4c",
+    "publishedAt": "2026-12-21T15:25:45.000Z",
+    "fetchedAt": "2026-12-21T19:57:02.920Z",
+    "body": "卡達視障文化中心專門針對視覺障礙人士舉辦了一場技術講座，重點關注輔助技術與數位無障礙性，賦能參與者。\n\n原文來源： [news.google.com](https://al-sharq.com/article/21/12/2026/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9)"
+  },
+  {
+    "title": "法國勞動部發布新指南，協助殘疾考生修訂專業證書考試",
+    "slug": "french-ministry-of-labor-issues-new-guide-for-adapting-professional-certificates-zh-9a7b526c",
+    "lang": "zh-TW",
+    "summary": "法國勞動部於12月初發布指南，以改善殘疾考生在參加專業證書考試時的相關便利措施。這些證書認證特定技能，並促進就業機會。",
+    "category": "laws-rights",
+    "tags": [
+      "france",
+      "employment",
+      "accommodations",
+      "professional-certificates",
+      "ministry-of-labor"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-titres-professionnels-vers-de-meilleurs-amenagements-40150.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-titres-professionnels-vers-de-meilleurs-amenagements-40150.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-9a7b526c",
+    "status": "published",
+    "translationOf": "french-ministry-of-labor-issues-new-guide-for-adapting-professional-certificates-9a7b526c",
+    "publishedAt": "2026-12-21T10:30:22.000Z",
+    "fetchedAt": "2026-12-21T19:57:02.956Z",
+    "body": "法國勞動部於12月初發布指南，以改善殘疾考生在參加專業證書考試時的相關便利措施。這些證書認證特定技能，並促進就業機會。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-titres-professionnels-vers-de-meilleurs-amenagements-40150.php)"
+  },
+  {
+    "title": "法國延長殘障福利與失業金兼領政策",
+    "slug": "france-extends-allowance-for-disabled-workers-and-job-seekers-zh-da90eb88",
+    "lang": "zh-TW",
+    "summary": "法國將允許殘障人士同時領取殘障津貼（AAH）和失業福利（ASS）的政策延長一年，約有8,000人受益，其中多為長期求職者。",
+    "category": "laws-rights",
+    "tags": [
+      "social-security",
+      "disability-benefits",
+      "france"
+    ],
+    "sourceName": "la-croix.com",
+    "sourceUrl": "https://www.la-croix.com/economie/allocations-handicap-le-cumul-entre-aah-et-ass-prolonge-pour-une-annee-supplementaire-20261221",
+    "relatedSources": [
+      {
+        "name": "la-croix.com",
+        "url": "https://www.la-croix.com/economie/allocations-handicap-le-cumul-entre-aah-et-ass-prolonge-pour-une-annee-supplementaire-20261221"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.la-croix.com/feeds/rss/Dossiers-Dynamiques/Handicap.xml",
+    "ingestProvider": "la-croix.com",
+    "originalLang": "fr",
+    "clusterId": "cluster-da90eb88",
+    "status": "published",
+    "translationOf": "france-extends-allowance-for-disabled-workers-and-job-seekers-da90eb88",
+    "publishedAt": "2026-12-21T11:36:24.000Z",
+    "fetchedAt": "2026-12-21T19:57:06.022Z",
+    "body": "法國將允許殘障人士同時領取殘障津貼（AAH）和失業福利（ASS）的政策延長一年，約有8,000人受益，其中多為長期求職者。\n\n原文來源： [la-croix.com](https://www.la-croix.com/economie/allocations-handicap-le-cumul-entre-aah-et-ass-prolonge-pour-une-annee-supplementaire-20261221)"
+  },
+  {
+    "title": "僅三成中小企業準備好遵循新《客戶服務法》",
+    "slug": "only-30-of-smes-ready-for-new-customer-service-law-zh-8fdf2ac7",
+    "lang": "zh-TW",
+    "summary": "一項調查發現，僅有29.7%的西班牙中小企業對遵循新《客戶服務法》準備就緒，該法要求提供人工服務並加快投訴處理。該法律明確旨在防止數位化為殘障人士製造新的障礙。",
+    "category": "laws-rights",
+    "tags": [
+      "customer-service",
+      "spain",
+      "digital-accessibility",
+      "regulation"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/solo-tres-de-cada-diez-pymes-estan-preparadas-para-cumplir-los-principales-requisitos-de-la",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/solo-tres-de-cada-diez-pymes-estan-preparadas-para-cumplir-los-principales-requisitos-de-la"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-8fdf2ac7",
+    "status": "published",
+    "translationOf": "only-30-of-smes-ready-for-new-customer-service-law-8fdf2ac7",
+    "publishedAt": "2026-12-21T15:13:20.000Z",
+    "fetchedAt": "2026-12-21T19:57:06.059Z",
+    "body": "一項調查發現，僅有29.7%的西班牙中小企業對遵循新《客戶服務法》準備就緒，該法要求提供人工服務並加快投訴處理。該法律明確旨在防止數位化為殘障人士製造新的障礙。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/solo-tres-de-cada-diez-pymes-estan-preparadas-para-cumplir-los-principales-requisitos-de-la)"
+  },
+  {
+    "title": "埃及官員為青年及身心障礙者提供就業機會",
+    "slug": "egyptian-officials-provide-jobs-for-youth-and-persons-with-disabilities-zh-34ad80c3",
+    "lang": "zh-TW",
+    "summary": "埃及勞動部長和費尤姆省長為當地青年提供40份工作合約，其中10份專供身心障礙者，旨在促進他們融入職場。",
+    "category": "case-studies",
+    "tags": [
+      "employment",
+      "egypt",
+      "inclusion",
+      "workforce-integration"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/71112",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/71112"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-34ad80c3",
+    "status": "published",
+    "translationOf": "egyptian-officials-provide-jobs-for-youth-and-persons-with-disabilities-34ad80c3",
+    "publishedAt": "2026-12-21T14:12:58.000Z",
+    "fetchedAt": "2026-12-21T19:57:06.094Z",
+    "body": "埃及勞動部長和費尤姆省長為當地青年提供40份工作合約，其中10份專供身心障礙者，旨在促進他們融入職場。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/71112)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-b5e3fbbb-zh-b5e3fbbb",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%85%d9%86-%d9%86%d9%88%d8%b9%d9%87-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d9%81%d9%8a",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%85%d9%86-%d9%86%d9%88%d8%b9%d9%87-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d9%81%d9%8a"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-b5e3fbbb",
+    "status": "draft",
+    "translationOf": "story-b5e3fbbb-b5e3fbbb",
+    "publishedAt": "2026-12-21T15:22:54.000Z",
+    "fetchedAt": "2026-12-21T19:57:11.680Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%85%d9%86-%d9%86%d9%88%d8%b9%d9%87-%d8%a8%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d9%81%d9%8a)"
+  },
+  {
+    "title": "「هدف」協會賦能摩洛哥智力障礙人士",
+    "slug": "association-hedaf-empowers-people-with-intellectual-disabilities-in-morocco-zh-ad7d33e7",
+    "lang": "zh-TW",
+    "summary": "摩洛哥「هدف」協會致力於賦能智力障礙人士，提供支持與機會，提升其獨立生活能力及社會參與度。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "intellectual-disability",
+      "empowerment",
+      "morocco",
+      "association"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://shams.tv/news/variety/37340",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://shams.tv/news/variety/37340"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-ad7d33e7",
+    "status": "published",
+    "translationOf": "association-hedaf-empowers-people-with-intellectual-disabilities-in-morocco-ad7d33e7",
+    "publishedAt": "2026-12-21T15:22:02.000Z",
+    "fetchedAt": "2026-12-21T19:57:11.731Z",
+    "body": "摩洛哥「هدف」協會致力於賦能智力障礙人士，提供支持與機會，提升其獨立生活能力及社會參與度。\n\n原文來源： [news.google.com](https://shams.tv/news/variety/37340)"
+  },
+  {
+    "title": "蘇麥拉·法西爾在「希望」倡議中獲創作者 disability 獎項",
+    "slug": "sumayra-al-faisal-wins-award-in-amal-initiative-for-creative-persons-with-disabi-zh-7116ffed",
+    "lang": "zh-TW",
+    "summary": "蘇麥拉·法西爾在「希望」（Amal）倡議中，從殘障創意人士中獲選為贏家，表彰藝術成就並促進融合。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "creative-arts",
+      "disability",
+      "initiative",
+      "award"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://al-hadath.com/local-news/103641/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%E2%80%A6%D8%AA%D8%AA%D9%88%D9%91%D8%AC-%D8%A7%D9%84%D9%85%D8%A8%D8%AF%D8%B9%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A3%D9%85%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://al-hadath.com/local-news/103641/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%E2%80%A6%D8%AA%D8%AA%D9%88%D9%91%D8%AC-%D8%A7%D9%84%D9%85%D8%A8%D8%AF%D8%B9%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A3%D9%85%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-7116ffed",
+    "status": "published",
+    "translationOf": "sumayra-al-faisal-wins-award-in-amal-initiative-for-creative-persons-with-disabi-7116ffed",
+    "publishedAt": "2026-12-21T19:49:44.000Z",
+    "fetchedAt": "2026-12-21T19:57:11.771Z",
+    "body": "蘇麥拉·法西爾在「希望」（Amal）倡議中，從殘障創意人士中獲選為贏家，表彰藝術成就並促進融合。\n\n原文來源： [news.google.com](https://al-hadath.com/local-news/103641/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%E2%80%A6%D8%AA%D8%AA%D9%88%D9%91%D8%AC-%D8%A7%D9%84%D9%85%D8%A8%D8%AF%D8%B9%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A3%D9%85%D9%84-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "阿聯酋衛生部推出提升身心障礙者健康的國家政策",
+    "slug": "uae-ministry-of-health-launches-national-policy-to-enhance-health-of-persons-wit-zh-13986333",
+    "lang": "zh-TW",
+    "summary": "阿聯酋衛生部推出了一項旨在改善身心障礙者健康和福祉的國家政策，標誌著其對包容性醫療服務的承諾。",
+    "category": "laws-rights",
+    "tags": [
+      "healthcare",
+      "policy",
+      "UAE",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alwahdanews.ae/articles/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%B5%D8%AD%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alwahdanews.ae/articles/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%B5%D8%AD%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-13986333",
+    "status": "published",
+    "translationOf": "uae-ministry-of-health-launches-national-policy-to-enhance-health-of-persons-wit-13986333",
+    "publishedAt": "2026-12-16T12:29:00.000Z",
+    "fetchedAt": "2026-12-21T19:57:13.316Z",
+    "body": "阿聯酋衛生部推出了一項旨在改善身心障礙者健康和福祉的國家政策，標誌著其對包容性醫療服務的承諾。\n\n原文來源： [news.google.com](https://alwahdanews.ae/articles/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%B5%D8%AD%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85)"
+  },
+  {
+    "title": "身障者服裝之包容時尚現況",
+    "slug": "the-state-of-inclusive-fashion-for-people-with-clothing-constraints-zh-4226b4e3",
+    "lang": "zh-TW",
+    "summary": "探討關於發展適合各類身形衣物之重要性的言辭，與實際上對穿著受限之身障者而言供應仍然稀缺之間的落差。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "inclusive-fashion",
+      "adaptive-clothing",
+      "disability-fashion"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-handicap-ou-en-est-la-mode-inclusive-40145.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-handicap-ou-en-est-la-mode-inclusive-40145.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-4226b4e3",
+    "status": "published",
+    "translationOf": "the-state-of-inclusive-fashion-for-people-with-clothing-constraints-4226b4e3",
+    "publishedAt": "2026-12-21T07:00:34.000Z",
+    "fetchedAt": "2026-12-21T19:57:16.254Z",
+    "body": "探討關於發展適合各類身形衣物之重要性的言辭，與實際上對穿著受限之身障者而言供應仍然稀缺之間的落差。\n\n原文來源： [handicap.fr](https://informations.handicap.fr/a-handicap-ou-en-est-la-mode-inclusive-40145.php)"
+  },
+  {
+    "title": "調整吞咽困難飲食而不犧牲風味與食慾",
+    "slug": "adapting-meals-for-dysphagia-without-sacrificing-taste-or-pleasure-zh-ee5fa239",
+    "lang": "zh-TW",
+    "summary": "介紹針對有吞咽困難（dysphagia）者調整食物質地的策略，如質地料理與食物擬真模具，強調維持營養安全、社會參與及進食樂趣。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "dysphagia",
+      "food-accessibility",
+      "textured-cooking",
+      "inclusive-living"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/disfagia-como-adaptar-la-alimentacion-sin-renunciar-al-sabor-ni-al-placer-de-comer",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/disfagia-como-adaptar-la-alimentacion-sin-renunciar-al-sabor-ni-al-placer-de-comer"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-ee5fa239",
+    "status": "published",
+    "translationOf": "adapting-meals-for-dysphagia-without-sacrificing-taste-or-pleasure-ee5fa239",
+    "publishedAt": "2026-12-21T10:03:53.000Z",
+    "fetchedAt": "2026-12-21T19:57:16.290Z",
+    "body": "介紹針對有吞咽困難（dysphagia）者調整食物質地的策略，如質地料理與食物擬真模具，強調維持營養安全、社會參與及進食樂趣。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/disfagia-como-adaptar-la-alimentacion-sin-renunciar-al-sabor-ni-al-placer-de-comer)"
+  },
+  {
+    "title": "貝尼蘇埃夫大學導入輔具科技，讓身障學生獨立完成考試",
+    "slug": "beni-suef-university-deploys-assistive-technologies-for-independent-exam-taking--zh-ead5438e",
+    "lang": "zh-TW",
+    "summary": "埃及貝尼蘇埃夫大學於學業考試期間啟用一系列輔助技術解決方案，打造無障礙環境，確保機會平等，讓身障學生得以獨立完成測驗。",
+    "category": "digital-a11y",
+    "tags": [
+      "assistive-technology",
+      "exam-accessibility",
+      "inclusive-education"
+    ],
+    "sourceName": "asdmag.org",
+    "sourceUrl": "https://asdmag.org/archives/71106",
+    "relatedSources": [
+      {
+        "name": "asdmag.org",
+        "url": "https://asdmag.org/archives/71106"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://asdmag.org/feed",
+    "ingestProvider": "asdmag.org",
+    "originalLang": "ar",
+    "clusterId": "cluster-ead5438e",
+    "status": "published",
+    "translationOf": "beni-suef-university-deploys-assistive-technologies-for-independent-exam-taking--ead5438e",
+    "publishedAt": "2026-12-21T14:07:45.000Z",
+    "fetchedAt": "2026-12-21T19:57:16.326Z",
+    "body": "埃及貝尼蘇埃夫大學於學業考試期間啟用一系列輔助技術解決方案，打造無障礙環境，確保機會平等，讓身障學生得以獨立完成測驗。\n\n原文來源： [asdmag.org](https://asdmag.org/archives/71106)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "story-acb1f546-zh-acb1f546",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d9%85%d9%8a%d9%84-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%aa%d8%b9%d9%85%d9%8a%d8%b1-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d9%85%d9%8a%d9%84-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%aa%d8%b9%d9%85%d9%8a%d8%b1-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-acb1f546",
+    "status": "draft",
+    "translationOf": "story-acb1f546-acb1f546",
+    "publishedAt": "2026-12-21T15:19:50.000Z",
+    "fetchedAt": "2026-12-21T19:57:18.512Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d9%85%d9%8a%d9%84-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%aa%d8%b9%d9%85%d9%8a%d8%b1-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81)"
+  },
+  {
+    "title": "社會固結部啟動 2026-2030 殘障人士賦權國家戰略",
+    "slug": "ministry-of-social-solidarity-launches-national-strategy-for-empowering-persons--zh-691e940b",
+    "lang": "zh-TW",
+    "summary": "埃及社會固結部與殘障人士代表合作，正式啟動了「2026-2030 年殘障人士賦權國家戰略」。該計劃為加強權益、包容性與支持體系制定了全面的路线图。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "egypt",
+      "national-strategy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.moss.gov.eg/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-2026-2030",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.moss.gov.eg/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-2026-2030"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-691e940b",
+    "status": "published",
+    "translationOf": "ministry-of-social-solidarity-launches-national-strategy-for-empowering-persons--691e940b",
+    "publishedAt": "2026-12-21T12:41:21.000Z",
+    "fetchedAt": "2026-12-21T19:57:18.560Z",
+    "body": "埃及社會固結部與殘障人士代表合作，正式啟動了「2026-2030 年殘障人士賦權國家戰略」。該計劃為加強權益、包容性與支持體系制定了全面的路线图。\n\n原文來源： [news.google.com](https://www.moss.gov.eg/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-2026-2030)"
+  },
+  {
+    "title": "政府門戶發布埃及《殘障人士國家戰略》",
+    "slug": "government-portal-publishes-egypts-national-strategy-for-persons-with-disabiliti-zh-51f00a68",
+    "lang": "zh-TW",
+    "summary": "埃及公共資訊總局已在其官方政府門戶網站上發布了《殘障人士國家戰略》的詳細內容。此舉旨在提高公眾認知度，並確保政府關於殘障包容與無障礙承諾的透明度。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "public-information",
+      "egypt"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-51f00a68",
+    "status": "published",
+    "translationOf": "government-portal-publishes-egypts-national-strategy-for-persons-with-disabiliti-51f00a68",
+    "publishedAt": "2026-12-21T09:54:42.000Z",
+    "fetchedAt": "2026-12-21T19:57:18.597Z",
+    "body": "埃及公共資訊總局已在其官方政府門戶網站上發布了《殘障人士國家戰略》的詳細內容。此舉旨在提高公眾認知度，並確保政府關於殘障包容與無障礙承諾的透明度。\n\n原文來源： [news.google.com](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "皮科斯德欧羅巴營區加入國際隱性殘障人士支持計劃",
+    "slug": "camping-picos-de-europa-joins-international-program-for-people-with-hidden-disab-zh-bdbf6a6f",
+    "lang": "zh-TW",
+    "summary": "西班牙皮科斯德歐羅巴營區成為該國首家加入「隱性殘障向日葵」計劃的營區。該營區正培訓員工識別向日葵護腕，並向患有隱性殘障的遊客提供適應性支持，從而提升旅遊業的無障礙程度與包容性。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "hidden disabilities",
+      "tourism",
+      "accessibility",
+      "training"
+    ],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/el-camping-picos-de-europa-se-suma-al-programa-internacional-para-personas-con",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/el-camping-picos-de-europa-se-suma-al-programa-internacional-para-personas-con"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-bdbf6a6f",
+    "status": "published",
+    "translationOf": "camping-picos-de-europa-joins-international-program-for-people-with-hidden-disab-bdbf6a6f",
+    "publishedAt": "2026-12-21T09:52:14.000Z",
+    "fetchedAt": "2026-12-21T19:57:24.294Z",
+    "body": "西班牙皮科斯德歐羅巴營區成為該國首家加入「隱性殘障向日葵」計劃的營區。該營區正培訓員工識別向日葵護腕，並向患有隱性殘障的遊客提供適應性支持，從而提升旅遊業的無障礙程度與包容性。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/el-camping-picos-de-europa-se-suma-al-programa-internacional-para-personas-con)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "14-50-zh-528b6e05",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-528b6e05",
+    "status": "draft",
+    "translationOf": "14-50-528b6e05",
+    "publishedAt": "2026-12-21T11:46:40.000Z",
+    "fetchedAt": "2026-12-21T19:57:26.392Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d9%88%d9%82%d8%b9-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%85%d8%b9-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3)"
+  },
+  {
+    "title": "伊曼·卡里姆：賦能障礙人士是基本權利，也是埃及繁榮的關鍵支柱",
+    "slug": "iman-kareem-empowerment-of-persons-with-disabilities-is-a-fundamental-right-and--zh-69298f64",
+    "lang": "zh-TW",
+    "summary": "伊曼·卡里姆（埃及殘障事務知名人士）指出，賦能障礙人士是一項固有權利，也是埃及國家發展與進步的關鍵基礎。",
+    "category": "laws-rights",
+    "tags": [
+      "disability rights",
+      "empowerment",
+      "Egypt",
+      "policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.rosaelyoussef.com/1465945",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.rosaelyoussef.com/1465945"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-69298f64",
+    "status": "published",
+    "translationOf": "iman-kareem-empowerment-of-persons-with-disabilities-is-a-fundamental-right-and--69298f64",
+    "publishedAt": "2026-12-21T16:35:35.000Z",
+    "fetchedAt": "2026-12-21T19:57:26.436Z",
+    "body": "伊曼·卡里姆（埃及殘障事務知名人士）指出，賦能障礙人士是一項固有權利，也是埃及國家發展與進步的關鍵基礎。\n\n原文來源： [news.google.com](https://www.rosaelyoussef.com/1465945)"
+  },
+  {
+    "title": "土耳其尚勒烏爾法一對障礙人士夫婦的山羊遭竊",
+    "slug": "thieves-steal-goats-from-couple-with-disabilities-in-sanlurfa-zh-e2da55a1",
+    "lang": "zh-TW",
+    "summary": "土耳其尚勒烏爾法一對居住中的障礙人士夫婦，在山羊被竊，此前其雞也曾遭竊，突顯障礙人士面臨的安全隱患與弱勢地位。",
+    "category": "case-studies",
+    "tags": [
+      "crime",
+      "disability",
+      "Turkey",
+      "safety",
+      "vulnerability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://newturkpost.com/news/216360-baad-aldgag-lsos-yston-aal-maaaz-zogyn-mn-thoy-alaaaak-fy-shanly-aorfa-kgy4gp",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://newturkpost.com/news/216360-baad-aldgag-lsos-yston-aal-maaaz-zogyn-mn-thoy-alaaaak-fy-shanly-aorfa-kgy4gp"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e2da55a1",
+    "status": "published",
+    "translationOf": "thieves-steal-goats-from-couple-with-disabilities-in-sanlurfa-e2da55a1",
+    "publishedAt": "2026-12-21T14:55:58.000Z",
+    "fetchedAt": "2026-12-21T19:57:26.471Z",
+    "body": "土耳其尚勒烏爾法一對居住中的障礙人士夫婦，在山羊被竊，此前其雞也曾遭竊，突顯障礙人士面臨的安全隱患與弱勢地位。\n\n原文來源： [news.google.com](https://newturkpost.com/news/216360-baad-aldgag-lsos-yston-aal-maaaz-zogyn-mn-thoy-alaaaak-fy-shanly-aorfa-kgy4gp)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "accolade-y-fundacion-despierta-sonrisas-se-unen-para-apoyar-a-la-infancia-vulner-zh-2da066ae",
+    "lang": "zh-TW",
+    "summary": "此新聞的中文摘要尚待翻譯。",
+    "category": "general",
+    "tags": [],
+    "sourceName": "discapnet.es",
+    "sourceUrl": "https://www.discapnet.es/noticia/accolade-y-fundacion-despierta-sonrisas-se-unen-para-apoyar-la-infancia-vulnerable-en-el",
+    "relatedSources": [
+      {
+        "name": "discapnet.es",
+        "url": "https://www.discapnet.es/noticia/accolade-y-fundacion-despierta-sonrisas-se-unen-para-apoyar-la-infancia-vulnerable-en-el"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.discapnet.es/rss/noticias-eventos.xml",
+    "ingestProvider": "discapnet.es",
+    "originalLang": "es",
+    "clusterId": "cluster-2da066ae",
+    "status": "draft",
+    "translationOf": "accolade-y-fundacion-despierta-sonrisas-se-unen-para-apoyar-a-la-infancia-vulner-2da066ae",
+    "publishedAt": "2026-12-21T09:36:28.000Z",
+    "fetchedAt": "2026-12-21T19:57:28.213Z",
+    "body": "此新聞的中文摘要尚待翻譯。\n\n原文來源： [discapnet.es](https://www.discapnet.es/noticia/accolade-y-fundacion-despierta-sonrisas-se-unen-para-apoyar-la-infancia-vulnerable-en-el)"
+  },
+  {
+    "title": "地方倡議向班宜索威省殘疾人提供18件輔助器具",
+    "slug": "local-initiative-provides-18-assistive-devices-to-people-with-disabilities-in-be-zh-552bebf1",
+    "lang": "zh-TW",
+    "summary": "班宜索威省長強調賦能殘疾人並確保其社會融合的重要性。當地「您的慈善之門」倡議向該地區殘疾人提供了18件輔助器具，恰逢世界殘障日活動啟動。該倡議強調公共部門與民間社會組織的合作，以支持殘疾人的權利及社會融入。",
+    "category": "assistive-tech",
+    "tags": [
+      "assistive devices",
+      "World Disability Day",
+      "Beni Suef",
+      "social inclusion"
+    ],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83-%d9%84%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%af%d8%b9%d9%85-%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d8%a8%d9%86%d9%8a-%d8%b3",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83-%d9%84%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%af%d8%b9%d9%85-%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d8%a8%d9%86%d9%8a-%d8%b3"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-552bebf1",
+    "status": "published",
+    "translationOf": "local-initiative-provides-18-assistive-devices-to-people-with-disabilities-in-be-552bebf1",
+    "publishedAt": "2026-12-20T23:39:36.000Z",
+    "fetchedAt": "2026-12-21T19:57:28.248Z",
+    "body": "班宜索威省長強調賦能殘疾人並確保其社會融合的重要性。當地「您的慈善之門」倡議向該地區殘疾人提供了18件輔助器具，恰逢世界殘障日活動啟動。該倡議強調公共部門與民間社會組織的合作，以支持殘疾人的權利及社會融入。\n\n原文來源： [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%a8%d9%88%d8%a7%d8%a8%d8%aa%d9%83-%d9%84%d9%84%d8%ae%d9%8a%d8%b1-%d8%aa%d8%af%d8%b9%d9%85-%d8%b0%d9%88%d9%8a-%d8%a7%d9%84%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a8%d8%a8%d9%86%d9%8a-%d8%b3)"
+  },
+  {
+    "title": "埃及国家残疾人赋权战略聚焦将权利转化为现实",
+    "slug": "egypts-national-strategy-for-disability-empowerment-focuses-on-realizing-rights-zh-f3a85a49",
+    "lang": "zh-TW",
+    "summary": "埃及国家残疾人委员会主席艾曼·卡里姆表示，国家残疾人赋权战略旨在将法律权利转化为残疾人士的实际权益。",
+    "category": "laws-rights",
+    "tags": [
+      "Egypt",
+      "National Strategy",
+      "Rights",
+      "Disability Empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A5%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D9%84%D9%85%D9%88%D8%B3",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A5%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D9%84%D9%85%D9%88%D8%B3"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f3a85a49",
+    "status": "published",
+    "translationOf": "egypts-national-strategy-for-disability-empowerment-focuses-on-realizing-rights-f3a85a49",
+    "publishedAt": "2026-12-20T09:55:53.000Z",
+    "fetchedAt": "2026-12-21T19:57:29.917Z",
+    "body": "埃及国家残疾人委员会主席艾曼·卡里姆表示，国家残疾人赋权战略旨在将法律权利转化为残疾人士的实际权益。\n\n原文來源： [news.google.com](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A5%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D9%84%D9%85%D9%88%D8%B3)"
+  },
+  {
+    "title": "澳大利亚阿姆斯特朗克里克在残疾人住房空置率方面居全国首位",
+    "slug": "armstrong-creek-leads-australia-in-disability-housing-vacancies-zh-0c687e29",
+    "lang": "zh-TW",
+    "summary": "澳大利亚的阿姆斯特朗克里克郊区在全国范围内拥有最高的残疾人住房空置率。",
+    "category": "physical-design",
+    "tags": [
+      "Australia",
+      "Disability Housing",
+      "Vacancy Rates",
+      "Armstrong Creek"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://ozarab.media/%D8%A3%D8%B1%D9%85%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%BA-%D9%83%D8%B1%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B4%D9%88%D8%A7%D8%BA",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://ozarab.media/%D8%A3%D8%B1%D9%85%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%BA-%D9%83%D8%B1%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B4%D9%88%D8%A7%D8%BA"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0c687e29",
+    "status": "published",
+    "translationOf": "armstrong-creek-leads-australia-in-disability-housing-vacancies-0c687e29",
+    "publishedAt": "2026-12-20T22:01:07.000Z",
+    "fetchedAt": "2026-12-21T19:57:29.962Z",
+    "body": "澳大利亚的阿姆斯特朗克里克郊区在全国范围内拥有最高的残疾人住房空置率。\n\n原文來源： [news.google.com](https://ozarab.media/%D8%A3%D8%B1%D9%85%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%BA-%D9%83%D8%B1%D9%8A%D9%83-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B4%D9%88%D8%A7%D8%BA)"
+  },
+  {
+    "title": "UMY 鼓勵包容性中小企業拓展市場",
+    "slug": "umy-encourages-inclusive-smes-to-expand-market-access-zh-59bb2b9f",
+    "lang": "zh-TW",
+    "summary": "UMY 協助雇用身心障礙人士的小型和中型企業，支持其擴大市場覆蓋範圍。",
+    "category": "laws-rights",
+    "tags": [
+      "inclusion",
+      "employment",
+      "umy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.umy.ac.id/ar/umkm-penyandang-disabilitas",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.umy.ac.id/ar/umkm-penyandang-disabilitas"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-59bb2b9f",
+    "status": "published",
+    "translationOf": "umy-encourages-inclusive-smes-to-expand-market-access-59bb2b9f",
+    "publishedAt": "2026-12-19T15:51:00.000Z",
+    "fetchedAt": "2026-12-21T19:57:35.554Z",
+    "body": "UMY 協助雇用身心障礙人士的小型和中型企業，支持其擴大市場覆蓋範圍。\n\n原文來源： [news.google.com](https://www.umy.ac.id/ar/umkm-penyandang-disabilitas)"
+  },
+  {
+    "title": "約旦科威特銀行獲表彰推動障礙人士權益",
+    "slug": "jordanian-kuwaiti-bank-honored-for-advocacy-in-disability-rights-zh-58468dc3",
+    "lang": "zh-TW",
+    "summary": "約旦科威特銀行因其推動身心障礙者權益及支持國家目標的貢獻而獲獎。",
+    "category": "laws-rights",
+    "tags": [
+      "rights",
+      "advocacy",
+      "banking"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alsaa.net/article/660470/%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%AA%D9%82%D8%AF%D9%8A%D8%B1%D8%A7-%D9%84%D8%AC%D9%87%D9%88%D8%AF%D9%87-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alsaa.net/article/660470/%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%AA%D9%82%D8%AF%D9%8A%D8%B1%D8%A7-%D9%84%D8%AC%D9%87%D9%88%D8%AF%D9%87-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-58468dc3",
+    "status": "published",
+    "translationOf": "jordanian-kuwaiti-bank-honored-for-advocacy-in-disability-rights-58468dc3",
+    "publishedAt": "2026-12-21T08:45:58.000Z",
+    "fetchedAt": "2026-12-21T19:57:35.600Z",
+    "body": "約旦科威特銀行因其推動身心障礙者權益及支持國家目標的貢獻而獲獎。\n\n原文來源： [news.google.com](https://alsaa.net/article/660470/%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%AA%D9%82%D8%AF%D9%8A%D8%B1%D8%A7-%D9%84%D8%AC%D9%87%D9%88%D8%AF%D9%87-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9)"
+  },
+  {
+    "title": "埃及發布首份《殘疾人賦權國家戰略（2026-2030）》",
+    "slug": "egypt-launches-first-national-strategy-for-the-empowerment-of-persons-with-disab-zh-43fd20d3",
+    "lang": "zh-TW",
+    "summary": "埃及國家殘疾人委員會宣布實施首份國家戰略，旨在於2026至2030年間加強對殘疾人士的支持體系與包容性政策，推動其實現賦權。",
+    "category": "laws-rights",
+    "tags": [
+      "egypt",
+      "national-strategy",
+      "disability-rights",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wataninet.com/2026/12/%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D8%A3%D9%88%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wataninet.com/2026/12/%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D8%A3%D9%88%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-43fd20d3",
+    "status": "published",
+    "translationOf": "egypt-launches-first-national-strategy-for-the-empowerment-of-persons-with-disab-43fd20d3",
+    "publishedAt": "2026-12-21T18:56:11.000Z",
+    "fetchedAt": "2026-12-21T19:57:38.084Z",
+    "body": "埃及國家殘疾人委員會宣布實施首份國家戰略，旨在於2026至2030年間加強對殘疾人士的支持體系與包容性政策，推動其實現賦權。\n\n原文來源： [news.google.com](https://www.wataninet.com/2026/12/%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D8%A3%D9%88%D9%84-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A)"
+  },
+  {
+    "title": "「薩瑪斯18」行動：德拉地區為5名殘障兒童實施手術",
+    "slug": "five-surgical-operations-for-children-with-disabilities-in-daraa-as-part-of-sama-zh-09bfb28a",
+    "lang": "zh-TW",
+    "summary": "作為「薩瑪斯18」公益行動的一部分，在敘利亞德拉地區，5名患有殘障的兒童接受了手術治療。此舉體現了旨在改善肢體殘障人士健康狀況與生活質量的醫療公益舉措。",
+    "category": "case-studies",
+    "tags": [
+      "syria",
+      "medical-campaign",
+      "surgery",
+      "children-with-disabilities"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://sana.sy/governorates/daraa/2671452",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://sana.sy/governorates/daraa/2671452"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-09bfb28a",
+    "status": "published",
+    "translationOf": "five-surgical-operations-for-children-with-disabilities-in-daraa-as-part-of-sama-09bfb28a",
+    "publishedAt": "2026-12-21T16:52:45.000Z",
+    "fetchedAt": "2026-12-21T19:57:38.124Z",
+    "body": "作為「薩瑪斯18」公益行動的一部分，在敘利亞德拉地區，5名患有殘障的兒童接受了手術治療。此舉體現了旨在改善肢體殘障人士健康狀況與生活質量的醫療公益舉措。\n\n原文來源： [news.google.com](https://sana.sy/governorates/daraa/2671452)"
+  },
+  {
+    "title": "「伊曼·卡里姆」：賦能身心障礙者不是恩惠或特權，而是根本權利與埃及振興與進步的核心支柱 – 《瓦塔尼》",
+    "slug": "iman-karim-empowering-persons-with-disabilities-is-not-a-grant-or-a-preference-b-zh-8297f41a",
+    "lang": "zh-TW",
+    "summary": "文章引用伊曼·卡里姆的說法，強調賦能身心障礙者應被視為基本權利，是埃及國家發展的關鍵，呼籲制定包容性政策與社會支持。",
+    "category": "laws-rights",
+    "tags": [
+      "disability-rights",
+      "empowerment",
+      "Egypt",
+      "policy",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wataninet.com/2026/12/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wataninet.com/2026/12/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-8297f41a",
+    "status": "published",
+    "translationOf": "iman-karim-empowering-persons-with-disabilities-is-not-a-grant-or-a-preference-b-8297f41a",
+    "publishedAt": "2026-12-21T18:58:42.000Z",
+    "fetchedAt": "2026-12-21T19:57:46.540Z",
+    "body": "文章引用伊曼·卡里姆的說法，強調賦能身心障礙者應被視為基本權利，是埃及國家發展的關鍵，呼籲制定包容性政策與社會支持。\n\n原文來源： [news.google.com](https://www.wataninet.com/2026/12/%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "艾曼·卡里姆博士：国家战略旨在赋权残障人士",
+    "slug": "dr-aiman-kareem-national-strategy-targets-empowerment-of-persons-with-disabiliti-zh-725ee2b6",
+    "lang": "zh-TW",
+    "summary": "残障人士全国委员会主席艾曼·卡里姆博士表示，国家战略旨在通过解决现有差距和挑战，赋权残障人士，以提升其社会和经济参与度。",
+    "category": "laws-rights",
+    "tags": [
+      "national-strategy",
+      "empowerment",
+      "council",
+      "policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.maspero.eg/tv/2026/12/21/1015914/%D8%AF.-%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.maspero.eg/tv/2026/12/21/1015914/%D8%AF.-%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-725ee2b6",
+    "status": "published",
+    "translationOf": "dr-aiman-kareem-national-strategy-targets-empowerment-of-persons-with-disabiliti-725ee2b6",
+    "publishedAt": "2026-12-21T08:06:00.000Z",
+    "fetchedAt": "2026-12-21T19:57:54.598Z",
+    "body": "残障人士全国委员会主席艾曼·卡里姆博士表示，国家战略旨在通过解决现有差距和挑战，赋权残障人士，以提升其社会和经济参与度。\n\n原文來源： [news.google.com](https://www.maspero.eg/tv/2026/12/21/1015914/%D8%AF.-%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "残障人士全国委员会：战略旨在消除差距并应对挑战",
+    "slug": "national-council-for-persons-with-disabilities-strategy-targets-gap-closure-and--zh-b09d5d22",
+    "lang": "zh-TW",
+    "summary": "埃及残障人士全国委员会负责人指出，国家赋权战略专门设计用于应对残障社群面临的具体差距和挑战。",
+    "category": "laws-rights",
+    "tags": [
+      "policy",
+      "strategy",
+      "gap-analysis",
+      "national-council"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=21122026&id=e345727e-2609-425a-a49c-d0dfe51a819c",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=21122026&id=e345727e-2609-425a-a49c-d0dfe51a819c"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-b09d5d22",
+    "status": "published",
+    "translationOf": "national-council-for-persons-with-disabilities-strategy-targets-gap-closure-and--b09d5d22",
+    "publishedAt": "2026-12-21T02:15:12.000Z",
+    "fetchedAt": "2026-12-21T19:57:54.644Z",
+    "body": "埃及残障人士全国委员会负责人指出，国家赋权战略专门设计用于应对残障社群面临的具体差距和挑战。\n\n原文來源： [news.google.com](https://www.shorouknews.com/mobile/news/view.aspx?cdate=21122026&id=e345727e-2609-425a-a49c-d0dfe51a819c)"
   }
 ]
