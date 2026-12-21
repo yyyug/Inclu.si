@@ -32199,5 +32199,105 @@
     "publishedAt": "2026-12-20T10:48:36.000Z",
     "fetchedAt": "2026-12-20T21:57:23.004Z",
     "body": "阿曼儿童残障协会庆祝国际残障人士日，关注阿曼残障人士的需求与权利。\n\n原文來源： [news.google.com](https://omannews.gov.om/topics/ar/115/show/478494)"
+  },
+  {
+    "title": "ADA Title II 合規的五大高風險文件類型",
+    "slug": "5-high-risk-document-types-for-ada-title-ii-compliance-zh-9cd12e20",
+    "lang": "zh-TW",
+    "summary": "文章列出五種文件類型（表單、通知、政策、付款等），說明在 ADA Title II 可及性稽核中應優先檢查，協助組織聚焦合規。",
+    "category": "digital-a11y",
+    "tags": [
+      "ADA",
+      "Title II",
+      "documents",
+      "compliance"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-9cd12e20",
+    "status": "published",
+    "translationOf": "5-high-risk-document-types-for-ada-title-ii-compliance-9cd12e20",
+    "publishedAt": "2026-12-21T15:00:19.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.847Z",
+    "body": "文章列出五種文件類型（表單、通知、政策、付款等），說明在 ADA Title II 可及性稽核中應優先檢查，協助組織聚焦合規。\n\n原文來源： [theaccessibilityguy.com](https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance)"
+  },
+  {
+    "title": "Be My Eyes 與 OpenAI 為盲人推出即時視訊 AI 服務",
+    "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-zh-76ecddfe",
+    "lang": "zh-TW",
+    "summary": "Be My Eyes 與 OpenAI 合作，推出即時視訊 AI 服務，協助盲人辨識環境，提升自主導航能力。",
+    "category": "assistive-tech",
+    "tags": [
+      "Be My Eyes",
+      "OpenAI",
+      "AI",
+      "blind",
+      "assistive technology"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-76ecddfe",
+    "status": "published",
+    "translationOf": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-76ecddfe",
+    "publishedAt": "2026-12-21T17:00:10.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.914Z",
+    "body": "Be My Eyes 與 OpenAI 合作，推出即時視訊 AI 服務，協助盲人辨識環境，提升自主導航能力。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users)"
+  },
+  {
+    "title": "NVDA 2026.3.3 版即將發布",
+    "slug": "in-process-21st-december-2026-zh-d6af3950",
+    "lang": "zh-TW",
+    "summary": "NVDA 公布即將推出的 2026.3.3 版，說明新功能與錯誤修正，對依賴螢幕閱讀器的使用者具有重要意義。",
+    "category": "assistive-tech",
+    "tags": [
+      "NVDA",
+      "screen reader",
+      "release",
+      "accessibility"
+    ],
+    "sourceName": "nvaccess.org",
+    "sourceUrl": "https://www.nvaccess.org/post/in-process-21st-december-2026",
+    "relatedSources": [
+      {
+        "name": "nvaccess.org",
+        "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://nvaccess.org/rss",
+    "ingestProvider": "nvaccess.org",
+    "clusterId": "cluster-d6af3950",
+    "status": "published",
+    "translationOf": "in-process-21st-december-2026-d6af3950",
+    "publishedAt": "2026-12-21T04:05:20.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.980Z",
+    "body": "NVDA 公布即將推出的 2026.3.3 版，說明新功能與錯誤修正，對依賴螢幕閱讀器的使用者具有重要意義。\n\n原文來源： [nvaccess.org](https://www.nvaccess.org/post/in-process-21st-december-2026)"
   }
 ]

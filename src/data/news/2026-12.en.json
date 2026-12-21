@@ -32199,5 +32199,105 @@
     "publishedAt": "2026-12-20T10:48:36.000Z",
     "fetchedAt": "2026-12-20T21:57:23.004Z",
     "body": "The Omani Children's Disability Association celebrated the International Day of Persons with Disabilities, focusing on the needs and rights of individuals with disabilities in Oman.\n\nRead more from the original source: [news.google.com](https://omannews.gov.om/topics/ar/115/show/478494)"
+  },
+  {
+    "title": "5 High-Risk Document Types for ADA Title II Compliance",
+    "slug": "5-high-risk-document-types-for-ada-title-ii-compliance-9cd12e20",
+    "lang": "en",
+    "summary": "The article lists five document types (forms, notices, policies, payments, etc.) that are prioritized for ADA Title II accessibility audits, advising organizations on compliance focus.",
+    "category": "digital-a11y",
+    "tags": [
+      "ADA",
+      "Title II",
+      "documents",
+      "compliance"
+    ],
+    "sourceName": "theaccessibilityguy.com",
+    "sourceUrl": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance",
+    "relatedSources": [
+      {
+        "name": "theaccessibilityguy.com",
+        "url": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://theaccessibilityguy.com/feed",
+    "ingestProvider": "theaccessibilityguy.com",
+    "clusterId": "cluster-9cd12e20",
+    "status": "published",
+    "translationOf": "5-high-risk-document-types-for-ada-title-ii-compliance-zh-9cd12e20",
+    "publishedAt": "2026-12-21T15:00:19.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.847Z",
+    "body": "The article lists five document types (forms, notices, policies, payments, etc.) that are prioritized for ADA Title II accessibility audits, advising organizations on compliance focus.\n\nRead more from the original source: [theaccessibilityguy.com](https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance)"
+  },
+  {
+    "title": "Be My Eyes and OpenAI Launch Real-Time Live Video AI for Blind Users",
+    "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-76ecddfe",
+    "lang": "en",
+    "summary": "Be My Eyes partners with OpenAI to offer a real‑time live video AI service that helps blind users identify surroundings, enhancing independent navigation.",
+    "category": "assistive-tech",
+    "tags": [
+      "Be My Eyes",
+      "OpenAI",
+      "AI",
+      "blind",
+      "assistive technology"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-76ecddfe",
+    "status": "published",
+    "translationOf": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-zh-76ecddfe",
+    "publishedAt": "2026-12-21T17:00:10.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.914Z",
+    "body": "Be My Eyes partners with OpenAI to offer a real‑time live video AI service that helps blind users identify surroundings, enhancing independent navigation.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users)"
+  },
+  {
+    "title": "In-Process 21st December 2026",
+    "slug": "in-process-21st-december-2026-d6af3950",
+    "lang": "en",
+    "summary": "NVDA announces the upcoming 2026.3.3 release, detailing new features and bug fixes for its free screen‑reading software, important for users relying on assistive technology.",
+    "category": "assistive-tech",
+    "tags": [
+      "NVDA",
+      "screen reader",
+      "release",
+      "accessibility"
+    ],
+    "sourceName": "nvaccess.org",
+    "sourceUrl": "https://www.nvaccess.org/post/in-process-21st-december-2026",
+    "relatedSources": [
+      {
+        "name": "nvaccess.org",
+        "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://nvaccess.org/rss",
+    "ingestProvider": "nvaccess.org",
+    "clusterId": "cluster-d6af3950",
+    "status": "published",
+    "translationOf": "in-process-21st-december-2026-zh-d6af3950",
+    "publishedAt": "2026-12-21T04:05:20.000Z",
+    "fetchedAt": "2026-12-21T17:59:24.980Z",
+    "body": "NVDA announces the upcoming 2026.3.3 release, detailing new features and bug fixes for its free screen‑reading software, important for users relying on assistive technology.\n\nRead more from the original source: [nvaccess.org](https://www.nvaccess.org/post/in-process-21st-december-2026)"
   }
 ]
