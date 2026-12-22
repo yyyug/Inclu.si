@@ -33735,5 +33735,447 @@
     "publishedAt": "2026-12-18T16:53:39.000Z",
     "fetchedAt": "2026-12-22T15:59:38.098Z",
     "body": "Be My Eyes 推出測試版，讓盲人與低視力使用者透過手機相機或 Meta 眼鏡，即時取得由 OpenAI GPT‑Live‑1.2 驅動的 AI 影片描述。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/be-my-eyes-opens-beta-for-live-ai-video-description-using-openais-gpt-live-1-2)"
+  },
+  {
+    "title": "Sicamous 市議會計畫在當地海灘設置無障礙坡道 - Castanet",
+    "slug": "sicamous-council-wants-to-introduce-accessibility-ramp-for-local-beaches-castane-zh-35f6a4cf",
+    "lang": "zh-TW",
+    "summary": "Sicamous 市議會正考慮建造坡道，讓行動不便者能夠使用海灘，提升公共休閒的無障礙性。",
+    "category": "physical-design",
+    "tags": [
+      "ramp",
+      "beach",
+      "mobility",
+      "infrastructure",
+      "inclusive recreation"
+    ],
+    "sourceName": "Castanet",
+    "sourceUrl": "https://www.castanet.net/news/Salmon-Arm/641689/Sicamous-council-wants-to-introduce-accessibility-ramp-for-local-beaches",
+    "relatedSources": [
+      {
+        "name": "Castanet",
+        "url": "https://www.castanet.net/news/Salmon-Arm/641689/Sicamous-council-wants-to-introduce-accessibility-ramp-for-local-beaches"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-35f6a4cf",
+    "status": "published",
+    "translationOf": "sicamous-council-wants-to-introduce-accessibility-ramp-for-local-beaches-castane-35f6a4cf",
+    "publishedAt": "2026-12-21T12:00:00.000Z",
+    "fetchedAt": "2026-12-22T15:53:51.517Z",
+    "body": "Sicamous 市議會正考慮建造坡道，讓行動不便者能夠使用海灘，提升公共休閒的無障礙性。\n\n原文來源： [Castanet](https://www.castanet.net/news/Salmon-Arm/641689/Sicamous-council-wants-to-introduce-accessibility-ramp-for-local-beaches)"
+  },
+  {
+    "title": "「真正的聖誕奇蹟」：當地非營利組織贈送無障礙車給 Kentwood 家庭 - WOODTV.com",
+    "slug": "truly-a-christmas-miracle-local-nonprofit-gifts-accessible-van-to-kentwood-famil-zh-19b670d9",
+    "lang": "zh-TW",
+    "summary": "一家本地非營利組織向 Kentwood 的一個家庭捐贈了可容納輪椅的車輛，讓有障礙的家庭成員能夠自行出行。",
+    "category": "assistive-tech",
+    "tags": [
+      "accessible van",
+      "nonprofit",
+      "transportation",
+      "mobility aid",
+      "family"
+    ],
+    "sourceName": "WOODTV.com",
+    "sourceUrl": "https://www.woodtv.com/news/kent-county/truly-a-christmas-miracle-local-nonprofit-gifts-accessible-van-to-kentwood-family",
+    "relatedSources": [
+      {
+        "name": "WOODTV.com",
+        "url": "https://www.woodtv.com/news/kent-county/truly-a-christmas-miracle-local-nonprofit-gifts-accessible-van-to-kentwood-family"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-19b670d9",
+    "status": "published",
+    "translationOf": "truly-a-christmas-miracle-local-nonprofit-gifts-accessible-van-to-kentwood-famil-19b670d9",
+    "publishedAt": "2026-12-21T21:10:45.000Z",
+    "fetchedAt": "2026-12-22T15:53:51.592Z",
+    "body": "一家本地非營利組織向 Kentwood 的一個家庭捐贈了可容納輪椅的車輛，讓有障礙的家庭成員能夠自行出行。\n\n原文來源： [WOODTV.com](https://www.woodtv.com/news/kent-county/truly-a-christmas-miracle-local-nonprofit-gifts-accessible-van-to-kentwood-family)"
+  },
+  {
+    "title": "零樣本模型錯過沙烏地街道圖像中的大多數無障礙障礙",
+    "slug": "zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images-bioen-zh-2c4837c6",
+    "lang": "zh-TW",
+    "summary": "研究人員評估了零樣本電腦視覺模型在沙烏地街道影像中的表現，發現它們未能偵測到大多數無障礙設施，如斜坡、觸覺鋪面與無障礙斜坡，凸顯現有 AI 在協助無障礙城市規劃上的局限。",
+    "category": "digital-a11y",
+    "tags": [
+      "AI",
+      "computer vision",
+      "accessibility barriers",
+      "Saudi Arabia",
+      "zero-shot models"
+    ],
+    "sourceName": "Bioengineer.org",
+    "sourceUrl": "https://bioengineer.org/zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images",
+    "relatedSources": [
+      {
+        "name": "Bioengineer.org",
+        "url": "https://bioengineer.org/zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-2c4837c6",
+    "status": "published",
+    "translationOf": "zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images-bioen-2c4837c6",
+    "publishedAt": "2026-12-22T08:06:33.000Z",
+    "fetchedAt": "2026-12-22T15:54:31.688Z",
+    "body": "研究人員評估了零樣本電腦視覺模型在沙烏地街道影像中的表現，發現它們未能偵測到大多數無障礙設施，如斜坡、觸覺鋪面與無障礙斜坡，凸顯現有 AI 在協助無障礙城市規劃上的局限。\n\n原文來源： [Bioengineer.org](https://bioengineer.org/zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images)"
+  },
+  {
+    "title": "伯明翰批准 KultureCity 全國無障礙公園新規劃",
+    "slug": "birmingham-approves-new-plans-for-kulturecity-national-accessibility-park-bham-n-zh-79f45cba",
+    "lang": "zh-TW",
+    "summary": "伯明翰市議會批准了 KultureCity 全國無障礙公園的規劃，該公園設有感官友善區、輪椅可通行的步道以及包容性遊樂設施，旨在展示通用設計的最佳實踐。",
+    "category": "physical-design",
+    "tags": [
+      "Birmingham",
+      "KultureCity",
+      "accessibility park",
+      "universal design",
+      "public space"
+    ],
+    "sourceName": "Bham Now",
+    "sourceUrl": "https://bhamnow.com/2026/12/21/birmingham-approves-new-plans-for-kulturecity-national-accessibility-park",
+    "relatedSources": [
+      {
+        "name": "Bham Now",
+        "url": "https://bhamnow.com/2026/12/21/birmingham-approves-new-plans-for-kulturecity-national-accessibility-park"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-79f45cba",
+    "status": "published",
+    "translationOf": "birmingham-approves-new-plans-for-kulturecity-national-accessibility-park-bham-n-79f45cba",
+    "publishedAt": "2026-12-21T17:36:50.000Z",
+    "fetchedAt": "2026-12-22T15:54:31.751Z",
+    "body": "伯明翰市議會批准了 KultureCity 全國無障礙公園的規劃，該公園設有感官友善區、輪椅可通行的步道以及包容性遊樂設施，旨在展示通用設計的最佳實踐。\n\n原文來源： [Bham Now](https://bhamnow.com/2026/12/21/birmingham-approves-new-plans-for-kulturecity-national-accessibility-park)"
+  },
+  {
+    "title": "STV 升級 Avondale 16 個巴士站的無障礙設施",
+    "slug": "stv-to-upgrade-accessibility-at-16-avondale-bus-stops-construction-owners-zh-b4571917",
+    "lang": "zh-TW",
+    "summary": "STV 獲委託提升 Avondale 16 個巴士站的無障礙設施，將安裝觸覺鋪面、視聽廣播及升高平台，提升視障或行動不便乘客的出行安全。",
+    "category": "physical-design",
+    "tags": [
+      "STV",
+      "Avondale",
+      "bus stops",
+      "accessibility upgrades",
+      "public transport"
+    ],
+    "sourceName": "Construction Owners",
+    "sourceUrl": "https://www.constructionowners.com/news/stv-selected-to-improve-accessibility-at-16-avondale-bus-stops",
+    "relatedSources": [
+      {
+        "name": "Construction Owners",
+        "url": "https://www.constructionowners.com/news/stv-selected-to-improve-accessibility-at-16-avondale-bus-stops"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-b4571917",
+    "status": "published",
+    "translationOf": "stv-to-upgrade-accessibility-at-16-avondale-bus-stops-construction-owners-b4571917",
+    "publishedAt": "2026-12-22T09:34:42.000Z",
+    "fetchedAt": "2026-12-22T15:54:31.803Z",
+    "body": "STV 獲委託提升 Avondale 16 個巴士站的無障礙設施，將安裝觸覺鋪面、視聽廣播及升高平台，提升視障或行動不便乘客的出行安全。\n\n原文來源： [Construction Owners](https://www.constructionowners.com/news/stv-selected-to-improve-accessibility-at-16-avondale-bus-stops)"
+  },
+  {
+    "title": "新竹市無障礙微旅行，讓身心障礙市民與照顧者和家人一起安心出遊",
+    "slug": "hsinchu-city-accessible-micro-travel-allows-persons-with-disabilities-and-caregi-zh-9c62311b",
+    "lang": "zh-TW",
+    "summary": "新竹市推出無障礙微旅行方案，規劃適合輪椅使用者的路線與貼心服務，讓身心障礙者、照顧者及家人能安心一起出遊。",
+    "category": "lifestyle-culture",
+    "tags": [
+      "accessible tourism",
+      "Hsinchu",
+      "micro‑travel",
+      "disability travel",
+      "caregiver support"
+    ],
+    "sourceName": "太陽網",
+    "sourceUrl": "https://suntravel.tw/2026/12/20/20261220001",
+    "relatedSources": [
+      {
+        "name": "太陽網",
+        "url": "https://suntravel.tw/2026/12/20/20261220001"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-9c62311b",
+    "status": "published",
+    "translationOf": "hsinchu-city-accessible-micro-travel-allows-persons-with-disabilities-and-caregi-9c62311b",
+    "publishedAt": "2026-12-20T08:12:21.000Z",
+    "fetchedAt": "2026-12-22T15:57:15.683Z",
+    "body": "新竹市推出無障礙微旅行方案，規劃適合輪椅使用者的路線與貼心服務，讓身心障礙者、照顧者及家人能安心一起出遊。\n\n原文來源： [太陽網](https://suntravel.tw/2026/12/20/20261220001)"
+  },
+  {
+    "title": "南投啟用大型復康巴士新車無障礙交通再升級",
+    "slug": "nantou-county-introduces-new-largecapacity-rehab-buses-to-upgrade-accessible-tra-zh-8226ee53",
+    "lang": "zh-TW",
+    "summary": "南投縣新添大型復康巴士，配備坡道、固定輪椅座位及視聽提示，提升無障礙公共交通服務。",
+    "category": "assistive-tech",
+    "tags": [
+      "rehab bus",
+      "Nantou",
+      "accessible transport",
+      "mobility",
+      "public transit"
+    ],
+    "sourceName": "中央社 CNA",
+    "sourceUrl": "https://www.cna.com.tw/news/aloc/202612210201.aspx",
+    "relatedSources": [
+      {
+        "name": "中央社 CNA",
+        "url": "https://www.cna.com.tw/news/aloc/202612210201.aspx"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-8226ee53",
+    "status": "published",
+    "translationOf": "nantou-county-introduces-new-largecapacity-rehab-buses-to-upgrade-accessible-tra-8226ee53",
+    "publishedAt": "2026-12-21T09:08:00.000Z",
+    "fetchedAt": "2026-12-22T15:57:15.747Z",
+    "body": "南投縣新添大型復康巴士，配備坡道、固定輪椅座位及視聽提示，提升無障礙公共交通服務。\n\n原文來源： [中央社 CNA](https://www.cna.com.tw/news/aloc/202612210201.aspx)"
+  },
+  {
+    "title": "長照3.0推動居家無障礙改善 羅豪偉談工程專業如何銜接照護需求",
+    "slug": "longterm-care-30-pushes-home-accessibility-improvements-engineers-bridge-design--zh-ba16bf57",
+    "lang": "zh-TW",
+    "summary": "長照3.0推動居家無障礙改善，工程師與照護單位合作，確保住宅環境符合長者與身障者需求。",
+    "category": "laws-rights",
+    "tags": [
+      "Long‑Term Care 3.0",
+      "home accessibility",
+      "policy",
+      "engineering",
+      "care integration"
+    ],
+    "sourceName": "經濟日報",
+    "sourceUrl": "https://money.udn.com/money/story/5635/9952781",
+    "relatedSources": [
+      {
+        "name": "經濟日報",
+        "url": "https://money.udn.com/money/story/5635/9952781"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-ba16bf57",
+    "status": "published",
+    "translationOf": "longterm-care-30-pushes-home-accessibility-improvements-engineers-bridge-design--ba16bf57",
+    "publishedAt": "2026-12-21T08:02:15.000Z",
+    "fetchedAt": "2026-12-22T15:57:15.801Z",
+    "body": "長照3.0推動居家無障礙改善，工程師與照護單位合作，確保住宅環境符合長者與身障者需求。\n\n原文來源： [經濟日報](https://money.udn.com/money/story/5635/9952781)"
+  },
+  {
+    "title": "醫療系統未能照顧智障人士",
+    "slug": "health-system-is-failing-people-with-intellectual-disabilities-zh-8bef66fe",
+    "lang": "zh-TW",
+    "summary": "UNSW 研究人員指出澳洲醫療系統未能充分照顧智障人士，呼籲在醫學教育中必須加入智障健康課程，以更好培養未來醫護人員。",
+    "category": "laws-rights",
+    "tags": [
+      "intellectual disability",
+      "healthcare",
+      "medical education",
+      "policy"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://disabilityinsider.com/2026/12/22/health/health-system-is-failing-people-with-intellectual-disabilities",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://disabilityinsider.com/2026/12/22/health/health-system-is-failing-people-with-intellectual-disabilities"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://disabilityinsider.com/feed",
+    "ingestProvider": "disabilityinsider.com",
+    "clusterId": "cluster-8bef66fe",
+    "status": "published",
+    "translationOf": "health-system-is-failing-people-with-intellectual-disabilities-8bef66fe",
+    "publishedAt": "2026-12-22T05:50:08.000Z",
+    "fetchedAt": "2026-12-22T15:57:37.707Z",
+    "body": "UNSW 研究人員指出澳洲醫療系統未能充分照顧智障人士，呼籲在醫學教育中必須加入智障健康課程，以更好培養未來醫護人員。\n\n原文來源： [Unknown source](https://disabilityinsider.com/2026/12/22/health/health-system-is-failing-people-with-intellectual-disabilities)"
+  },
+  {
+    "title": "面臨更多NDIS削減，澳洲殘障人士質疑成本節省的人道代價",
+    "slug": "with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-hu-zh-2a41f335",
+    "lang": "zh-TW",
+    "summary": "本文報導澳洲國家殘障保險計畫（NDIS）可能削減部分受助者近40%的資金，並以患有多種自身免疫疾病、需使用氧氣罐的Bec Warby為例，說明削減將如何威脅她的照護、獨立與生活品質，並引發對於緊縮政策對殘障人士影響的更廣泛關切。",
+    "category": "laws-rights",
+    "tags": [
+      "NDIS",
+      "Australia",
+      "disability funding",
+      "policy",
+      "austerity"
+    ],
+    "sourceName": "Unknown source",
+    "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings",
+    "relatedSources": [
+      {
+        "name": "Unknown source",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.theguardian.com/world/disability/rss",
+    "ingestProvider": "theguardian.com",
+    "clusterId": "cluster-2a41f335",
+    "status": "published",
+    "translationOf": "with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-hu-2a41f335",
+    "publishedAt": "2026-12-21T14:00:37.000Z",
+    "fetchedAt": "2026-12-22T15:58:13.301Z",
+    "body": "本文報導澳洲國家殘障保險計畫（NDIS）可能削減部分受助者近40%的資金，並以患有多種自身免疫疾病、需使用氧氣罐的Bec Warby為例，說明削減將如何威脅她的照護、獨立與生活品質，並引發對於緊縮政策對殘障人士影響的更廣泛關切。\n\n原文來源： [Unknown source](https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings)"
+  },
+  {
+    "title": "創新觸覺地圖協助盲人有尊嚴地使用公共廁所",
+    "slug": "innovative-tactile-maps-help-blind-people-navigate-public-restrooms-with-dignity-zh-a22f4107",
+    "lang": "zh-TW",
+    "summary": "一套新型觸覺地圖系統讓盲人能自行找尋並使用公共廁所，透過凸起的平面圖與點字標示，清楚指示隔間、洗手台與入口位置。",
+    "category": "physical-design",
+    "tags": [
+      "tactile maps",
+      "blind",
+      "restroom accessibility",
+      "physical design",
+      "assistive technology"
+    ],
+    "sourceName": "My Modern Met",
+    "sourceUrl": "https://mymodernmet.com/guidedot-tactile-maps-restrooms",
+    "relatedSources": [
+      {
+        "name": "My Modern Met",
+        "url": "https://mymodernmet.com/guidedot-tactile-maps-restrooms"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-a22f4107",
+    "status": "published",
+    "translationOf": "innovative-tactile-maps-help-blind-people-navigate-public-restrooms-with-dignity-a22f4107",
+    "publishedAt": "2026-12-21T14:50:37.000Z",
+    "fetchedAt": "2026-12-22T15:58:20.799Z",
+    "body": "一套新型觸覺地圖系統讓盲人能自行找尋並使用公共廁所，透過凸起的平面圖與點字標示，清楚指示隔間、洗手台與入口位置。\n\n原文來源： [My Modern Met](https://mymodernmet.com/guidedot-tactile-maps-restrooms)"
+  },
+  {
+    "title": "守護獨老居安 慧聚瀚濤捐衛浴設備助防跌",
+    "slug": "protecting-solo-seniors-at-home-huiju-hantao-donates-accessible-bathroom-equipme-zh-dd5ce931",
+    "lang": "zh-TW",
+    "summary": "新北市社會局接受慧聚瀚濤股份有限公司捐贈25套無障礙衛浴設備，總值七十五萬元，將免費安裝於有需求的獨居長者家中，以降低浴室跌倒風險。",
+    "category": "physical-design",
+    "tags": [
+      "accessible bathroom",
+      "elderly",
+      "fall prevention",
+      "donation",
+      "New Taipei"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3af64fc2-4652-412d-9859-99a38263e0f3",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3af64fc2-4652-412d-9859-99a38263e0f3"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-dd5ce931",
+    "status": "published",
+    "translationOf": "protecting-solo-seniors-at-home-huiju-hantao-donates-accessible-bathroom-equipme-dd5ce931",
+    "publishedAt": "2026-12-21T12:37:10.000Z",
+    "fetchedAt": "2026-12-22T15:58:42.139Z",
+    "body": "新北市社會局接受慧聚瀚濤股份有限公司捐贈25套無障礙衛浴設備，總值七十五萬元，將免費安裝於有需求的獨居長者家中，以降低浴室跌倒風險。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3af64fc2-4652-412d-9859-99a38263e0f3)"
+  },
+  {
+    "title": "縣府斥資1,200萬元打造全新大型復康巴士 無障礙交通再升級",
+    "slug": "county-government-spends-nt12-million-to-build-new-large-rehabilitation-bus-upgr-zh-310d5132",
+    "lang": "zh-TW",
+    "summary": "南投縣政府投入1,200萬元購置全新大型復康巴士，提升身心障礙者的無障礙交通服務。巴士配備輪椅升降機與寬敞車廂，提供更安全舒適的乘坐環境，讓障礙者更便利外出旅遊與參與社會活動。",
+    "category": "physical-design",
+    "tags": [
+      "transportation",
+      "rehabilitation-bus",
+      "wheelchair-access",
+      "accessible-transport",
+      "Taiwan",
+      "public‑service"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E7%B8%A3%E5%BA%9C%E6%96%A5%E8%B3%871-200%E8%90%AC%E5%85%83%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%E5%A4%A7%E5%9E%8B%E5%BE%A9%E5%BA%B7%E5%B7%B4%E5%A3%AB-%E7%84%A1%E9%9A%9C%E7%A4%99%E4%BA%A4%E9%80%9A%E5%86%8D%E5%8D%87%E7%B4%9A-075434362.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E7%B8%A3%E5%BA%9C%E6%96%A5%E8%B3%871-200%E8%90%AC%E5%85%83%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%E5%A4%A7%E5%9E%8B%E5%BE%A9%E5%BA%B7%E5%B7%B4%E5%A3%AB-%E7%84%A1%E9%9A%9C%E7%A4%99%E4%BA%A4%E9%80%9A%E5%86%8D%E5%8D%87%E7%B4%9A-075434362.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-310d5132",
+    "status": "published",
+    "translationOf": "county-government-spends-nt12-million-to-build-new-large-rehabilitation-bus-upgr-310d5132",
+    "publishedAt": "2026-12-21T07:54:34.000Z",
+    "fetchedAt": "2026-12-22T15:59:52.023Z",
+    "body": "南投縣政府投入1,200萬元購置全新大型復康巴士，提升身心障礙者的無障礙交通服務。巴士配備輪椅升降機與寬敞車廂，提供更安全舒適的乘坐環境，讓障礙者更便利外出旅遊與參與社會活動。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E7%B8%A3%E5%BA%9C%E6%96%A5%E8%B3%871-200%E8%90%AC%E5%85%83%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%E5%A4%A7%E5%9E%8B%E5%BE%A9%E5%BA%B7%E5%B7%B4%E5%A3%AB-%E7%84%A1%E9%9A%9C%E7%A4%99%E4%BA%A4%E9%80%9A%E5%86%8D%E5%8D%87%E7%B4%9A-075434362.html)"
   }
 ]
