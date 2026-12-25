@@ -40043,5 +40043,39 @@
     "publishedAt": "2026-12-24T16:07:00.000Z",
     "fetchedAt": "2026-12-25T17:23:29.778Z",
     "body": "沙烏地阿拉伯交通執法部門對超過2,000輛佔用指定殘障人士停車位的車輛開具罰單，凸顯對實體無障礙法規的執行與管理。\n\n原文來源： [news.google.com](https://t.co/durJg98Wd3)"
+  },
+  {
+    "title": "Cookie Voice Recipes 回歸：支援 VoiceOver 與 TalkBack",
+    "slug": "cookie-voice-recipes-returns-with-voiceover-and-talkback-support-zh-1dad87ae",
+    "lang": "zh-TW",
+    "summary": "Cookie Voice Recipes 應用程式重新上線，加入 iOS VoiceOver 與 Android TalkBack 螢幕閱讀器支援，讓視障使用者能以語音導覽方式瀏覽食譜。",
+    "category": "digital-a11y",
+    "tags": [
+      "voiceover",
+      "talkback",
+      "screen-reader",
+      "mobile-app",
+      "accessibility"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-1dad87ae",
+    "status": "published",
+    "translationOf": "cookie-voice-recipes-returns-with-voiceover-and-talkback-support-1dad87ae",
+    "publishedAt": "2026-12-22T17:00:05.000Z",
+    "fetchedAt": "2026-12-25T22:00:15.706Z",
+    "body": "Cookie Voice Recipes 應用程式重新上線，加入 iOS VoiceOver 與 Android TalkBack 螢幕閱讀器支援，讓視障使用者能以語音導覽方式瀏覽食譜。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback)"
   }
 ]

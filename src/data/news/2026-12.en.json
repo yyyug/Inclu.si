@@ -40043,5 +40043,39 @@
     "publishedAt": "2026-12-24T16:07:00.000Z",
     "fetchedAt": "2026-12-25T17:23:29.778Z",
     "body": "Saudi traffic authorities have issued fines to over 2,000 vehicles that were found occupying designated parking spaces meant for individuals with disabilities, highlighting enforcement of physical accessibility laws.\n\nRead more from the original source: [news.google.com](https://t.co/durJg98Wd3)"
+  },
+  {
+    "title": "Cookie Voice Recipes Returns with VoiceOver and TalkBack Support",
+    "slug": "cookie-voice-recipes-returns-with-voiceover-and-talkback-support-1dad87ae",
+    "lang": "en",
+    "summary": "The Cookie Voice Recipes app has been relaunched with built‑in support for iOS VoiceOver and Android TalkBack screen readers, enabling blind and low‑vision users to navigate recipes using voice feedback.",
+    "category": "digital-a11y",
+    "tags": [
+      "voiceover",
+      "talkback",
+      "screen-reader",
+      "mobile-app",
+      "accessibility"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-1dad87ae",
+    "status": "published",
+    "translationOf": "cookie-voice-recipes-returns-with-voiceover-and-talkback-support-zh-1dad87ae",
+    "publishedAt": "2026-12-22T17:00:05.000Z",
+    "fetchedAt": "2026-12-25T22:00:15.706Z",
+    "body": "The Cookie Voice Recipes app has been relaunched with built‑in support for iOS VoiceOver and Android TalkBack screen readers, enabling blind and low‑vision users to navigate recipes using voice feedback.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback)"
   }
 ]
