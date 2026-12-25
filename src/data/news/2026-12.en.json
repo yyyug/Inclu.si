@@ -40077,5 +40077,173 @@
     "publishedAt": "2026-12-22T17:00:05.000Z",
     "fetchedAt": "2026-12-25T22:00:15.706Z",
     "body": "The Cookie Voice Recipes app has been relaunched with built‑in support for iOS VoiceOver and Android TalkBack screen readers, enabling blind and low‑vision users to navigate recipes using voice feedback.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback)"
+  },
+  {
+    "title": "Zoning changes will affect accessible apartments, warns disability group",
+    "slug": "zoning-changes-will-affect-accessible-apartments-warns-disability-group-aed3024d",
+    "lang": "en",
+    "summary": "Disability advocates warn that recent zoning reforms could reduce the availability of accessible apartments, threatening housing options for people with disabilities.",
+    "category": "laws-rights",
+    "tags": [
+      "zoning",
+      "housing",
+      "accessibility",
+      "disability rights",
+      "apartments"
+    ],
+    "sourceName": "Cambridge Day",
+    "sourceUrl": "https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility",
+    "relatedSources": [
+      {
+        "name": "Cambridge Day",
+        "url": "https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-aed3024d",
+    "status": "published",
+    "translationOf": "zoning-changes-will-affect-accessible-apartments-warns-disability-group-zh-aed3024d",
+    "publishedAt": "2026-12-22T17:44:36.000Z",
+    "fetchedAt": "2026-12-25T21:58:07.582Z",
+    "body": "Disability advocates warn that recent zoning reforms could reduce the availability of accessible apartments, threatening housing options for people with disabilities.\n\nRead more from the original source: [Cambridge Day](https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility)"
+  },
+  {
+    "title": "Tainan Christmas and New Year Event Introduces Elevated Wheelchair Seating Area for Accessible Viewing",
+    "slug": "tainan-christmas-and-new-year-event-introduces-elevated-wheelchair-seating-area--484f6d72",
+    "lang": "en",
+    "summary": "The city of Tainan created a new elevated wheelchair seat zone, called the “love seat,” to provide a barrier‑free viewing experience for people using wheelchairs during the Christmas and New Year celebrations.",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "accessible seating",
+      "Tainan",
+      "event"
+    ],
+    "sourceName": "視傳媒",
+    "sourceUrl": "https://nvns.net/news_view.php?new_sn=154049&new_csn=1467",
+    "relatedSources": [
+      {
+        "name": "視傳媒",
+        "url": "https://nvns.net/news_view.php?new_sn=154049&new_csn=1467"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-484f6d72",
+    "status": "published",
+    "translationOf": "tainan-christmas-and-new-year-event-introduces-elevated-wheelchair-seating-area--zh-484f6d72",
+    "publishedAt": "2026-12-23T07:08:02.000Z",
+    "fetchedAt": "2026-12-25T21:59:21.411Z",
+    "body": "The city of Tainan created a new elevated wheelchair seat zone, called the “love seat,” to provide a barrier‑free viewing experience for people using wheelchairs during the Christmas and New Year celebrations.\n\nRead more from the original source: [視傳媒](https://nvns.net/news_view.php?new_sn=154049&new_csn=1467)"
+  },
+  {
+    "title": "Fake Drama App Hijacks Money at Night! Check Android ‘Accessibility Permission’ Here",
+    "slug": "fake-drama-app-hijacks-money-at-night-check-android-accessibility-permission-her-de5c5657",
+    "lang": "en",
+    "summary": "A warning about a fraudulent short‑video app that exploits Android’s accessibility service to steal users’ deposits; users are advised to review and disable unnecessary accessibility permissions.",
+    "category": "digital-a11y",
+    "tags": [
+      "Android",
+      "accessibility service",
+      "security",
+      "fraud"
+    ],
+    "sourceName": "CMoney",
+    "sourceUrl": "https://www.cmoney.tw/forum/article/192312100",
+    "relatedSources": [
+      {
+        "name": "CMoney",
+        "url": "https://www.cmoney.tw/forum/article/192312100"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-de5c5657",
+    "status": "published",
+    "translationOf": "fake-drama-app-hijacks-money-at-night-check-android-accessibility-permission-her-zh-de5c5657",
+    "publishedAt": "2026-12-23T09:46:52.000Z",
+    "fetchedAt": "2026-12-25T21:59:21.476Z",
+    "body": "A warning about a fraudulent short‑video app that exploits Android’s accessibility service to steal users’ deposits; users are advised to review and disable unnecessary accessibility permissions.\n\nRead more from the original source: [CMoney](https://www.cmoney.tw/forum/article/192312100)"
+  },
+  {
+    "title": "pave-cli 0.3.1",
+    "slug": "pave-cli-031-4df12251",
+    "lang": "en",
+    "summary": "pave-cli 0.3.1 is a command-line tool that checks PDF files for compliance with PDF/UA-1, PDF/UA-2 and WCAG 2.2 accessibility standards.",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "accessibility",
+      "WCAG",
+      "PDF/UA",
+      "CLI"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/pave-cli/0.3.1",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/pave-cli/0.3.1"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-4df12251",
+    "status": "published",
+    "translationOf": "pave-cli-031-zh-4df12251",
+    "publishedAt": "2026-12-24T21:21:14.000Z",
+    "fetchedAt": "2026-12-25T21:59:29.640Z",
+    "body": "pave-cli 0.3.1 is a command-line tool that checks PDF files for compliance with PDF/UA-1, PDF/UA-2 and WCAG 2.2 accessibility standards.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/pave-cli/0.3.1)"
+  },
+  {
+    "title": "pave-cli added to PyPI",
+    "slug": "pave-cli-added-to-pypi-752301cf",
+    "lang": "en",
+    "summary": "The pave-cli package, which checks PDF accessibility against PDF/UA-1, PDF/UA-2 and WCAG 2.2, has been published on PyPI.",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "accessibility",
+      "WCAG",
+      "PDF/UA",
+      "PyPI"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/pave-cli",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/pave-cli"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-752301cf",
+    "status": "published",
+    "translationOf": "pave-cli-added-to-pypi-zh-752301cf",
+    "publishedAt": "2026-12-24T21:21:08.000Z",
+    "fetchedAt": "2026-12-25T21:59:29.711Z",
+    "body": "The pave-cli package, which checks PDF accessibility against PDF/UA-1, PDF/UA-2 and WCAG 2.2, has been published on PyPI.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/pave-cli)"
   }
 ]

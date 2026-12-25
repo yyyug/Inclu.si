@@ -40077,5 +40077,173 @@
     "publishedAt": "2026-12-22T17:00:05.000Z",
     "fetchedAt": "2026-12-25T22:00:15.706Z",
     "body": "Cookie Voice Recipes 應用程式重新上線，加入 iOS VoiceOver 與 Android TalkBack 螢幕閱讀器支援，讓視障使用者能以語音導覽方式瀏覽食譜。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/cookie-voice-recipes-returns-voiceover-support-android-and-talkback)"
+  },
+  {
+    "title": "區域規劃變更將影響無障礙公寓，殘障團體警告",
+    "slug": "zoning-changes-will-affect-accessible-apartments-warns-disability-group-zh-aed3024d",
+    "lang": "zh-TW",
+    "summary": "殘障團體警告，近期的區域規劃改革可能減少無障礙公寓的供應，威脅殘障人士的住房選擇。",
+    "category": "laws-rights",
+    "tags": [
+      "zoning",
+      "housing",
+      "accessibility",
+      "disability rights",
+      "apartments"
+    ],
+    "sourceName": "Cambridge Day",
+    "sourceUrl": "https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility",
+    "relatedSources": [
+      {
+        "name": "Cambridge Day",
+        "url": "https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-aed3024d",
+    "status": "published",
+    "translationOf": "zoning-changes-will-affect-accessible-apartments-warns-disability-group-aed3024d",
+    "publishedAt": "2026-12-22T17:44:36.000Z",
+    "fetchedAt": "2026-12-25T21:58:07.582Z",
+    "body": "殘障團體警告，近期的區域規劃改革可能減少無障礙公寓的供應，威脅殘障人士的住房選擇。\n\n原文來源： [Cambridge Day](https://www.cambridgeday.com/2026/12/22/zoning-changes-affect-accessibility)"
+  },
+  {
+    "title": "台南耶誕跨年打造全新「墊高式輪椅席」愛心區 提供無障礙觀賞體驗 - 視傳媒",
+    "slug": "tainan-christmas-and-new-year-event-introduces-elevated-wheelchair-seating-area--zh-484f6d72",
+    "lang": "zh-TW",
+    "summary": "台南在耶誕跨年活動中設置全新「墊高式輪椅席」愛心區，讓使用輪椅的觀眾能無障礙觀賞表演。",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "accessible seating",
+      "Tainan",
+      "event"
+    ],
+    "sourceName": "視傳媒",
+    "sourceUrl": "https://nvns.net/news_view.php?new_sn=154049&new_csn=1467",
+    "relatedSources": [
+      {
+        "name": "視傳媒",
+        "url": "https://nvns.net/news_view.php?new_sn=154049&new_csn=1467"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-484f6d72",
+    "status": "published",
+    "translationOf": "tainan-christmas-and-new-year-event-introduces-elevated-wheelchair-seating-area--484f6d72",
+    "publishedAt": "2026-12-23T07:08:02.000Z",
+    "fetchedAt": "2026-12-25T21:59:21.411Z",
+    "body": "台南在耶誕跨年活動中設置全新「墊高式輪椅席」愛心區，讓使用輪椅的觀眾能無障礙觀賞表演。\n\n原文來源： [視傳媒](https://nvns.net/news_view.php?new_sn=154049&new_csn=1467)"
+  },
+  {
+    "title": "假短劇App半夜盜轉存款！安卓「無障礙權限」快檢查這裡- 股市爆料同學會 - CMoney",
+    "slug": "fake-drama-app-hijacks-money-at-night-check-android-accessibility-permission-her-zh-de5c5657",
+    "lang": "zh-TW",
+    "summary": "警告假短劇App利用 Android「無障礙權限」盜取用戶存款，建議使用者檢查並關閉不必要的無障礙服務。",
+    "category": "digital-a11y",
+    "tags": [
+      "Android",
+      "accessibility service",
+      "security",
+      "fraud"
+    ],
+    "sourceName": "CMoney",
+    "sourceUrl": "https://www.cmoney.tw/forum/article/192312100",
+    "relatedSources": [
+      {
+        "name": "CMoney",
+        "url": "https://www.cmoney.tw/forum/article/192312100"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-de5c5657",
+    "status": "published",
+    "translationOf": "fake-drama-app-hijacks-money-at-night-check-android-accessibility-permission-her-de5c5657",
+    "publishedAt": "2026-12-23T09:46:52.000Z",
+    "fetchedAt": "2026-12-25T21:59:21.476Z",
+    "body": "警告假短劇App利用 Android「無障礙權限」盜取用戶存款，建議使用者檢查並關閉不必要的無障礙服務。\n\n原文來源： [CMoney](https://www.cmoney.tw/forum/article/192312100)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "pave-cli-031-zh-4df12251",
+    "lang": "zh-TW",
+    "summary": "pave-cli 0.3.1 是一個命令列工具，用於檢查 PDF 是否符合 PDF/UA-1、PDF/UA-2 以及 WCAG 2.2 無障礙標準。",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "accessibility",
+      "WCAG",
+      "PDF/UA",
+      "CLI"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/pave-cli/0.3.1",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/pave-cli/0.3.1"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-4df12251",
+    "status": "draft",
+    "translationOf": "pave-cli-031-4df12251",
+    "publishedAt": "2026-12-24T21:21:14.000Z",
+    "fetchedAt": "2026-12-25T21:59:29.640Z",
+    "body": "pave-cli 0.3.1 是一個命令列工具，用於檢查 PDF 是否符合 PDF/UA-1、PDF/UA-2 以及 WCAG 2.2 無障礙標準。\n\n原文來源： [Pypi.org](https://pypi.org/project/pave-cli/0.3.1)"
+  },
+  {
+    "title": "pave-cli 已上架 PyPI",
+    "slug": "pave-cli-added-to-pypi-zh-752301cf",
+    "lang": "zh-TW",
+    "summary": "pave-cli 套件可檢查 PDF 是否符合 PDF/UA-1、PDF/UA-2 以及 WCAG 2.2 無障礙標準，現已上架至 PyPI。",
+    "category": "digital-a11y",
+    "tags": [
+      "PDF",
+      "accessibility",
+      "WCAG",
+      "PDF/UA",
+      "PyPI"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/pave-cli",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/pave-cli"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-752301cf",
+    "status": "published",
+    "translationOf": "pave-cli-added-to-pypi-752301cf",
+    "publishedAt": "2026-12-24T21:21:08.000Z",
+    "fetchedAt": "2026-12-25T21:59:29.711Z",
+    "body": "pave-cli 套件可檢查 PDF 是否符合 PDF/UA-1、PDF/UA-2 以及 WCAG 2.2 無障礙標準，現已上架至 PyPI。\n\n原文來源： [Pypi.org](https://pypi.org/project/pave-cli)"
   }
 ]
