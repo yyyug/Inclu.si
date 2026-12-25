@@ -40245,5 +40245,210 @@
     "publishedAt": "2026-12-24T21:21:08.000Z",
     "fetchedAt": "2026-12-25T21:59:29.711Z",
     "body": "The pave-cli package, which checks PDF accessibility against PDF/UA-1, PDF/UA-2 and WCAG 2.2, has been published on PyPI.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/pave-cli)"
+  },
+  {
+    "title": "Saudi Arabia Enhances Services for Elderly and Persons with Disabilities at Grand Mosque",
+    "slug": "saudi-arabia-enhances-services-for-elderly-and-persons-with-disabilities-at-gran-7ffb6653",
+    "lang": "en",
+    "summary": "Saudi Arabia has strengthened facilities and services at the Grand Mosque in Mecca to better accommodate the elderly and individuals with disabilities.",
+    "category": "physical-design",
+    "tags": [
+      "disability access",
+      "grand mosque",
+      "saudi arabia",
+      "elderly care",
+      "religious facilities"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.bernama.com/ar/news.php?id=2651847",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.bernama.com/ar/news.php?id=2651847"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-7ffb6653",
+    "status": "published",
+    "translationOf": "saudi-arabia-enhances-services-for-elderly-and-persons-with-disabilities-at-gran-zh-7ffb6653",
+    "publishedAt": "2026-12-25T10:23:38.000Z",
+    "fetchedAt": "2026-12-25T23:11:18.677Z",
+    "body": "Saudi Arabia has strengthened facilities and services at the Grand Mosque in Mecca to better accommodate the elderly and individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://www.bernama.com/ar/news.php?id=2651847)"
+  },
+  {
+    "title": "Blind Cultural Center Organizes Technical Lecture for Visually Impaired",
+    "slug": "blind-cultural-center-organizes-technical-lecture-for-visually-impaired-7e22d83a",
+    "lang": "en",
+    "summary": "The Blind Cultural Center organized a technical lecture specifically for individuals with visual impairments, focusing on digital accessibility and assistive technologies.",
+    "category": "digital-a11y",
+    "tags": [
+      "visual impairment",
+      "technology",
+      "education",
+      "assistive tech"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.fananews.com/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.fananews.com/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-7e22d83a",
+    "status": "published",
+    "translationOf": "blind-cultural-center-organizes-technical-lecture-for-visually-impaired-zh-7e22d83a",
+    "publishedAt": "2026-12-21T15:29:28.000Z",
+    "fetchedAt": "2026-12-25T23:11:20.521Z",
+    "body": "The Blind Cultural Center organized a technical lecture specifically for individuals with visual impairments, focusing on digital accessibility and assistive technologies.\n\nRead more from the original source: [news.google.com](https://www.fananews.com/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9)"
+  },
+  {
+    "title": "Inclusive Education in Jordan: Families Search for Suitable School Seats for Disabled Children",
+    "slug": "inclusive-education-in-jordan-families-search-for-suitable-school-seats-for-disa-1774058f",
+    "lang": "en",
+    "summary": "In Jordan, families with children with disabilities are navigating the inclusive education system to find suitable school placements and accommodations.",
+    "category": "laws-rights",
+    "tags": [
+      "inclusive education",
+      "Jordan",
+      "disability rights",
+      "schooling"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "http://ammannet.net/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D9%82%D8%B9%D8%AF-%D9%85%D8%AF%D8%B1%D8%B3%D9%8A-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%D9%87%D8%A7-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "http://ammannet.net/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D9%82%D8%B9%D8%AF-%D9%85%D8%AF%D8%B1%D8%B3%D9%8A-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%D9%87%D8%A7-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-1774058f",
+    "status": "published",
+    "translationOf": "inclusive-education-in-jordan-families-search-for-suitable-school-seats-for-disa-zh-1774058f",
+    "publishedAt": "2026-12-25T20:24:40.000Z",
+    "fetchedAt": "2026-12-25T23:11:20.585Z",
+    "body": "In Jordan, families with children with disabilities are navigating the inclusive education system to find suitable school placements and accommodations.\n\nRead more from the original source: [news.google.com](http://ammannet.net/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D9%82%D8%B9%D8%AF-%D9%85%D8%AF%D8%B1%D8%B3%D9%8A-%D9%85%D9%84%D8%A7%D8%A6%D9%85-%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%D9%87%D8%A7-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "Loans for Persons with Disabilities: General Directorate for Employment Enhancement Clarifies Details",
+    "slug": "loans-for-persons-with-disabilities-general-directorate-for-employment-enhanceme-9f7b2c72",
+    "lang": "en",
+    "summary": "The official in charge of the General Directorate for Employment Enhancement detailed provisions for loans targeted at individuals with disabilities, outlining the specifics of this support program.",
+    "category": "laws-rights",
+    "tags": [
+      "loans",
+      "employment",
+      "disability",
+      "rights"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%82%D8%B1%D9%88%D8%B6-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9..-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%A8%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D8%B6%D9%91%D8%AD-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%82%D8%B1%D9%88%D8%B6-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9..-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%A8%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D8%B6%D9%91%D8%AD-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-9f7b2c72",
+    "status": "published",
+    "translationOf": "loans-for-persons-with-disabilities-general-directorate-for-employment-enhanceme-zh-9f7b2c72",
+    "publishedAt": "2026-12-25T20:14:18.000Z",
+    "fetchedAt": "2026-12-25T23:11:21.932Z",
+    "body": "The official in charge of the General Directorate for Employment Enhancement detailed provisions for loans targeted at individuals with disabilities, outlining the specifics of this support program.\n\nRead more from the original source: [news.google.com](https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%82%D8%B1%D9%88%D8%B6-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9..-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%A8%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D8%B6%D9%91%D8%AD-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84)"
+  },
+  {
+    "title": "Za'atari Camp Accessible Infrastructure Promotes Inclusion of People with Disabilities",
+    "slug": "zaatari-camp-accessible-infrastructure-promotes-inclusion-of-people-with-disabil-a66daf37",
+    "lang": "en",
+    "summary": "The article highlights how the provision of accessible infrastructure in the Za'atari refugee camp is enhancing the social inclusion of people with disabilities.",
+    "category": "physical-design",
+    "tags": [
+      "accessibility",
+      "refugee-camp",
+      "inclusion",
+      "infrastructure"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "http://ammannet.net/%D8%B5%D9%88%D8%AA-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%8A%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B2%D8%B9%D8%AA%D8%B1%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "http://ammannet.net/%D8%B5%D9%88%D8%AA-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%8A%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B2%D8%B9%D8%AA%D8%B1%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-a66daf37",
+    "status": "published",
+    "translationOf": "zaatari-camp-accessible-infrastructure-promotes-inclusion-of-people-with-disabil-zh-a66daf37",
+    "publishedAt": "2026-12-25T20:13:13.000Z",
+    "fetchedAt": "2026-12-25T23:11:27.854Z",
+    "body": "The article highlights how the provision of accessible infrastructure in the Za'atari refugee camp is enhancing the social inclusion of people with disabilities.\n\nRead more from the original source: [news.google.com](http://ammannet.net/%D8%B5%D9%88%D8%AA-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%8A%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B2%D8%B9%D8%AA%D8%B1%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "Proposal to Reduce Mandatory Pension Contributions for People with Disabilities by 20%",
+    "slug": "proposal-to-reduce-mandatory-pension-contributions-for-people-with-disabilities--94ab8662",
+    "lang": "en",
+    "summary": "A proposal has been introduced to reduce the mandatory pension contributions for individuals with disabilities by 20%, aiming to provide financial relief.",
+    "category": "laws-rights",
+    "tags": [
+      "pension",
+      "legislation",
+      "financial-support",
+      "disability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://almamlakatv.com/ar/news/%D8%B7%D9%87%D8%A8%D9%88%D8%A8-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%A8%D9%8A-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-20",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://almamlakatv.com/ar/news/%D8%B7%D9%87%D8%A8%D9%88%D8%A8-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%A8%D9%8A-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-20"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-94ab8662",
+    "status": "published",
+    "translationOf": "proposal-to-reduce-mandatory-pension-contributions-for-people-with-disabilities--zh-94ab8662",
+    "publishedAt": "2026-12-22T11:30:37.000Z",
+    "fetchedAt": "2026-12-25T23:11:27.919Z",
+    "body": "A proposal has been introduced to reduce the mandatory pension contributions for individuals with disabilities by 20%, aiming to provide financial relief.\n\nRead more from the original source: [news.google.com](https://almamlakatv.com/ar/news/%D8%B7%D9%87%D8%A8%D9%88%D8%A8-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%A8%D9%8A-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-20)"
   }
 ]
