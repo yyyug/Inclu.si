@@ -41466,5 +41466,40 @@
     "publishedAt": "2026-12-24T08:12:34.000Z",
     "fetchedAt": "2026-12-26T20:56:20.802Z",
     "body": "金管會製作七部影片，宣導無障礙友善金融服務、失智者金融支援、防詐騙措施，並鼓勵民眾使用數位支付。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a)"
+  },
+  {
+    "title": "Simon Machin 訪談《黑色面紗》及聽眾來信：Glide 價格與 LibreOffice 可及性",
+    "slug": "simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffic-zh-a719c7e6",
+    "lang": "zh-TW",
+    "summary": "本文採訪 Simon Machin，談及其音頻劇《黑色面紗》中的盲人隱形女主角，以及他如何與全國盲人聯盟合作創作。聽眾來信討論助聽科技成本上升、Glide 應用的價格，以及如何使用螢幕閱讀器 NVDA 讓 LibreOffice 具備可及性。",
+    "category": "digital-a11y",
+    "tags": [
+      "audio drama",
+      "blind protagonist",
+      "NVDA",
+      "LibreOffice",
+      "assistive technology",
+      "accessibility"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-a719c7e6",
+    "status": "published",
+    "translationOf": "simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffic-a719c7e6",
+    "publishedAt": "2026-12-23T17:00:00.000Z",
+    "fetchedAt": "2026-12-26T20:59:18.472Z",
+    "body": "本文採訪 Simon Machin，談及其音頻劇《黑色面紗》中的盲人隱形女主角，以及他如何與全國盲人聯盟合作創作。聽眾來信討論助聽科技成本上升、Glide 應用的價格，以及如何使用螢幕閱讀器 NVDA 讓 LibreOffice 具備可及性。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice)"
   }
 ]

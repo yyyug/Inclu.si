@@ -41466,5 +41466,40 @@
     "publishedAt": "2026-12-24T08:12:34.000Z",
     "fetchedAt": "2026-12-26T20:56:20.802Z",
     "body": "Taiwan's Financial Supervisory Commission launched seven promotional videos covering accessible banking services, dementia-friendly financial support, anti‑fraud measures, and encouragement of digital payment adoption.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a)"
+  },
+  {
+    "title": "Simon Machin on The Black Veil, Plus Listener Mail on Glide Prices and LibreOffice",
+    "slug": "simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffic-a719c7e6",
+    "lang": "en",
+    "summary": "The article features Simon Machin discussing his audio drama \"The Black Veil\", which stars a blind, invisible heroine, and how he collaborated with the National Federation of the Blind in writing her. Listener mail addresses the rising cost of assistive technology, the pricing of the Glide app, and how LibreOffice can be made accessible using the screen reader NVDA.",
+    "category": "digital-a11y",
+    "tags": [
+      "audio drama",
+      "blind protagonist",
+      "NVDA",
+      "LibreOffice",
+      "assistive technology",
+      "accessibility"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-a719c7e6",
+    "status": "published",
+    "translationOf": "simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffic-zh-a719c7e6",
+    "publishedAt": "2026-12-23T17:00:00.000Z",
+    "fetchedAt": "2026-12-26T20:59:18.472Z",
+    "body": "The article features Simon Machin discussing his audio drama \"The Black Veil\", which stars a blind, invisible heroine, and how he collaborated with the National Federation of the Blind in writing her. Listener mail addresses the rising cost of assistive technology, the pricing of the Glide app, and how LibreOffice can be made accessible using the screen reader NVDA.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/simon-machin-on-the-black-veil-plus-listener-mail-on-glide-prices-and-libreoffice)"
   }
 ]
