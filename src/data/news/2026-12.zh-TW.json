@@ -41297,5 +41297,174 @@
     "publishedAt": "2026-12-26T08:00:00.000Z",
     "fetchedAt": "2026-12-26T16:38:59.098Z",
     "body": "迪霍布為慶祝世界殘疾人日，舉辦了娛樂活動及社區參與項目，支持殘障人士。\n\n原文來源： [news.google.com](http://www.sada-elarab.com/833941)"
+  },
+  {
+    "title": "可及性樹",
+    "slug": "accessibility-tree-zh-ab80acc7",
+    "lang": "zh-TW",
+    "summary": "說明在網頁開發中，可及性樹的概念，展示輔助技術如何解讀頁面結構。",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility tree",
+      "web development",
+      "ARIA"
+    ],
+    "sourceName": "PPC Land",
+    "sourceUrl": "https://ppc.land/accessibility-tree",
+    "relatedSources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/accessibility-tree"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-ab80acc7",
+    "status": "published",
+    "translationOf": "accessibility-tree-ab80acc7",
+    "publishedAt": "2026-12-25T20:36:27.000Z",
+    "fetchedAt": "2026-12-26T20:54:30.912Z",
+    "body": "說明在網頁開發中，可及性樹的概念，展示輔助技術如何解讀頁面結構。\n\n原文來源： [PPC Land](https://ppc.land/accessibility-tree)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "wechat-mcp-server-202612252-zh-39555045",
+    "lang": "zh-TW",
+    "summary": "一個在 macOS 上運行的 WeChat 4.x+ MCP 伺服器，利用 Apple Vision OCR 與 Quartz 可及性輸入合成，提供自動化 UI 互動，可作為協助殘障使用者的輔助技術。",
+    "category": "digital-a11y",
+    "tags": [
+      "wechat",
+      "mcp",
+      "macOS",
+      "Apple Vision OCR",
+      "Quartz",
+      "Accessibility",
+      "input synthesis",
+      "assistive technology"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/wechat-mcp-server/2026.12.25.2",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/wechat-mcp-server/2026.12.25.2"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-39555045",
+    "status": "draft",
+    "translationOf": "wechat-mcp-server-202612252-39555045",
+    "publishedAt": "2026-12-25T19:16:34.000Z",
+    "fetchedAt": "2026-12-26T20:55:40.974Z",
+    "body": "一個在 macOS 上運行的 WeChat 4.x+ MCP 伺服器，利用 Apple Vision OCR 與 Quartz 可及性輸入合成，提供自動化 UI 互動，可作為協助殘障使用者的輔助技術。\n\n原文來源： [Pypi.org](https://pypi.org/project/wechat-mcp-server/2026.12.25.2)"
+  },
+  {
+    "title": "高雄7旬翁坐輪椅倒公園無障礙廁所！他被發現已明顯死亡…魂斷平安夜",
+    "slug": "75-year-old-wheelchair-user-found-dead-in-accessible-restroom-at-kaohsiung-park-zh-d7846bd2",
+    "lang": "zh-TW",
+    "summary": "75歲坐輪椅的楊姓老人於高雄左營區公園的無障礙廁所內倒地，後被發現已無生命跡象，警方正調查死因。",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "accessible restroom",
+      "Kaohsiung",
+      "death investigation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-d7846bd2",
+    "status": "published",
+    "translationOf": "75-year-old-wheelchair-user-found-dead-in-accessible-restroom-at-kaohsiung-park-d7846bd2",
+    "publishedAt": "2026-12-24T22:37:00.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.688Z",
+    "body": "75歲坐輪椅的楊姓老人於高雄左營區公園的無障礙廁所內倒地，後被發現已無生命跡象，警方正調查死因。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd)"
+  },
+  {
+    "title": "高雄左營老翁倒臥公園廁所　明顯死亡死因待查",
+    "slug": "elderly-man-found-dead-in-accessible-park-restroom-in-kaohsiung-zh-7c60d252",
+    "lang": "zh-TW",
+    "summary": "高雄市左營區公園的無障礙廁所內發現一名75歲男子倒臥，已無呼吸，消防與警方已介入調查死因。",
+    "category": "physical-design",
+    "tags": [
+      "accessible restroom",
+      "Kaohsiung",
+      "elderly",
+      "investigation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-7c60d252",
+    "status": "published",
+    "translationOf": "elderly-man-found-dead-in-accessible-park-restroom-in-kaohsiung-7c60d252",
+    "publishedAt": "2026-12-24T11:11:48.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.758Z",
+    "body": "高雄市左營區公園的無障礙廁所內發現一名75歲男子倒臥，已無呼吸，消防與警方已介入調查死因。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4)"
+  },
+  {
+    "title": "從行員防詐到失智金融服務　金管會推出7部影片宣導金融知識",
+    "slug": "financial-authority-releases-7-videos-on-accessible-banking-and-fraud-prevention-zh-1d22fb9b",
+    "lang": "zh-TW",
+    "summary": "金管會製作七部影片，宣導無障礙友善金融服務、失智者金融支援、防詐騙措施，並鼓勵民眾使用數位支付。",
+    "category": "assistive-tech",
+    "tags": [
+      "financial accessibility",
+      "dementia",
+      "anti‑fraud",
+      "video campaign",
+      "digital payments"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-1d22fb9b",
+    "status": "published",
+    "translationOf": "financial-authority-releases-7-videos-on-accessible-banking-and-fraud-prevention-1d22fb9b",
+    "publishedAt": "2026-12-24T08:12:34.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.802Z",
+    "body": "金管會製作七部影片，宣導無障礙友善金融服務、失智者金融支援、防詐騙措施，並鼓勵民眾使用數位支付。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a)"
   }
 ]

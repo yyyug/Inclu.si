@@ -41297,5 +41297,174 @@
     "publishedAt": "2026-12-26T08:00:00.000Z",
     "fetchedAt": "2026-12-26T16:38:59.098Z",
     "body": "Dehob held celebrations for World Disability Day, featuring recreational events and community engagement to support people with disabilities.\n\nRead more from the original source: [news.google.com](http://www.sada-elarab.com/833941)"
+  },
+  {
+    "title": "Accessibility tree",
+    "slug": "accessibility-tree-ab80acc7",
+    "lang": "en",
+    "summary": "An overview of the accessibility tree concept used in web development to represent how assistive technologies interpret page structure.",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility tree",
+      "web development",
+      "ARIA"
+    ],
+    "sourceName": "PPC Land",
+    "sourceUrl": "https://ppc.land/accessibility-tree",
+    "relatedSources": [
+      {
+        "name": "PPC Land",
+        "url": "https://ppc.land/accessibility-tree"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-ab80acc7",
+    "status": "published",
+    "translationOf": "accessibility-tree-zh-ab80acc7",
+    "publishedAt": "2026-12-25T20:36:27.000Z",
+    "fetchedAt": "2026-12-26T20:54:30.912Z",
+    "body": "An overview of the accessibility tree concept used in web development to represent how assistive technologies interpret page structure.\n\nRead more from the original source: [PPC Land](https://ppc.land/accessibility-tree)"
+  },
+  {
+    "title": "wechat-mcp-server 2026.12.25.2",
+    "slug": "wechat-mcp-server-202612252-39555045",
+    "lang": "en",
+    "summary": "A macOS MCP server for WeChat 4.x+ that leverages Apple Vision OCR and Quartz Accessibility input synthesis, enabling automated UI interactions that can be used as assistive technology for users with disabilities.",
+    "category": "digital-a11y",
+    "tags": [
+      "wechat",
+      "mcp",
+      "macOS",
+      "Apple Vision OCR",
+      "Quartz",
+      "Accessibility",
+      "input synthesis",
+      "assistive technology"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/wechat-mcp-server/2026.12.25.2",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/wechat-mcp-server/2026.12.25.2"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-39555045",
+    "status": "published",
+    "translationOf": "wechat-mcp-server-202612252-zh-39555045",
+    "publishedAt": "2026-12-25T19:16:34.000Z",
+    "fetchedAt": "2026-12-26T20:55:40.974Z",
+    "body": "A macOS MCP server for WeChat 4.x+ that leverages Apple Vision OCR and Quartz Accessibility input synthesis, enabling automated UI interactions that can be used as assistive technology for users with disabilities.\n\nRead more from the original source: [Pypi.org](https://pypi.org/project/wechat-mcp-server/2026.12.25.2)"
+  },
+  {
+    "title": "75-year-old wheelchair user found dead in accessible restroom at Kaohsiung park",
+    "slug": "75-year-old-wheelchair-user-found-dead-in-accessible-restroom-at-kaohsiung-park-d7846bd2",
+    "lang": "en",
+    "summary": "A 75-year-old man using a wheelchair was discovered deceased inside an accessible restroom at a park in Kaohsiung's Zuoying district. Authorities are investigating the cause of death.",
+    "category": "physical-design",
+    "tags": [
+      "wheelchair",
+      "accessible restroom",
+      "Kaohsiung",
+      "death investigation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-d7846bd2",
+    "status": "published",
+    "translationOf": "75-year-old-wheelchair-user-found-dead-in-accessible-restroom-at-kaohsiung-park-zh-d7846bd2",
+    "publishedAt": "2026-12-24T22:37:00.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.688Z",
+    "body": "A 75-year-old man using a wheelchair was discovered deceased inside an accessible restroom at a park in Kaohsiung's Zuoying district. Authorities are investigating the cause of death.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a76048bf-8e8b-4562-9c47-697da97acbdd)"
+  },
+  {
+    "title": "Elderly man found dead in accessible park restroom in Kaohsiung",
+    "slug": "elderly-man-found-dead-in-accessible-park-restroom-in-kaohsiung-7c60d252",
+    "lang": "en",
+    "summary": "A 75-year-old man was found lifeless in an accessible restroom at a park in Kaohsiung's Zuoying district; fire and police units responded, and the incident is being examined for foul play.",
+    "category": "physical-design",
+    "tags": [
+      "accessible restroom",
+      "Kaohsiung",
+      "elderly",
+      "investigation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-7c60d252",
+    "status": "published",
+    "translationOf": "elderly-man-found-dead-in-accessible-park-restroom-in-kaohsiung-zh-7c60d252",
+    "publishedAt": "2026-12-24T11:11:48.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.758Z",
+    "body": "A 75-year-old man was found lifeless in an accessible restroom at a park in Kaohsiung's Zuoying district; fire and police units responded, and the incident is being examined for foul play.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4b7cae5-96b3-4686-aba2-0bdb1393fef4)"
+  },
+  {
+    "title": "Financial Authority releases 7 videos on accessible banking and fraud prevention",
+    "slug": "financial-authority-releases-7-videos-on-accessible-banking-and-fraud-prevention-1d22fb9b",
+    "lang": "en",
+    "summary": "Taiwan's Financial Supervisory Commission launched seven promotional videos covering accessible banking services, dementia-friendly financial support, anti‑fraud measures, and encouragement of digital payment adoption.",
+    "category": "assistive-tech",
+    "tags": [
+      "financial accessibility",
+      "dementia",
+      "anti‑fraud",
+      "video campaign",
+      "digital payments"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-1d22fb9b",
+    "status": "published",
+    "translationOf": "financial-authority-releases-7-videos-on-accessible-banking-and-fraud-prevention-zh-1d22fb9b",
+    "publishedAt": "2026-12-24T08:12:34.000Z",
+    "fetchedAt": "2026-12-26T20:56:20.802Z",
+    "body": "Taiwan's Financial Supervisory Commission launched seven promotional videos covering accessible banking services, dementia-friendly financial support, anti‑fraud measures, and encouragement of digital payment adoption.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de5ac87d-c86b-4c31-b0ad-57d09f78c97a)"
   }
 ]
