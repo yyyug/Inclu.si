@@ -43153,5 +43153,73 @@
     "publishedAt": "2026-12-27T09:36:38.000Z",
     "fetchedAt": "2026-12-27T17:06:52.121Z",
     "body": "The article highlights efforts to facilitate the employment of individuals with disabilities through two dedicated platforms named 'Kuwader' and 'Jisour', aimed at improving professional inclusion and accessibility for disabled workers.\n\nRead more from the original source: [news.google.com](https://al-sharq.com/article/27/12/2026/%D8%A7%D9%84%D8%B4%D9%81%D9%84%D8%AD-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D8%B5%D8%AA%D9%8A-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%88%D8%AC%D8%B3%D9%88%D8%B1)"
+  },
+  {
+    "title": "Electronic Information, Communication and Technology Accessibility Standard - Purdue University Northwest",
+    "slug": "electronic-information-communication-and-technology-accessibility-standard-purdu-2e02ceac",
+    "lang": "en",
+    "summary": "Purdue University Northwest published an Accessibility Standard that defines requirements for electronic information, communication and technology to ensure compliance with disability laws and provide inclusive digital experiences. The standard covers web content, software, hardware and digital documents, aligning with WCAG and Section 508 guidelines.",
+    "category": "digital-a11y",
+    "tags": [
+      "digital accessibility",
+      "higher education",
+      "standards",
+      "WCAG",
+      "Section 508"
+    ],
+    "sourceName": "Purdue University Northwest",
+    "sourceUrl": "https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard",
+    "relatedSources": [
+      {
+        "name": "Purdue University Northwest",
+        "url": "https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-2e02ceac",
+    "status": "published",
+    "translationOf": "electronic-information-communication-and-technology-accessibility-standard-purdu-zh-2e02ceac",
+    "publishedAt": "2026-12-22T22:29:21.000Z",
+    "fetchedAt": "2026-12-27T21:27:44.841Z",
+    "body": "Purdue University Northwest published an Accessibility Standard that defines requirements for electronic information, communication and technology to ensure compliance with disability laws and provide inclusive digital experiences. The standard covers web content, software, hardware and digital documents, aligning with WCAG and Section 508 guidelines.\n\nRead more from the original source: [Purdue University Northwest](https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard)"
+  },
+  {
+    "title": "Snow Mountain Accessible Trail Upgraded",
+    "slug": "snow-mountain-accessible-trail-upgraded-b7a674c4",
+    "lang": "en",
+    "summary": "The Taiwan National Park Administration upgraded the Xueba (Snow Mountain) accessible trail, adding a friendly viewing platform at the trail end and linking it with the existing path system, creating a safe, comfortable space for visitors of all ages and mobility levels to enjoy the scenery of Daba Peak and the Saint Ridge line.",
+    "category": "physical-design",
+    "tags": [
+      "accessible trail",
+      "national park",
+      "physical accessibility",
+      "Taiwan",
+      "outdoor recreation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-b7a674c4",
+    "status": "published",
+    "translationOf": "snow-mountain-accessible-trail-upgraded-zh-b7a674c4",
+    "publishedAt": "2026-12-26T12:44:53.000Z",
+    "fetchedAt": "2026-12-27T21:30:07.028Z",
+    "body": "The Taiwan National Park Administration upgraded the Xueba (Snow Mountain) accessible trail, adding a friendly viewing platform at the trail end and linking it with the existing path system, creating a safe, comfortable space for visitors of all ages and mobility levels to enjoy the scenery of Daba Peak and the Saint Ridge line.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf)"
   }
 ]

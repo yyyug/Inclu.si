@@ -43153,5 +43153,73 @@
     "publishedAt": "2026-12-27T09:36:38.000Z",
     "fetchedAt": "2026-12-27T17:06:52.121Z",
     "body": "本文強調透過名為「Kuwader」和「Jisour」的兩個專門平台促進殘障人士就業的舉措，旨在提升職業包容性並改善殘障工作者獲得工作的可及性。\n\n原文來源： [news.google.com](https://al-sharq.com/article/27/12/2026/%D8%A7%D9%84%D8%B4%D9%81%D9%84%D8%AD-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D8%B5%D8%AA%D9%8A-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%88%D8%AC%D8%B3%D9%88%D8%B1)"
+  },
+  {
+    "title": "電子資訊、通訊與科技無障礙標準 - 普渡大學西北分校",
+    "slug": "electronic-information-communication-and-technology-accessibility-standard-purdu-zh-2e02ceac",
+    "lang": "zh-TW",
+    "summary": "普渡大學西北分校制定了一套無障礙標準，規範電子資訊、通訊與科技的可及性，確保符合殘障相關法規，提供包容性的數位體驗，涵蓋網站內容、軟硬體與數位文件，與 WCAG 與 Section 508 相符。",
+    "category": "digital-a11y",
+    "tags": [
+      "digital accessibility",
+      "higher education",
+      "standards",
+      "WCAG",
+      "Section 508"
+    ],
+    "sourceName": "Purdue University Northwest",
+    "sourceUrl": "https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard",
+    "relatedSources": [
+      {
+        "name": "Purdue University Northwest",
+        "url": "https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-2e02ceac",
+    "status": "published",
+    "translationOf": "electronic-information-communication-and-technology-accessibility-standard-purdu-2e02ceac",
+    "publishedAt": "2026-12-22T22:29:21.000Z",
+    "fetchedAt": "2026-12-27T21:27:44.841Z",
+    "body": "普渡大學西北分校制定了一套無障礙標準，規範電子資訊、通訊與科技的可及性，確保符合殘障相關法規，提供包容性的數位體驗，涵蓋網站內容、軟硬體與數位文件，與 WCAG 與 Section 508 相符。\n\n原文來源： [Purdue University Northwest](https://www.pnw.edu/electronic-information-communication-and-technology-accessibility-standard)"
+  },
+  {
+    "title": "雪霸無障礙步道再升級",
+    "slug": "snow-mountain-accessible-trail-upgraded-zh-b7a674c4",
+    "lang": "zh-TW",
+    "summary": "內政部國家公園署提升雪霸國家公園的無障礙步道，於步道終點增設友善觀景平台，串聯既有步道系統，打造安全舒適的空間，讓不同年齡、身體條件及行動能力的遊客皆能欣賞大霸尖山與聖稜線的壯麗景致。",
+    "category": "physical-design",
+    "tags": [
+      "accessible trail",
+      "national park",
+      "physical accessibility",
+      "Taiwan",
+      "outdoor recreation"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-b7a674c4",
+    "status": "published",
+    "translationOf": "snow-mountain-accessible-trail-upgraded-b7a674c4",
+    "publishedAt": "2026-12-26T12:44:53.000Z",
+    "fetchedAt": "2026-12-27T21:30:07.028Z",
+    "body": "內政部國家公園署提升雪霸國家公園的無障礙步道，於步道終點增設友善觀景平台，串聯既有步道系統，打造安全舒適的空間，讓不同年齡、身體條件及行動能力的遊客皆能欣賞大霸尖山與聖稜線的壯麗景致。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fe004002-6066-4272-ac4e-71b15497fabf)"
   }
 ]
