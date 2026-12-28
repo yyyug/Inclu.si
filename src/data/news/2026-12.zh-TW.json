@@ -43730,5 +43730,173 @@
     "publishedAt": "2026-12-27T04:38:27.000Z",
     "fetchedAt": "2026-12-28T19:05:09.381Z",
     "body": "熊本地震後避難所未配備足夠無障礙設施與適用水源，經過身心障礙者中心與NGO爭取才逐步提供，顯示災害應變中對障礙者需求的忽視。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E7%86%8A%E6%9C%AC%E9%9C%87%E7%81%BD-%E9%8C%A2%E5%8C%85%E5%89%A92000%E6%97%A5%E5%9C%93-%E9%9B%BB%E9%8D%8B%E6%95%85%E9%9A%9C%E6%B2%92%E9%8C%A2%E4%BF%AE-%E6%8D%90%E5%8A%A9%E7%99%BD%E7%B1%B3-%E6%80%8E%E9%BA%BC%E7%85%AE-043827126.html)"
+  },
+  {
+    "title": "使用者發現 LibreOffice Writer 可與 NVDA 配合，但 Calc 未朗讀標題",
+    "slug": "listener-finds-libreoffice-writer-works-with-nvda-but-calc-does-not-announce-hea-zh-ea08ab71",
+    "lang": "zh-TW",
+    "summary": "使用者回報 LibreOffice Writer 可與 NVDA 螢幕閱讀器相容，但 LibreOffice Calc 無法朗讀列與欄標題，顯示其可及性仍有不足。",
+    "category": "digital-a11y",
+    "tags": [
+      "LibreOffice",
+      "NVDA",
+      "screen reader",
+      "accessibility"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/listener-finds-libreoffice-writer-works-with-nvda-but-calc-does-not-announce-headings",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/listener-finds-libreoffice-writer-works-with-nvda-but-calc-does-not-announce-headings"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-ea08ab71",
+    "status": "published",
+    "translationOf": "listener-finds-libreoffice-writer-works-with-nvda-but-calc-does-not-announce-hea-ea08ab71",
+    "publishedAt": "2026-12-28T09:02:41.000Z",
+    "fetchedAt": "2026-12-28T19:14:39.334Z",
+    "body": "使用者回報 LibreOffice Writer 可與 NVDA 螢幕閱讀器相容，但 LibreOffice Calc 無法朗讀列與欄標題，顯示其可及性仍有不足。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/listener-finds-libreoffice-writer-works-with-nvda-but-calc-does-not-announce-headings)"
+  },
+  {
+    "title": "2026年12月28日星期一的 Access Information 新聞稿 – 第1099期",
+    "slug": "access-information-news-for-monday-december-28-2026-volume-1099-zh-3af0d0de",
+    "lang": "zh-TW",
+    "summary": "《Access Information》每週新聞稿彙整了2026年12月28日發布的最新殘障可及性新聞、政策更新與資源。",
+    "category": "general",
+    "tags": [
+      "newsletter",
+      "access information",
+      "disability news"
+    ],
+    "sourceName": "accessinformationnews.com",
+    "sourceUrl": "https://accessinformationnews.com/newsletter-12-28-2026",
+    "relatedSources": [
+      {
+        "name": "accessinformationnews.com",
+        "url": "https://accessinformationnews.com/newsletter-12-28-2026"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://accessinformationnews.com/feed",
+    "ingestProvider": "accessinformationnews.com",
+    "clusterId": "cluster-3af0d0de",
+    "status": "published",
+    "translationOf": "access-information-news-for-monday-december-28-2026-volume-1099-3af0d0de",
+    "publishedAt": "2026-12-28T05:05:00.000Z",
+    "fetchedAt": "2026-12-28T19:14:39.409Z",
+    "body": "《Access Information》每週新聞稿彙整了2026年12月28日發布的最新殘障可及性新聞、政策更新與資源。\n\n原文來源： [accessinformationnews.com](https://accessinformationnews.com/newsletter-12-28-2026)"
+  },
+  {
+    "title": "盲人適合利用 AI 自行開發軟體，Mike Calvo 表示",
+    "slug": "blind-people-are-well-placed-to-build-their-own-software-with-ai-says-mike-calvo-zh-434912c8",
+    "lang": "zh-TW",
+    "summary": "Numa Solutions 的 Mike Calvo 說明 AI 工具讓盲人開發者能創作軟體，並提到一位澳洲聽眾正使用這類技術開發遊戲。",
+    "category": "assistive-tech",
+    "tags": [
+      "blind",
+      "AI",
+      "software development",
+      "assistive technology",
+      "inclusive design"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/blind-people-are-well-placed-to-build-their-own-software-with-ai-says-mike-calvo",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/blind-people-are-well-placed-to-build-their-own-software-with-ai-says-mike-calvo"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-434912c8",
+    "status": "published",
+    "translationOf": "blind-people-are-well-placed-to-build-their-own-software-with-ai-says-mike-calvo-434912c8",
+    "publishedAt": "2026-12-28T09:02:08.000Z",
+    "fetchedAt": "2026-12-28T19:15:11.019Z",
+    "body": "Numa Solutions 的 Mike Calvo 說明 AI 工具讓盲人開發者能創作軟體，並提到一位澳洲聽眾正使用這類技術開發遊戲。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/blind-people-are-well-placed-to-build-their-own-software-with-ai-says-mike-calvo)"
+  },
+  {
+    "title": "Petal Feed：Jamie Wallace 為 iPhone 與 Mac 打造具花園主題的無障礙 RSS 閱讀器",
+    "slug": "petal-feed-jamie-wallace-builds-an-accessible-rss-reader-for-iphone-and-mac-with-zh-27b7cc2c",
+    "lang": "zh-TW",
+    "summary": "開發者 Jamie Wallace 推出 Petal Feed，這款 iPhone 與 Mac 的 RSS 閱讀器在發現現有產品無法滿足需求後，加入了多項無障礙功能。",
+    "category": "digital-a11y",
+    "tags": [
+      "RSS",
+      "iPhone",
+      "Mac",
+      "accessibility",
+      "digital",
+      "garden theme"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/petal-feed-jamie-wallace-builds-an-accessible-rss-reader-for-iphone-and-mac-with-a-garden-theme",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/petal-feed-jamie-wallace-builds-an-accessible-rss-reader-for-iphone-and-mac-with-a-garden-theme"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-27b7cc2c",
+    "status": "published",
+    "translationOf": "petal-feed-jamie-wallace-builds-an-accessible-rss-reader-for-iphone-and-mac-with-27b7cc2c",
+    "publishedAt": "2026-12-28T09:01:48.000Z",
+    "fetchedAt": "2026-12-28T19:15:11.081Z",
+    "body": "開發者 Jamie Wallace 推出 Petal Feed，這款 iPhone 與 Mac 的 RSS 閱讀器在發現現有產品無法滿足需求後，加入了多項無障礙功能。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/petal-feed-jamie-wallace-builds-an-accessible-rss-reader-for-iphone-and-mac-with-a-garden-theme)"
+  },
+  {
+    "title": "倫敦聽眾 John 表示盲人應使用 AI 自行開發遊戲",
+    "slug": "listener-john-in-london-says-blind-people-should-build-their-own-games-with-ai-zh-92f69cb0",
+    "lang": "zh-TW",
+    "summary": "一位來自倫敦的聽眾認為盲人玩家應該利用 AI 編程工具自行製作遊戲，而不是依賴為視力正常者設計的遊戲改編版。",
+    "category": "assistive-tech",
+    "tags": [
+      "blind",
+      "AI",
+      "game development",
+      "accessibility",
+      "self‑advocacy"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/listener-john-in-london-says-blind-people-should-build-their-own-games-with-ai",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/listener-john-in-london-says-blind-people-should-build-their-own-games-with-ai"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-92f69cb0",
+    "status": "published",
+    "translationOf": "listener-john-in-london-says-blind-people-should-build-their-own-games-with-ai-92f69cb0",
+    "publishedAt": "2026-12-28T09:01:27.000Z",
+    "fetchedAt": "2026-12-28T19:15:11.140Z",
+    "body": "一位來自倫敦的聽眾認為盲人玩家應該利用 AI 編程工具自行製作遊戲，而不是依賴為視力正常者設計的遊戲改編版。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/listener-john-in-london-says-blind-people-should-build-their-own-games-with-ai)"
   }
 ]
