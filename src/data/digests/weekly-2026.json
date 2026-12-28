@@ -11448,5 +11448,524 @@
         }
       ]
     }
+  },
+  "2026-W52": {
+    "range": {
+      "start": "2026-12-21",
+      "end": "2026-12-27"
+    },
+    "generatedAt": "2026-12-28T19:08:56.131Z",
+    "en": {
+      "title": "Global Accessibility Week: Policy Breakthroughs, AI Innovations, and Urban Inclusion",
+      "summary": "This week saw a surge in global disability policy as Egypt launched its first national empowerment strategy and Kuwait accelerated digital accessibility protocols. Concurrently, technological advances highlighted the integration of AI, including new real-time video tools for blind users and comprehensive reports on algorithmic discrimination. While these systemic improvements marked significant progress, visible failures in urban design and airline services continued to underscore the urgent need for consistent inclusion.",
+      "highlights": [
+        {
+          "title": "CERMI Launches Web Platform with 40 Recommendations on AI and Disability Rights",
+          "slug": "cermi-launches-web-platform-with-40-recommendations-on-ai-and-disability-rights-752c24f4",
+          "url": "https://www.discapnet.es/noticia/el-cermi-lanza-una-web-sobre-inteligencia-artificial-y-discapacidad-con-40-recomendaciones"
+        },
+        {
+          "title": "Decades after landmark settlement, MBTA touts widespread accessibility upgrades. ‘That’s what we fought 26 years for.’ - The Boston Globe",
+          "slug": "decades-after-landmark-settlement-mbta-touts-widespread-accessibility-upgrades-t-b4588685",
+          "url": "https://www.bostonglobe.com/2026/12/22/metro/mbta-accessibility-settlement-documentary"
+        },
+        {
+          "title": "Egypt Launches First National Strategy for Empowering People with Disabilities",
+          "slug": "egypt-launches-first-national-strategy-for-empowering-people-with-disabilities-1573021c",
+          "url": "https://gate.ahram.org.eg/News/6036839.aspx"
+        },
+        {
+          "title": "Kuwait Accelerates Digital Transformation and Electronic Integration for Disability Services",
+          "slug": "kuwait-accelerates-digital-transformation-and-electronic-integration-for-disabil-10f7198d",
+          "url": "https://www.aljarida.com/article/154448"
+        },
+        {
+          "title": "Loans for Persons with Disabilities: General Directorate for Employment Enhancement Clarifies Details",
+          "slug": "loans-for-persons-with-disabilities-general-directorate-for-employment-enhanceme-9f7b2c72",
+          "url": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%82%D8%B1%D9%88%D8%B6-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9..-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%A8%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D8%B6%D9%91%D8%AD-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+        },
+        {
+          "title": "On Crutches, Mamdani Discovers New York’s Accessibility Barriers",
+          "slug": "on-crutches-mamdani-discovers-new-yorks-accessibility-barriers-f1e8fb4c",
+          "url": "https://lavocedinewyork.com/en/new-york/2026/12/27/on-crutches-mamdani-discovers-new-yorks-accessibility-barriers"
+        },
+        {
+          "title": "Workforce Minister Promises Penalties for Employers Not Complying with Disability Employment Laws",
+          "slug": "workforce-minister-promises-penalties-for-employers-not-complying-with-disabilit-c72261f1",
+          "url": "https://royanews.tv/news/404572"
+        },
+        {
+          "title": "Be My Eyes and OpenAI Launch Real-Time Live Video AI for Blind Users",
+          "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-76ecddfe",
+          "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+        },
+        {
+          "title": "Decree Enables Early Access to Retirement Funds for Families of Disabled Children",
+          "slug": "decree-enables-early-access-to-retirement-funds-for-families-of-disabled-childre-345b802e",
+          "url": "https://www.la-croix.com/societe/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-epargne-retraite-20261227"
+        },
+        {
+          "title": "Egypt Finalizes Guidelines for Hiring Teachers with Disabilities",
+          "slug": "egypt-finalizes-guidelines-for-hiring-teachers-with-disabilities-87c78e75",
+          "url": "https://asdmag.org/archives/71220"
+        },
+        {
+          "title": "French Social Security Launches National Campaign to Report Healthcare Access Barriers for Disabled Patients",
+          "slug": "french-social-security-launches-national-campaign-to-report-healthcare-access-ba-bdabc175",
+          "url": "https://informations.handicap.fr/a-handicap-signalez-vos-difficultes-d-acces-aux-soins-40141.php"
+        },
+        {
+          "title": "Marrakech Initiative Invests in 142 Projects for People with Disabilities",
+          "slug": "marrakech-initiative-invests-in-142-projects-for-people-with-disabilities-14702cf6",
+          "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%83%D9%86%D8%A7%D8%B3-142-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%82%D8%AF%D8%B1%D9%87-107"
+        },
+        {
+          "title": "New Protocol on Disability Coverage in Media Includes Training for Journalists",
+          "slug": "new-protocol-on-disability-coverage-in-media-includes-training-for-journalists-a24087fb",
+          "url": "https://www.almasryalyoum.com/news/details/4447726"
+        },
+        {
+          "title": "Rights, not gifts: 12 ways the European Union guarantees disability rights",
+          "slug": "rights-not-gifts-12-ways-the-european-union-guarantees-disability-rights-df5258d6",
+          "url": "https://www.edf-feph.org/rights-not-gifts-12-ways-the-european-union-guarantees-disability-rights"
+        },
+        {
+          "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+          "slug": "adam-told-jetstar-days-in-advance-that-he-was-travelling-with-a-mobility-scooter-b06c58a4",
+          "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia"
+        },
+        {
+          "title": "Challenges at the Paris MDPH: Balancing Quality and Speed in Disability Rights Administration",
+          "slug": "challenges-at-the-paris-mdph-balancing-quality-and-speed-in-disability-rights-ad-279be12b",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/a-la-mdph-de-paris-porte-d-acces-aux-droits-lies-au-handicap-on-nous-attribue-beaucoup-de-maux-sur-lesquels-nous-n-avons-pas-la-main_6825084_3224.html"
+        },
+        {
+          "title": "In-Process 21st December 2026",
+          "slug": "in-process-21st-december-2026-d6af3950",
+          "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+        },
+        {
+          "title": "Innovation Eases Public Restroom Use for Visually Impaired Individuals",
+          "slug": "innovation-eases-public-restroom-use-for-visually-impaired-individuals-0d25fc45",
+          "url": "https://www.youm7.com/story/2026/12/25/%D8%A8%D8%AF%D9%84%D9%8B%D8%A7-%D9%85%D9%86-%D8%B7%D9%84%D8%A8-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D9%8A%D8%B3%D9%87%D9%84-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA/7665850"
+        },
+        {
+          "title": "Inside Amazon’s Alexa Tablet 12 Pro: From Vibe‑Coded Demo to Launch",
+          "slug": "inside-amazons-alexa-tablet-12-pro-from-vibecoded-demo-to-launch-4cb7213a",
+          "url": "https://doubletaponair.com/inside-amazons-alexa-tablet-12-pro-from-vibe-coded-demo-to-launch"
+        },
+        {
+          "title": "Oman Launches Sign Language App and Visual Contact Center for Deaf Citizens",
+          "slug": "oman-launches-sign-language-app-and-visual-contact-center-for-deaf-citizens-3b7072cd",
+          "url": "https://www.omandaily.om/article/1217828"
+        },
+        {
+          "title": "Special Facilities for People with Disabilities and the Elderly at Al-Masjid Al-Haram",
+          "slug": "special-facilities-for-people-with-disabilities-and-the-elderly-at-al-masjid-al--8abc6bd4",
+          "url": "https://barlamane.com/%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%84"
+        },
+        {
+          "title": "BlindShell adds Farkle dice game and updated public transport app to Classic 2 and 3",
+          "slug": "blindshell-adds-farkle-dice-game-and-updated-public-transport-app-to-classic-2-a-4eb7a9b5",
+          "url": "https://doubletaponair.com/blindshell-adds-farkle-dice-game-and-updated-public-transport-app-to-classic-2-and-3"
+        },
+        {
+          "title": "Cairo Governor: Empowering People with Disabilities Is an Inherent Right and National Responsibility",
+          "slug": "cairo-governor-empowering-people-with-disabilities-is-an-inherent-right-and-nati-053f093d",
+          "url": "https://asdmag.org/archives/71070"
+        },
+        {
+          "title": "Home Accessibility Tax Credit Could Gain a $1,000 Flat-Claim Option",
+          "slug": "home-accessibility-tax-credit-could-gain-a-1000-flat-claim-option-e08f0469",
+          "url": "https://kalkine.ca/education/tax-insights/home-accessibility-tax-credit-could-gain-a-1000-flat-claim-option"
+        },
+        {
+          "title": "Makkah Enhances Service Systems for Seniors and Persons with Disabilities at the Grand Mosque",
+          "slug": "makkah-enhances-service-systems-for-seniors-and-persons-with-disabilities-at-the-f13a96ba",
+          "url": "https://2m.ma/ar/news/%D9%85%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D9%85%D8%A9-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-20261226"
+        },
+        {
+          "title": "National Disability Council Reviews Legislative Advances in Rights and Accessibility",
+          "slug": "national-disability-council-reviews-legislative-advances-in-rights-and-accessibi-ca36da66",
+          "url": "https://www.discapnet.es/noticia/el-consejo-nacional-de-la-discapacidad-hace-balance-de-la-legislatura-y-destaca-los-avances"
+        },
+        {
+          "title": "Specific Requirements for Licensing Centers Serving Persons with Disabilities",
+          "slug": "specific-requirements-for-licensing-centers-serving-persons-with-disabilities-aa08787a",
+          "url": "https://www.raya.com/2026/12/21/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D8%B7%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "Za'atari Camp Accessible Infrastructure Promotes Inclusion of People with Disabilities",
+          "slug": "zaatari-camp-accessible-infrastructure-promotes-inclusion-of-people-with-disabil-a66daf37",
+          "url": "http://ammannet.net/%D8%B5%D9%88%D8%AA-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%8A%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B2%D8%B9%D8%AA%D8%B1%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "Disability Fund and International Handicap Org Hold World Disability Day Event in Aden",
+          "slug": "disability-fund-and-international-handicap-org-hold-world-disability-day-event-i-4ac2821f",
+          "url": "https://asdmag.org/archives/71082"
+        },
+        {
+          "title": "Distribution of Wheelchairs and Assistive Devices for Persons with Disabilities in Beni Suef",
+          "slug": "distribution-of-wheelchairs-and-assistive-devices-for-persons-with-disabilities--05ad4d25",
+          "url": "https://www.elbalad.news/7231376"
+        },
+        {
+          "title": "Gaza Report: Disability and Israeli Restrictions Hinder Children's Dreams",
+          "slug": "gaza-report-disability-and-israeli-restrictions-hinder-childrens-dreams-2cdceef7",
+          "url": "https://www.aa.com.tr/ar/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86/%D8%BA%D8%B2%D8%A9-%D8%B7%D9%81%D9%88%D9%84%D8%A9-%D8%AA%D9%83%D8%A8%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D9%82%D9%8A%D9%88%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%82%D9%84-%D8%AD%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D9%8A-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1/4169365"
+        },
+        {
+          "title": "Health system is failing people with intellectual disabilities",
+          "slug": "health-system-is-failing-people-with-intellectual-disabilities-8bef66fe",
+          "url": "https://disabilityinsider.com/2026/12/22/health/health-system-is-failing-people-with-intellectual-disabilities"
+        },
+        {
+          "title": "ONCE Foundation Allocates €1M to Support Disabled Individuals in Entering Public Employment",
+          "slug": "once-foundation-allocates-1m-to-support-disabled-individuals-in-entering-public--53651576",
+          "url": "https://www.discapnet.es/noticia/fundacion-once-destina-un-millon-de-euros-facilitar-el-acceso-al-empleo-publico-de-personas"
+        },
+        {
+          "title": "Paralympic Sprinter John McFall Pursues Historic Orbital Mission",
+          "slug": "paralympic-sprinter-john-mcfall-pursues-historic-orbital-mission-859fbc0f",
+          "url": "https://informations.handicap.fr/a-john-mcfall-pionnier-du-handicap-dans-l-espace-40157.php"
+        },
+        {
+          "title": "Top Android and iOS Apps for Disability Assistance in 2027",
+          "slug": "top-android-and-ios-apps-for-disability-assistance-in-2027-5d65c27e",
+          "url": "https://asdmag.org/archives/71239"
+        },
+        {
+          "title": "Beni Sue Distributes 16 Assistive Devices for People with Disabilities During World Day Celebrations",
+          "slug": "beni-sue-distributes-16-assistive-devices-for-people-with-disabilities-during-wo-de9bc214",
+          "url": "https://www.almasryalyoum.com/news/details/4448215"
+        },
+        {
+          "title": "Disability Council Discusses Obstacles to Integrated Service Card Issuance",
+          "slug": "disability-council-discusses-obstacles-to-integrated-service-card-issuance-589e7132",
+          "url": "https://almalnews.com/2155932/%D9%85%D8%AC%D9%84%D8%B3-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B9%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "Distribution of Assistive Devices and Medical Earbuds to Disabled Individuals in Kafr El-Sheikh",
+          "slug": "distribution-of-assistive-devices-and-medical-earbuds-to-disabled-individuals-in-71a7d439",
+          "url": "https://gate.ahram.org.eg/News/6039174.aspx"
+        },
+        {
+          "title": "Saudi Arabia Provides 753 Projects Supporting 3 Million People with Disabilities Across 41 Countries",
+          "slug": "saudi-arabia-provides-753-projects-supporting-3-million-people-with-disabilities-f28a1f3e",
+          "url": "https://asdmag.org/archives/71247"
+        },
+        {
+          "title": "Saudi Minister of Justice Commended for Inclusive Gesture Toward Visually Impaired Lawyer",
+          "slug": "saudi-minister-of-justice-commended-for-inclusive-gesture-toward-visually-impair-44a5e0c2",
+          "url": "https://asdmag.org/archives/71095"
+        },
+        {
+          "title": "The Black Veil creator Simon Machin rewrote his audio drama to get its blind heroine right",
+          "slug": "the-black-veil-creator-simon-machin-rewrote-his-audio-drama-to-get-its-blind-her-b960cf57",
+          "url": "https://doubletaponair.com/the-black-veil-creator-simon-machin-rewrote-his-audio-drama-to-get-its-blind-heroine-right"
+        },
+        {
+          "title": "Zero-Shot Models Missed Most Accessibility Barriers in Saudi Street Images - Bioengineer.org",
+          "slug": "zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images-bioen-2c4837c6",
+          "url": "https://bioengineer.org/zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images"
+        },
+        {
+          "title": "Final Fantasy Resonance's producer says modern action RPGs have an accessibility problem",
+          "slug": "final-fantasy-resonances-producer-says-modern-action-rpgs-have-an-accessibility--cad607fe",
+          "url": "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility"
+        },
+        {
+          "title": "Health Ministry Trains 35 Dentists in Sign Language to Improve Communication with Deaf Patients",
+          "slug": "health-ministry-trains-35-dentists-in-sign-language-to-improve-communication-wit-0a05dfc7",
+          "url": "https://www.youm7.com/story/2026/12/25/%C2%AB%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%C2%BB-%D8%AA%D8%AF%D8%B1%D8%A8-35-%D8%B7%D8%A8%D9%8A%D8%A8-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9-%D9%84%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84/7668523"
+        },
+        {
+          "title": "Parents Association of Persons with Disabilities Showcases Efforts in Empowerment and Future Opportunities",
+          "slug": "parents-association-of-persons-with-disabilities-showcases-efforts-in-empowermen-a6d0c19a",
+          "url": "https://www.okaz.com.sa/people-situations/na/2281757"
+        },
+        {
+          "title": "Person with Visual Impairment Complains of Lack of Job Opportunities; Labor Ministry Vows to Penalize Non-compliant Employers",
+          "slug": "person-with-visual-impairment-complains-of-lack-of-job-opportunities-labor-minis-ffbd6399",
+          "url": "https://royanews.tv/news/404572/%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B4%D9%83%D9%88-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%B9%D9%85%D9%84..-%D9%88%22%D8%A7%D9%84%D8%B9%D9%85%D9%84%22-%D8%AA%D8%A4%D9%83%D8%AF%3A-%D8%B3%D9%86%D8%B9%D8%A7%D9%82%D8%A8-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D8%B2%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86"
+        },
+        {
+          "title": "State of Accessibility in Theme Parks",
+          "slug": "state-of-accessibility-in-theme-parks-1195c5d2",
+          "url": "https://informations.handicap.fr/a-ou-en-est-l-accessibilite-des-parcs-d-attractions-40156.php"
+        },
+        {
+          "title": "Tips for a Successful Christmas When Living with a Disability",
+          "slug": "tips-for-a-successful-christmas-when-living-with-a-disability-3a5c2fd9",
+          "url": "https://informations.handicap.fr/a-handicap-les-cles-pour-un-noel-reussi-37515.php"
+        },
+        {
+          "title": "Two wheelchair users, two very different cruise experiences - USA Today",
+          "slug": "two-wheelchair-users-two-very-different-cruise-experiences-usa-today-d00c873d",
+          "url": "https://www.usatoday.com/story/travel/cruises/2026/12/22/accessibility-differences-cruise-confidential/92946814007"
+        },
+        {
+          "title": "2,204 Vehicles Caught Illegally Parking in Designated Spaces for People with Disabilities in Saudi Arabia",
+          "slug": "2204-vehicles-caught-illegally-parking-in-designated-spaces-for-people-with-disa-a55b572c",
+          "url": "https://saudiauto.com.sa/%D8%B6%D8%A8%D8%B7-2204-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%86%D8%AA%D9%87%D9%83-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%82%D9%81-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84"
+        }
+      ]
+    },
+    "zh-TW": {
+      "title": "全球無障礙週：政策突破、AI 創新與城市包容性進展",
+      "summary": "本週全球無障礙政策顯著推進，埃及發布首個國家賦能戰略，科威特加速數位轉型，多國加強就業執法。技術領域聚焦人工智慧應用，推出即時視訊輔助服務並發布評估算法歧視風險報告。儘管系統性進步明顯，城市設計缺陷與航空服務事故仍凸顯包容性落實的急迫需求。",
+      "highlights": [
+        {
+          "title": "CERMI 推出關乎人工智能與身心障礙者權利網站，提出40項建議",
+          "slug": "cermi-launches-web-platform-with-40-recommendations-on-ai-and-disability-rights-zh-752c24f4",
+          "url": "https://www.discapnet.es/noticia/el-cermi-lanza-una-web-sobre-inteligencia-artificial-y-discapacidad-con-40-recomendaciones"
+        },
+        {
+          "title": "多年後的里程碑和解，MBTA 推出廣泛無障礙升級——「這就是我們奮鬥 26 年的成果」 - 波士頓環球報",
+          "slug": "decades-after-landmark-settlement-mbta-touts-widespread-accessibility-upgrades-t-zh-b4588685",
+          "url": "https://www.bostonglobe.com/2026/12/22/metro/mbta-accessibility-settlement-documentary"
+        },
+        {
+          "title": "埃及发布首个国家残障人士赋能战略",
+          "slug": "egypt-launches-first-national-strategy-for-empowering-people-with-disabilities-zh-1573021c",
+          "url": "https://gate.ahram.org.eg/News/6036839.aspx"
+        },
+        {
+          "title": "科威特加速残疾人服务数字化转型与电子整合",
+          "slug": "kuwait-accelerates-digital-transformation-and-electronic-integration-for-disabil-zh-10f7198d",
+          "url": "https://www.aljarida.com/article/154448"
+        },
+        {
+          "title": "向殘疾人士提供貸款：促進就業總署澄清相關細節",
+          "slug": "loans-for-persons-with-disabilities-general-directorate-for-employment-enhanceme-zh-9f7b2c72",
+          "url": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%82%D8%B1%D9%88%D8%B6-%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9..-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%A8%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D8%B6%D9%91%D8%AD-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+        },
+        {
+          "title": "拄拐行走的Mamdani發現紐約的無障礙障礙",
+          "slug": "on-crutches-mamdani-discovers-new-yorks-accessibility-barriers-zh-f1e8fb4c",
+          "url": "https://lavocedinewyork.com/en/new-york/2026/12/27/on-crutches-mamdani-discovers-new-yorks-accessibility-barriers"
+        },
+        {
+          "title": "勞工部長承諾將懲罰未遵守殘障就業法律的雇主",
+          "slug": "workforce-minister-promises-penalties-for-employers-not-complying-with-disabilit-zh-c72261f1",
+          "url": "https://royanews.tv/news/404572"
+        },
+        {
+          "title": "Be My Eyes 與 OpenAI 為盲人推出即時視訊 AI 服務",
+          "slug": "be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users-zh-76ecddfe",
+          "url": "https://doubletaponair.com/be-my-eyes-and-openai-launch-real-time-live-video-ai-for-blind-users"
+        },
+        {
+          "title": "法令允許殘障兒童家庭提前支取退休儲蓄",
+          "slug": "decree-enables-early-access-to-retirement-funds-for-families-of-disabled-childre-zh-345b802e",
+          "url": "https://www.la-croix.com/societe/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-epargne-retraite-20261227"
+        },
+        {
+          "title": "埃及确定雇佣残障教师的准则",
+          "slug": "egypt-finalizes-guidelines-for-hiring-teachers-with-disabilities-zh-87c78e75",
+          "url": "https://asdmag.org/archives/71220"
+        },
+        {
+          "title": "埃及統計局建立合作支持残障人士權益",
+          "slug": "egypts-general-authority-of-statistics-partners-to-support-rights-of-persons-wit-zh-87fb7072",
+          "url": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D9%86-%D8%A3%D8%AC%D9%84-%D8%A7%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B4%D8%AF-%D9%85%D9%86%D8%B5%D8%A7%D8%AA%D9%87%D8%A7-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2%D9%87%D8%A7-%D9%84%D8%AF%D8%B9%D9%85-%D8%AD%D9%82%D9%88%D9%82-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "法國社保啟動全國運動，鼓勵殘疾患者反饋就醫障礙",
+          "slug": "french-social-security-launches-national-campaign-to-report-healthcare-access-ba-zh-bdabc175",
+          "url": "https://informations.handicap.fr/a-handicap-signalez-vos-difficultes-d-acces-aux-soins-40141.php"
+        },
+        {
+          "title": "馬拉喀什國家人力發展倡議為殘疾人士資助142個項目",
+          "slug": "marrakech-initiative-invests-in-142-projects-for-people-with-disabilities-zh-14702cf6",
+          "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%83%D9%86%D8%A7%D8%B3-142-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%82%D8%AF%D8%B1%D9%87-107"
+        },
+        {
+          "title": "權利，而非禮物：歐盟保障身心障礙權益的12種方式",
+          "slug": "rights-not-gifts-12-ways-the-european-union-guarantees-disability-rights-zh-df5258d6",
+          "url": "https://www.edf-feph.org/rights-not-gifts-12-ways-the-european-union-guarantees-disability-rights"
+        },
+        {
+          "title": "Adam 事先告知捷星他將搭乘行動代步車，員工失誤導致他被困在登機橋上",
+          "slug": "adam-told-jetstar-days-in-advance-that-he-was-travelling-with-a-mobility-scooter-zh-b06c58a4",
+          "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia"
+        },
+        {
+          "title": "NVDA 2026.3.3 版即將發布",
+          "slug": "in-process-21st-december-2026-zh-d6af3950",
+          "url": "https://www.nvaccess.org/post/in-process-21st-december-2026"
+        },
+        {
+          "title": "創新協助視障人士獨立使用公共廁所",
+          "slug": "innovation-eases-public-restroom-use-for-visually-impaired-individuals-zh-0d25fc45",
+          "url": "https://www.youm7.com/story/2026/12/25/%D8%A8%D8%AF%D9%84%D9%8B%D8%A7-%D9%85%D9%86-%D8%B7%D9%84%D8%A8-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D9%8A%D8%B3%D9%87%D9%84-%D9%84%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA/7665850"
+        },
+        {
+          "title": "深入了解亞馬遜 Alexa 平板 12 Pro：從概念演示到正式發布",
+          "slug": "inside-amazons-alexa-tablet-12-pro-from-vibecoded-demo-to-launch-zh-4cb7213a",
+          "url": "https://doubletaponair.com/inside-amazons-alexa-tablet-12-pro-from-vibe-coded-demo-to-launch"
+        },
+        {
+          "title": "聯合國身心障礙者權利公約執行委員會召開第六次會議",
+          "slug": "meeting-of-the-national-committee-on-the-implementation-of-the-crpd-zh-14e1f8f3",
+          "url": "https://sarmad.com/359966"
+        },
+        {
+          "title": "阿曼推出手语应用程序及视觉通讯中心，服务听障人士",
+          "slug": "oman-launches-sign-language-app-and-visual-contact-center-for-deaf-citizens-zh-3b7072cd",
+          "url": "https://www.omandaily.om/article/1217828"
+        },
+        {
+          "title": "麥加禁寺為殘障人士及長者提供特殊便利措施",
+          "slug": "special-facilities-for-people-with-disabilities-and-the-elderly-at-al-masjid-al--zh-8abc6bd4",
+          "url": "https://barlamane.com/%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%84"
+        },
+        {
+          "title": "BlindShell 為 Classic 2 與 Classic 3 鍵盤手機推出 Farkle 骰子遊戲及更新的公共交通應用程式",
+          "slug": "blindshell-adds-farkle-dice-game-and-updated-public-transport-app-to-classic-2-a-zh-4eb7a9b5",
+          "url": "https://doubletaponair.com/blindshell-adds-farkle-dice-game-and-updated-public-transport-app-to-classic-2-and-3"
+        },
+        {
+          "title": "开罗省省长：赋权残障人士是固有权利与国家责任",
+          "slug": "cairo-governor-empowering-people-with-disabilities-is-an-inherent-right-and-nati-zh-053f093d",
+          "url": "https://asdmag.org/archives/71070"
+        },
+        {
+          "title": "法國小姐大賽關注残障議題",
+          "slug": "disability-spotlight-at-the-miss-france-pageant-zh-b1c02c6c",
+          "url": "https://informations.handicap.fr/a-quand-le-handicap-s-invite-a-miss-france-40159.php"
+        },
+        {
+          "title": "麥加强化先知寺针对老年人及残障人士的服务体系",
+          "slug": "makkah-enhances-service-systems-for-seniors-and-persons-with-disabilities-at-the-zh-f13a96ba",
+          "url": "https://2m.ma/ar/news/%D9%85%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D9%85%D8%A9-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-20261226"
+        },
+        {
+          "title": "國家殘疾委員會回顧立法權益與無障礙進展",
+          "slug": "national-disability-council-reviews-legislative-advances-in-rights-and-accessibi-zh-ca36da66",
+          "url": "https://www.discapnet.es/noticia/el-consejo-nacional-de-la-discapacidad-hace-balance-de-la-legislatura-y-destaca-los-avances"
+        },
+        {
+          "title": "服務殘障人士中心發牌的特定要求",
+          "slug": "specific-requirements-for-licensing-centers-serving-persons-with-disabilities-zh-aa08787a",
+          "url": "https://www.raya.com/2026/12/21/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D8%B7%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "扎塔里難民營無障礙基礎設施促進殘疾人融合",
+          "slug": "zaatari-camp-accessible-infrastructure-promotes-inclusion-of-people-with-disabil-zh-a66daf37",
+          "url": "http://ammannet.net/%D8%B5%D9%88%D8%AA-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%8A%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B2%D8%B9%D8%AA%D8%B1%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D9%85%D8%AC-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "亚丁：残疾人护理基金与国际残障组织举办世界残疾人日庆祝活动",
+          "slug": "disability-fund-and-international-handicap-org-hold-world-disability-day-event-i-zh-4ac2821f",
+          "url": "https://asdmag.org/archives/71082"
+        },
+        {
+          "title": "向吉茲拉省弱勢群體交付輔助設備及醫療耳機",
+          "slug": "distribution-of-assistive-devices-and-medical-earbuds-to-disabled-individuals-in-zh-71a7d439",
+          "url": "https://gate.ahram.org.eg/News/6039174.aspx"
+        },
+        {
+          "title": "在貝尼蘇艾夫向殘障人士分發輪椅及輔助器具",
+          "slug": "distribution-of-wheelchairs-and-assistive-devices-for-persons-with-disabilities--zh-05ad4d25",
+          "url": "https://www.elbalad.news/7231376"
+        },
+        {
+          "title": "醫療系統未能照顧智障人士",
+          "slug": "health-system-is-failing-people-with-intellectual-disabilities-zh-8bef66fe",
+          "url": "https://disabilityinsider.com/2026/12/22/health/health-system-is-failing-people-with-intellectual-disabilities"
+        },
+        {
+          "title": "西班牙ONCE基金會撥出百萬元支持殘障人士進入公共部門就業",
+          "slug": "once-foundation-allocates-1m-to-support-disabled-individuals-in-entering-public--zh-53651576",
+          "url": "https://www.discapnet.es/noticia/fundacion-once-destina-un-millon-de-euros-facilitar-el-acceso-al-empleo-publico-de-personas"
+        },
+        {
+          "title": "前残奧短跑運動員 John McFall 追求史詩級軌道任務",
+          "slug": "paralympic-sprinter-john-mcfall-pursues-historic-orbital-mission-zh-859fbc0f",
+          "url": "https://informations.handicap.fr/a-john-mcfall-pionnier-du-handicap-dans-l-espace-40157.php"
+        },
+        {
+          "title": "2027年最佳Android和iOS障礙輔助應用程式指南",
+          "slug": "top-android-and-ios-apps-for-disability-assistance-in-2027-zh-5d65c27e",
+          "url": "https://asdmag.org/archives/71239"
+        },
+        {
+          "title": "殘疾人委員會討論發行綜合服務卡的障礙",
+          "slug": "disability-council-discusses-obstacles-to-integrated-service-card-issuance-zh-589e7132",
+          "url": "https://almalnews.com/2155932/%D9%85%D8%AC%D9%84%D8%B3-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B9%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9"
+        },
+        {
+          "title": "衛生部培訓35名牙醫學習手語，改善與聽障患者溝通",
+          "slug": "health-ministry-trains-35-dentists-in-sign-language-to-improve-communication-wit-zh-0a05dfc7",
+          "url": "https://www.youm7.com/story/2026/12/25/%C2%AB%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%C2%BB-%D8%AA%D8%AF%D8%B1%D8%A8-35-%D8%B7%D8%A8%D9%8A%D8%A8-%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9-%D9%84%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84/7668523"
+        },
+        {
+          "title": "沙烏地阿拉伯提供753個項目支持41國300萬名殘障人士",
+          "slug": "saudi-arabia-provides-753-projects-supporting-3-million-people-with-disabilities-zh-f28a1f3e",
+          "url": "https://asdmag.org/archives/71247"
+        },
+        {
+          "title": "沙特司法部長因對視障律師的包容性舉措獲讚",
+          "slug": "saudi-minister-of-justice-commended-for-inclusive-gesture-toward-visually-impair-zh-44a5e0c2",
+          "url": "https://asdmag.org/archives/71095"
+        },
+        {
+          "title": "《黑色面紗》創作者 Simon Machin 為盲人女主角重新編寫音頻劇",
+          "slug": "the-black-veil-creator-simon-machin-rewrote-his-audio-drama-to-get-its-blind-her-zh-b960cf57",
+          "url": "https://doubletaponair.com/the-black-veil-creator-simon-machin-rewrote-his-audio-drama-to-get-its-blind-heroine-right"
+        },
+        {
+          "title": "殘障人士過一個順利聖誕節的實用建議",
+          "slug": "tips-for-a-successful-christmas-when-living-with-a-disability-zh-3a5c2fd9",
+          "url": "https://informations.handicap.fr/a-handicap-les-cles-pour-un-noel-reussi-37515.php"
+        },
+        {
+          "title": "零樣本模型錯過沙烏地街道圖像中的大多數無障礙障礙",
+          "slug": "zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images-bioen-zh-2c4837c6",
+          "url": "https://bioengineer.org/zero-shot-models-missed-most-accessibility-barriers-in-saudi-street-images"
+        },
+        {
+          "title": "沙烏地阿拉伯查獲2204輛汽車非法佔用殘障人士專用車位",
+          "slug": "2204-vehicles-caught-illegally-parking-in-designated-spaces-for-people-with-disa-zh-a55b572c",
+          "url": "https://saudiauto.com.sa/%D8%B6%D8%A8%D8%B7-2204-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%86%D8%AA%D9%87%D9%83-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%82%D9%81-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84"
+        },
+        {
+          "title": "亞丁兩慈善機構為聽障人士舉辦經濟賦權培訓",
+          "slug": "charities-in-aden-launch-economic-empowerment-training-for-deaf-individuals-zh-df06096d",
+          "url": "https://asdmag.org/archives/71214"
+        },
+        {
+          "title": "《最終幻想共鳴》製作人指出現代動作 RPG 存在無障礙問題",
+          "slug": "final-fantasy-resonances-producer-says-modern-action-rpgs-have-an-accessibility--zh-cad607fe",
+          "url": "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility"
+        },
+        {
+          "title": "残障人士父母协会展示赋能举措并拓展未来机会",
+          "slug": "parents-association-of-persons-with-disabilities-showcases-efforts-in-empowermen-zh-a6d0c19a",
+          "url": "https://www.okaz.com.sa/people-situations/na/2281757"
+        },
+        {
+          "title": "視障人士抱怨缺乏工作機會；勞動部承諾懲處未遵守法律的僱主",
+          "slug": "person-with-visual-impairment-complains-of-lack-of-job-opportunities-labor-minis-zh-ffbd6399",
+          "url": "https://royanews.tv/news/404572/%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B4%D9%83%D9%88-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%B9%D9%85%D9%84..-%D9%88%22%D8%A7%D9%84%D8%B9%D9%85%D9%84%22-%D8%AA%D8%A4%D9%83%D8%AF%3A-%D8%B3%D9%86%D8%B9%D8%A7%D9%82%D8%A8-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D8%B2%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86"
+        },
+        {
+          "title": "主題樂園的無障礙通行狀況",
+          "slug": "state-of-accessibility-in-theme-parks-zh-1195c5d2",
+          "url": "https://informations.handicap.fr/a-ou-en-est-l-accessibilite-des-parcs-d-attractions-40156.php"
+        },
+        {
+          "title": "兩位輪椅使用者，截然不同的郵輪體驗 - USA Today",
+          "slug": "two-wheelchair-users-two-very-different-cruise-experiences-usa-today-zh-d00c873d",
+          "url": "https://www.usatoday.com/story/travel/cruises/2026/12/22/accessibility-differences-cruise-confidential/92946814007"
+        },
+        {
+          "title": "ADA Title II 合規的五大高風險文件類型",
+          "slug": "5-high-risk-document-types-for-ada-title-ii-compliance-zh-9cd12e20",
+          "url": "https://theaccessibilityguy.com/5-high-risk-document-types-for-ada-title-ii-compliance"
+        }
+      ]
+    }
   }
 }
