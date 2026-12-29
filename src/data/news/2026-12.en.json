@@ -45355,5 +45355,709 @@
     "publishedAt": "2026-12-29T09:00:54.000Z",
     "fetchedAt": "2026-12-29T16:38:10.311Z",
     "body": "Blind UCL master's student Talha is seeking funding assistance to complete his postgraduate degree, highlighting financial barriers faced by students with visual impairments.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/blind-masters-student-talha-asks-for-help-to-fund-the-rest-of-a-postgraduate-degree)"
+  },
+  {
+    "title": "France Extends Validity of Old Disability Cards to Prevent Rights Disruption",
+    "slug": "france-extends-validity-of-old-disability-cards-to-prevent-rights-disruption-ce043d34",
+    "lang": "en",
+    "summary": "The French government has announced a tolerance measure effective January 1, 2027, allowing nearly 110,000 individuals to continue using their old disability, priority, or parking cards instead of the new CMI (Carte de Mobilité Inclusive). This temporary extension aims to ensure a smooth transition and prevent any disruption in benefits for people with disabilities.",
+    "category": "laws-rights",
+    "tags": [
+      "France",
+      "CMI",
+      "Disability Cards",
+      "Policy",
+      "Transition"
+    ],
+    "sourceName": "handicap.fr",
+    "sourceUrl": "https://informations.handicap.fr/a-cmi-la-validite-des-anciennes-cartes-handicap-prolongee-39573.php",
+    "relatedSources": [
+      {
+        "name": "handicap.fr",
+        "url": "https://informations.handicap.fr/a-cmi-la-validite-des-anciennes-cartes-handicap-prolongee-39573.php"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://handicap.fr/rss",
+    "ingestProvider": "handicap.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-ce043d34",
+    "status": "published",
+    "translationOf": "france-extends-validity-of-old-disability-cards-to-prevent-rights-disruption-zh-ce043d34",
+    "publishedAt": "2026-12-29T16:09:14.000Z",
+    "fetchedAt": "2026-12-29T18:16:56.928Z",
+    "body": "The French government has announced a tolerance measure effective January 1, 2027, allowing nearly 110,000 individuals to continue using their old disability, priority, or parking cards instead of the new CMI (Carte de Mobilité Inclusive). This temporary extension aims to ensure a smooth transition and prevent any disruption in benefits for people with disabilities.\n\nRead more from the original source: [handicap.fr](https://informations.handicap.fr/a-cmi-la-validite-des-anciennes-cartes-handicap-prolongee-39573.php)"
+  },
+  {
+    "title": "Accessibility Audit Note: Handling Tab Navigation on Radio Buttons",
+    "slug": "accessibility-audit-note-handling-tab-navigation-on-radio-buttons-be0e3e77",
+    "lang": "en",
+    "summary": "An expert in digital accessibility from access42.net addresses a common user concern: whether it is normal for keyboard tab navigation to move only to the first radio button in a group and skip the subsequent ones. The article clarifies the correct and expected behavior for radio button groups in accessible form design.",
+    "category": "digital-a11y",
+    "tags": [
+      "Keyboard Navigation",
+      "Radio Buttons",
+      "Web Forms",
+      "WCAG",
+      "UX"
+    ],
+    "sourceName": "access42.net",
+    "sourceUrl": "https://access42.net/breves-audit-10-tabulation-boutons-radio",
+    "relatedSources": [
+      {
+        "name": "access42.net",
+        "url": "https://access42.net/breves-audit-10-tabulation-boutons-radio"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://access42.net/feed",
+    "ingestProvider": "access42.net",
+    "originalLang": "fr",
+    "clusterId": "cluster-be0e3e77",
+    "status": "published",
+    "translationOf": "accessibility-audit-note-handling-tab-navigation-on-radio-buttons-zh-be0e3e77",
+    "publishedAt": "2026-12-28T07:42:58.000Z",
+    "fetchedAt": "2026-12-29T18:16:57.008Z",
+    "body": "An expert in digital accessibility from access42.net addresses a common user concern: whether it is normal for keyboard tab navigation to move only to the first radio button in a group and skip the subsequent ones. The article clarifies the correct and expected behavior for radio button groups in accessible form design.\n\nRead more from the original source: [access42.net](https://access42.net/breves-audit-10-tabulation-boutons-radio)"
+  },
+  {
+    "title": "Decree Clarifies Responsibilities of Disability Liaison Officers in Large Companies",
+    "slug": "decree-clarifies-responsibilities-of-disability-liaison-officers-in-large-compan-23458498",
+    "lang": "en",
+    "summary": "Following the publication of a new decree, the specific duties of 'disability liaison officers' (référent handicap) in companies with at least 250 employees have been clarified. Designating such a reference point has been mandatory since May 2019, but this new regulation details their exact missions to support employees with disabilities in the workplace.",
+    "category": "laws-rights",
+    "tags": [
+      "Employment",
+      "Corporate Responsibility",
+      "Legislation",
+      "France",
+      "Workplace Inclusion"
+    ],
+    "sourceName": "lemonde.fr",
+    "sourceUrl": "https://www.lemonde.fr/societe/article/2026/12/29/entreprises-les-missions-du-referent-handicap-precisees-apres-la-publication-d-un-decret_6826254_3224.html",
+    "relatedSources": [
+      {
+        "name": "lemonde.fr",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/29/entreprises-les-missions-du-referent-handicap-precisees-apres-la-publication-d-un-decret_6826254_3224.html"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://www.lemonde.fr/handicap/rss_full.xml",
+    "ingestProvider": "lemonde.fr",
+    "originalLang": "fr",
+    "clusterId": "cluster-23458498",
+    "status": "published",
+    "translationOf": "decree-clarifies-responsibilities-of-disability-liaison-officers-in-large-compan-zh-23458498",
+    "publishedAt": "2026-12-29T13:23:00.000Z",
+    "fetchedAt": "2026-12-29T18:16:57.081Z",
+    "body": "Following the publication of a new decree, the specific duties of 'disability liaison officers' (référent handicap) in companies with at least 250 employees have been clarified. Designating such a reference point has been mandatory since May 2019, but this new regulation details their exact missions to support employees with disabilities in the workplace.\n\nRead more from the original source: [lemonde.fr](https://www.lemonde.fr/societe/article/2026/12/29/entreprises-les-missions-du-referent-handicap-precisees-apres-la-publication-d-un-decret_6826254_3224.html)"
+  },
+  {
+    "title": "بنك مصر يعزز حماية حسابات عملائه بإتاحة استخدام تطبيقاته الرقمية داخل مصر، ومن الخارج عبر شرائح اتصالات مصرية مفعّل عليها التجوال",
+    "slug": "story-0b6094e6-0b6094e6",
+    "lang": "en",
+    "summary": "أعلن بنك مصر اتخاذ إجراءات احترازية جديدة لتعزيز حماية حسابات عملائه وبياناتهم، تشمل إتاحة استخدام تطبيقاته الرقمية للعملاء المتواجدين داخل مصر، وكذلك للعملاء المتواجدين خارجها عند الاتصال عبر شريحة صادرة عن إحدى شركات الاتصالات المصرية ومفعّل عليها خدمة التجوال. وبدأ تطبيق هذه الإجراءات اعتبارًا من 28 ديسمبر 2026. وأوضح البنك أن هذه الإجراءات تأتي …",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d8%a8%d9%86%d9%83-%d9%85%d8%b5%d8%b1-%d9%8a%d8%b9%d8%b2%d8%b2-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87-%d8%a8%d8%a5%d8%aa%d8%a7%d8%ad",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d8%a8%d9%86%d9%83-%d9%85%d8%b5%d8%b1-%d9%8a%d8%b9%d8%b2%d8%b2-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87-%d8%a8%d8%a5%d8%aa%d8%a7%d8%ad"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-0b6094e6",
+    "status": "published",
+    "translationOf": "story-0b6094e6-zh-0b6094e6",
+    "publishedAt": "2026-12-29T16:24:32.000Z",
+    "fetchedAt": "2026-12-29T18:16:59.029Z",
+    "body": "أعلن بنك مصر اتخاذ إجراءات احترازية جديدة لتعزيز حماية حسابات عملائه وبياناتهم، تشمل إتاحة استخدام تطبيقاته الرقمية للعملاء المتواجدين داخل مصر، وكذلك للعملاء المتواجدين خارجها عند الاتصال عبر شريحة صادرة عن إحدى شركات الاتصالات المصرية ومفعّل عليها خدمة التجوال. وبدأ تطبيق هذه الإجراءات اعتبارًا من 28 ديسمبر 2026. وأوضح البنك أن هذه الإجراءات تأتي …\n\nRead more from the original source: [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d8%a8%d9%86%d9%83-%d9%85%d8%b5%d8%b1-%d9%8a%d8%b9%d8%b2%d8%b2-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87-%d8%a8%d8%a5%d8%aa%d8%a7%d8%ad)"
+  },
+  {
+    "title": "Jerusalem Agency Signs Four Agreements to Support and Empower Persons with Disabilities",
+    "slug": "jerusalem-agency-signs-four-agreements-to-support-and-empower-persons-with-disab-40218f1e",
+    "lang": "en",
+    "summary": "The Jerusalem Endowment Agency signed four agreements to enhance support and empowerment for people with disabilities in the Jerusalem area.",
+    "category": "laws-rights",
+    "tags": [
+      "disability rights",
+      "empowerment",
+      "Jerusalem",
+      "agreements"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://yaffaps.com/ar/page-153552.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://yaffaps.com/ar/page-153552.html"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-40218f1e",
+    "status": "published",
+    "translationOf": "jerusalem-agency-signs-four-agreements-to-support-and-empower-persons-with-disab-zh-40218f1e",
+    "publishedAt": "2026-12-29T12:03:37.000Z",
+    "fetchedAt": "2026-12-29T18:16:59.108Z",
+    "body": "The Jerusalem Endowment Agency signed four agreements to enhance support and empowerment for people with disabilities in the Jerusalem area.\n\nRead more from the original source: [news.google.com](https://yaffaps.com/ar/page-153552.html)"
+  },
+  {
+    "title": "Minister of Youth Honors Chess Champion Jonathan Safout, a Person with a Disability",
+    "slug": "minister-of-youth-honors-chess-champion-jonathan-safout-a-person-with-a-disabili-e4e1df19",
+    "lang": "en",
+    "summary": "The Minister of Youth honored Jonathan Safout, a chess champion with a disability, in recognition of his achievements.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "chess",
+      "disability",
+      "youth",
+      "recognition"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://daralmaref.com/News/2624607.aspx",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://daralmaref.com/News/2624607.aspx"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-e4e1df19",
+    "status": "published",
+    "translationOf": "minister-of-youth-honors-chess-champion-jonathan-safout-a-person-with-a-disabili-zh-e4e1df19",
+    "publishedAt": "2026-12-29T12:25:01.000Z",
+    "fetchedAt": "2026-12-29T18:16:59.170Z",
+    "body": "The Minister of Youth honored Jonathan Safout, a chess champion with a disability, in recognition of his achievements.\n\nRead more from the original source: [news.google.com](https://daralmaref.com/News/2624607.aspx)"
+  },
+  {
+    "title": "Abu Dhabi Showcases Successful Integration of People with Disabilities",
+    "slug": "abu-dhabi-showcases-successful-integration-of-people-with-disabilities-767d312e",
+    "lang": "en",
+    "summary": "Abu Dhabi highlights its successful initiatives and experiences in the social and professional integration of people with disabilities (أصحاب الهمم).",
+    "category": "case-studies",
+    "tags": [
+      "Abu Dhabi",
+      "Integration",
+      "Inclusion",
+      "Social Policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AC%D8%B1%D8%A8%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%AC%D8%AD%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AC%D8%B1%D8%A8%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%AC%D8%AD%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-767d312e",
+    "status": "published",
+    "translationOf": "abu-dhabi-showcases-successful-integration-of-people-with-disabilities-zh-767d312e",
+    "publishedAt": "2026-12-29T07:58:35.000Z",
+    "fetchedAt": "2026-12-29T18:17:00.452Z",
+    "body": "Abu Dhabi highlights its successful initiatives and experiences in the social and professional integration of people with disabilities (أصحاب الهمم).\n\nRead more from the original source: [news.google.com](https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AC%D8%B1%D8%A8%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%AC%D8%AD%D8%A9-%D9%84%D8%AF%D9%85%D8%AC-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85)"
+  },
+  {
+    "title": "من «يا دنيا لفي بينا» إلى «داير وراكي».. هيثم الشاولي وناصرعبدالحفيظ يحتفلان بعام من الإبداع السينمائي بالذكاء الاصطناعي",
+    "slug": "story-c7180ab5-c7180ab5",
+    "lang": "en",
+    "summary": "من قلب ماسبيرو.. برنامج «مساء الفن» يستعيد محطات النجاح في رحلة التعاون الفني المصري السعودي ثمانية أعمال غنائية في عام.. و٨٠ مشهدًا تغيّرت لصناعة الكليب الأول مكالمة هاتفية بين جدة والقاهرة تكشف أطرف الكواليس.. وصور ليلة الزفاف تحسم المفاجأة   لم يكن الطبيب والفنان السعودي الدكتور هيثم الشاولي، وهو يشدو قبل عام بأغنيته «يا …",
+    "category": "general",
+    "tags": [],
+    "sourceName": "mo3akpress.com",
+    "sourceUrl": "https://www.mo3akpress.com/2026/12/%d9%85%d9%86-%d9%8a%d8%a7-%d8%af%d9%86%d9%8a%d8%a7-%d9%84%d9%81%d9%8a-%d8%a8%d9%8a%d9%86%d8%a7-%d8%a5%d9%84%d9%89-%d8%af%d8%a7%d9%8a%d8%b1-%d9%88%d8%b1%d8%a7%d9%83%d9%8a",
+    "relatedSources": [
+      {
+        "name": "mo3akpress.com",
+        "url": "https://www.mo3akpress.com/2026/12/%d9%85%d9%86-%d9%8a%d8%a7-%d8%af%d9%86%d9%8a%d8%a7-%d9%84%d9%81%d9%8a-%d8%a8%d9%8a%d9%86%d8%a7-%d8%a5%d9%84%d9%89-%d8%af%d8%a7%d9%8a%d8%b1-%d9%88%d8%b1%d8%a7%d9%83%d9%8a"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://mo3akpress.com/feed",
+    "ingestProvider": "mo3akpress.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c7180ab5",
+    "status": "published",
+    "translationOf": "story-c7180ab5-zh-c7180ab5",
+    "publishedAt": "2026-12-28T15:53:35.000Z",
+    "fetchedAt": "2026-12-29T18:17:00.517Z",
+    "body": "من قلب ماسبيرو.. برنامج «مساء الفن» يستعيد محطات النجاح في رحلة التعاون الفني المصري السعودي ثمانية أعمال غنائية في عام.. و٨٠ مشهدًا تغيّرت لصناعة الكليب الأول مكالمة هاتفية بين جدة والقاهرة تكشف أطرف الكواليس.. وصور ليلة الزفاف تحسم المفاجأة   لم يكن الطبيب والفنان السعودي الدكتور هيثم الشاولي، وهو يشدو قبل عام بأغنيته «يا …\n\nRead more from the original source: [mo3akpress.com](https://www.mo3akpress.com/2026/12/%d9%85%d9%86-%d9%8a%d8%a7-%d8%af%d9%86%d9%8a%d8%a7-%d9%84%d9%81%d9%8a-%d8%a8%d9%8a%d9%86%d8%a7-%d8%a5%d9%84%d9%89-%d8%af%d8%a7%d9%8a%d8%b1-%d9%88%d8%b1%d8%a7%d9%83%d9%8a)"
+  },
+  {
+    "title": "Deaf Palestinian Women Open New Horizons in Sports and Art",
+    "slug": "deaf-palestinian-women-open-new-horizons-in-sports-and-art-27530319",
+    "lang": "en",
+    "summary": "Despite significant challenges, deaf Palestinian women are breaking barriers and opening new avenues for themselves through participation in sports and artistic endeavors, highlighting the importance of inclusive opportunities for people with disabilities.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "inclusive-sports",
+      "arts",
+      "palestine",
+      "deaf-community"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.wafa.ps/news/2026/12/29/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%B9%D8%A8-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA-%D8%B0%D9%88%D8%A7%D8%AA-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.wafa.ps/news/2026/12/29/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%B9%D8%A8-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA-%D8%B0%D9%88%D8%A7%D8%AA-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-27530319",
+    "status": "published",
+    "translationOf": "deaf-palestinian-women-open-new-horizons-in-sports-and-art-zh-27530319",
+    "publishedAt": "2026-12-29T11:21:25.000Z",
+    "fetchedAt": "2026-12-29T18:17:03.053Z",
+    "body": "Despite significant challenges, deaf Palestinian women are breaking barriers and opening new avenues for themselves through participation in sports and artistic endeavors, highlighting the importance of inclusive opportunities for people with disabilities.\n\nRead more from the original source: [news.google.com](https://www.wafa.ps/news/2026/12/29/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%B9%D8%A8-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA-%D8%B0%D9%88%D8%A7%D8%AA-%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)"
+  },
+  {
+    "title": "National Council for People with Disabilities Reviews 2026 Progress Toward Inclusion",
+    "slug": "national-council-for-people-with-disabilities-reviews-2026-progress-toward-inclu-94c176a7",
+    "lang": "en",
+    "summary": "The National Council for People with Disabilities has outlined its 2026 achievements, focusing on comprehensive empowerment and confident steps toward creating a more inclusive society for individuals with disabilities.",
+    "category": "general",
+    "tags": [
+      "disability-rights",
+      "policy",
+      "national-council",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.altreeq.com/554644",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.altreeq.com/554644"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-94c176a7",
+    "status": "published",
+    "translationOf": "national-council-for-people-with-disabilities-reviews-2026-progress-toward-inclu-zh-94c176a7",
+    "publishedAt": "2026-12-29T17:46:02.000Z",
+    "fetchedAt": "2026-12-29T18:17:03.116Z",
+    "body": "The National Council for People with Disabilities has outlined its 2026 achievements, focusing on comprehensive empowerment and confident steps toward creating a more inclusive society for individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://www.altreeq.com/554644)"
+  },
+  {
+    "title": "Zayed for Persons of Determination’s 'Host' Program Achieves International CARF Accreditation",
+    "slug": "zayed-for-persons-of-determinations-host-program-achieves-international-carf-acc-ed4a0389",
+    "lang": "en",
+    "summary": "The 'Host' program under the Zayed for Persons of Determination initiative has received international CARF accreditation, marking a significant milestone in the quality and standards of disability services and support systems.",
+    "category": "case-studies",
+    "tags": [
+      "assistive-tech",
+      "accreditation",
+      "uae",
+      "disability-services",
+      "carf"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714783/-%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D9%81--%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9-%D9%84%D9%80-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85--%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF--carf--%D8%A7%D9%84%D8%AF",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714783/-%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D9%81--%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9-%D9%84%D9%80-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85--%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF--carf--%D8%A7%D9%84%D8%AF"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-ed4a0389",
+    "status": "published",
+    "translationOf": "zayed-for-persons-of-determinations-host-program-achieves-international-carf-acc-zh-ed4a0389",
+    "publishedAt": "2026-12-29T12:42:33.000Z",
+    "fetchedAt": "2026-12-29T18:17:03.205Z",
+    "body": "The 'Host' program under the Zayed for Persons of Determination initiative has received international CARF accreditation, marking a significant milestone in the quality and standards of disability services and support systems.\n\nRead more from the original source: [news.google.com](https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714783/-%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D9%81--%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9-%D9%84%D9%80-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%85%D9%85--%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF--carf--%D8%A7%D9%84%D8%AF)"
+  },
+  {
+    "title": "Jerusalem Foundation Signs Four Agreements to Support Persons with Disabilities",
+    "slug": "jerusalem-foundation-signs-four-agreements-to-support-persons-with-disabilities-d222e23c",
+    "lang": "en",
+    "summary": "The Jerusalem Foundation (Bait Mal al-Quds Agency) signed four agreements aimed at providing support and services for people with disabilities, marking a significant step in enhancing accessibility and social inclusion in the region.",
+    "category": "laws-rights",
+    "tags": [
+      "disability",
+      "support",
+      "agreements",
+      "Jerusalem"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://alyaoum24.com/2067860.html",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://alyaoum24.com/2067860.html"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-d222e23c",
+    "status": "published",
+    "translationOf": "jerusalem-foundation-signs-four-agreements-to-support-persons-with-disabilities-zh-d222e23c",
+    "publishedAt": "2026-12-29T17:03:45.000Z",
+    "fetchedAt": "2026-12-29T18:17:08.489Z",
+    "body": "The Jerusalem Foundation (Bait Mal al-Quds Agency) signed four agreements aimed at providing support and services for people with disabilities, marking a significant step in enhancing accessibility and social inclusion in the region.\n\nRead more from the original source: [news.google.com](https://alyaoum24.com/2067860.html)"
+  },
+  {
+    "title": "\"Good News for People with Disabilities\": Receive Integrated Services Card from Rehabilitation Office",
+    "slug": "good-news-for-people-with-disabilities-receive-integrated-services-card-from-reh-994fa182",
+    "lang": "en",
+    "summary": "An announcement informs people with disabilities that they can now collect their Integrated Services Card from the rehabilitation office, facilitating access to comprehensive support and essential services.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "services",
+      "card",
+      "rehabilitation"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://akhbarelyom.com/news/newdetails/4930366/1/-%D8%AE%D8%A8%D8%B1-%D8%B3%D8%A7%D8%B1-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9--%D8%A7%D8%B3%D8%AA%D9%84%D9%85-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://akhbarelyom.com/news/newdetails/4930366/1/-%D8%AE%D8%A8%D8%B1-%D8%B3%D8%A7%D8%B1-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9--%D8%A7%D8%B3%D8%AA%D9%84%D9%85-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-994fa182",
+    "status": "published",
+    "translationOf": "good-news-for-people-with-disabilities-receive-integrated-services-card-from-reh-zh-994fa182",
+    "publishedAt": "2026-12-29T10:46:32.000Z",
+    "fetchedAt": "2026-12-29T18:17:08.568Z",
+    "body": "An announcement informs people with disabilities that they can now collect their Integrated Services Card from the rehabilitation office, facilitating access to comprehensive support and essential services.\n\nRead more from the original source: [news.google.com](https://akhbarelyom.com/news/newdetails/4930366/1/-%D8%AE%D8%A8%D8%B1-%D8%B3%D8%A7%D8%B1-%D9%84%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9--%D8%A7%D8%B3%D8%AA%D9%84%D9%85-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85)"
+  },
+  {
+    "title": "Barriers to Admitting Students with Disabilities in Private Schools",
+    "slug": "barriers-to-admitting-students-with-disabilities-in-private-schools-ad7549ca",
+    "lang": "en",
+    "summary": "The article discusses the challenges and obstacles that students with disabilities face when attempting to enroll in private schools.",
+    "category": "laws-rights",
+    "tags": [
+      "education",
+      "discrimination",
+      "enrollment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.emaratalyoum.com/local-section/education/DL7WVWSFIJJMPCSRVYWE746PAY",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.emaratalyoum.com/local-section/education/DL7WVWSFIJJMPCSRVYWE746PAY"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-ad7549ca",
+    "status": "published",
+    "translationOf": "barriers-to-admitting-students-with-disabilities-in-private-schools-zh-ad7549ca",
+    "publishedAt": "2026-12-28T22:13:24.000Z",
+    "fetchedAt": "2026-12-29T18:17:14.550Z",
+    "body": "The article discusses the challenges and obstacles that students with disabilities face when attempting to enroll in private schools.\n\nRead more from the original source: [news.google.com](https://www.emaratalyoum.com/local-section/education/DL7WVWSFIJJMPCSRVYWE746PAY)"
+  },
+  {
+    "title": "Displaced Disabled Elderly Couple Faces War and Poor Shelter Conditions",
+    "slug": "displaced-disabled-elderly-couple-faces-war-and-poor-shelter-conditions-4d044479",
+    "lang": "en",
+    "summary": "The piece highlights the plight of an elderly disabled couple in Gaza who are displaced by war and living in a tent that does not protect them from the rain, emphasizing the vulnerability of people with disabilities in conflict zones.",
+    "category": "general",
+    "tags": [
+      "humanitarian",
+      "conflict-zone",
+      "elderly",
+      "vulnerability"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://felesteen.news/post/193179/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D9%85%D8%B3%D9%86%D8%A7%D9%86-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://felesteen.news/post/193179/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D9%85%D8%B3%D9%86%D8%A7%D9%86-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4d044479",
+    "status": "published",
+    "translationOf": "displaced-disabled-elderly-couple-faces-war-and-poor-shelter-conditions-zh-4d044479",
+    "publishedAt": "2026-12-29T08:45:00.000Z",
+    "fetchedAt": "2026-12-29T18:17:14.611Z",
+    "body": "The piece highlights the plight of an elderly disabled couple in Gaza who are displaced by war and living in a tent that does not protect them from the rain, emphasizing the vulnerability of people with disabilities in conflict zones.\n\nRead more from the original source: [news.google.com](https://felesteen.news/post/193179/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D9%85%D8%B3%D9%86%D8%A7%D9%86-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81)"
+  },
+  {
+    "title": "Details on the National Strategy for Empowering Persons with Disabilities 2026-2030",
+    "slug": "details-on-the-national-strategy-for-empowering-persons-with-disabilities-2026-2-dd726c24",
+    "lang": "en",
+    "summary": "A news portal outlines the key components of the upcoming national strategy aimed at improving the rights and integration of individuals with disabilities.",
+    "category": "laws-rights",
+    "tags": [
+      "strategy",
+      "disability rights",
+      "national policy"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://akhbarelyom.com/news/newdetails/4930293/1/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://akhbarelyom.com/news/newdetails/4930293/1/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-dd726c24",
+    "status": "published",
+    "translationOf": "details-on-the-national-strategy-for-empowering-persons-with-disabilities-2026-2-zh-dd726c24",
+    "publishedAt": "2026-12-29T09:48:27.000Z",
+    "fetchedAt": "2026-12-29T18:17:20.705Z",
+    "body": "A news portal outlines the key components of the upcoming national strategy aimed at improving the rights and integration of individuals with disabilities.\n\nRead more from the original source: [news.google.com](https://akhbarelyom.com/news/newdetails/4930293/1/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE)"
+  },
+  {
+    "title": "Dubai Auto-Renews SAAK Fee Exemptions for Individuals with Disabilities Without Requiring New Documents",
+    "slug": "dubai-auto-renews-saak-fee-exemptions-for-individuals-with-disabilities-without--f4745c6a",
+    "lang": "en",
+    "summary": "Dubai authorities have implemented an automatic renewal system for fee exemptions on the SAAK toll system, benefiting people with disabilities by eliminating the need to submit new documentation.",
+    "category": "laws-rights",
+    "tags": [
+      "fees",
+      "exemptions",
+      "dubai",
+      "disability benefits"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.akhbrna.ae/services/alimarat-dby-tatmd-altjdyd-altlqayy",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.akhbrna.ae/services/alimarat-dby-tatmd-altjdyd-altlqayy"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8+%D8%A7%D9%84%D9%87%D9%85%D9%85&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-f4745c6a",
+    "status": "published",
+    "translationOf": "dubai-auto-renews-saak-fee-exemptions-for-individuals-with-disabilities-without--zh-f4745c6a",
+    "publishedAt": "2026-12-29T11:13:03.000Z",
+    "fetchedAt": "2026-12-29T18:17:20.766Z",
+    "body": "Dubai authorities have implemented an automatic renewal system for fee exemptions on the SAAK toll system, benefiting people with disabilities by eliminating the need to submit new documentation.\n\nRead more from the original source: [news.google.com](https://www.akhbrna.ae/services/alimarat-dby-tatmd-altjdyd-altlqayy)"
+  },
+  {
+    "title": "Jerusalem Endowment Agency signs four agreements to support persons with disabilities",
+    "slug": "jerusalem-endowment-agency-signs-four-agreements-to-support-persons-with-disabil-22aec9cb",
+    "lang": "en",
+    "summary": "The Jerusalem Endowment Agency signed four agreements with local associations to provide support services and assistance to people with disabilities, enhancing social inclusion and accessibility support in the region.",
+    "category": "laws-rights",
+    "tags": [
+      "disability-support",
+      "social-inclusion",
+      "public-institutions"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://anfaspress.com/news/voir/185440-2026-12-29-05-03-43",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://anfaspress.com/news/voir/185440-2026-12-29-05-03-43"
+      }
+    ],
+    "sourceCountry": "SA",
+    "queryRegion": "SA",
+    "region": "SA",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%A5%D8%B9%D8%A7%D9%82%D8%A9&hl=ar&gl=SA&ceid=SA%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-22aec9cb",
+    "status": "published",
+    "translationOf": "jerusalem-endowment-agency-signs-four-agreements-to-support-persons-with-disabil-zh-22aec9cb",
+    "publishedAt": "2026-12-29T17:04:50.000Z",
+    "fetchedAt": "2026-12-29T18:17:22.925Z",
+    "body": "The Jerusalem Endowment Agency signed four agreements with local associations to provide support services and assistance to people with disabilities, enhancing social inclusion and accessibility support in the region.\n\nRead more from the original source: [news.google.com](https://anfaspress.com/news/voir/185440-2026-12-29-05-03-43)"
+  },
+  {
+    "title": "Maryam and Abdulaziz achieve global sports and media excellence despite disabilities",
+    "slug": "maryam-and-abdulaziz-achieve-global-sports-and-media-excellence-despite-disabili-02ed69e3",
+    "lang": "en",
+    "summary": "This profile highlights Maryam and Abdulaziz, who have achieved global recognition in sports and media leadership despite living with disabilities, showcasing inclusive culture and the importance of accessible platforms in their success.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability-advocacy",
+      "sports-inclusion",
+      "media-empowerment"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.omandaily.om/article/1217951",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.omandaily.om/article/1217951"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-02ed69e3",
+    "status": "published",
+    "translationOf": "maryam-and-abdulaziz-achieve-global-sports-and-media-excellence-despite-disabili-zh-02ed69e3",
+    "publishedAt": "2026-12-29T09:10:56.000Z",
+    "fetchedAt": "2026-12-29T18:17:23.001Z",
+    "body": "This profile highlights Maryam and Abdulaziz, who have achieved global recognition in sports and media leadership despite living with disabilities, showcasing inclusive culture and the importance of accessible platforms in their success.\n\nRead more from the original source: [news.google.com](https://www.omandaily.om/article/1217951)"
+  },
+  {
+    "title": "Unified Digital Platform for Persons with Disabilities Services Launched in 2027",
+    "slug": "unified-digital-platform-for-persons-with-disabilities-services-launched-in-2027-c661a708",
+    "lang": "en",
+    "summary": "A unified electronic platform for services targeting people with disabilities is planned for 2027. This digital initiative aims to centralize access to government and social support services, representing a significant step in digital accessibility and inclusive service design.",
+    "category": "digital-a11y",
+    "tags": [
+      "digital-gov",
+      "unified-platform",
+      "services"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://akhbarelyom.com/news/newdetails/4930348/1/%D9%81%D9%8A-2027-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B4",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://akhbarelyom.com/news/newdetails/4930348/1/%D9%81%D9%8A-2027-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B4"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-c661a708",
+    "status": "published",
+    "translationOf": "unified-digital-platform-for-persons-with-disabilities-services-launched-in-2027-zh-c661a708",
+    "publishedAt": "2026-12-29T10:34:34.000Z",
+    "fetchedAt": "2026-12-29T18:17:24.377Z",
+    "body": "A unified electronic platform for services targeting people with disabilities is planned for 2027. This digital initiative aims to centralize access to government and social support services, representing a significant step in digital accessibility and inclusive service design.\n\nRead more from the original source: [news.google.com](https://akhbarelyom.com/news/newdetails/4930348/1/%D9%81%D9%8A-2027-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B4)"
+  },
+  {
+    "title": "Feature Wall Magazine Celebrating People with Disabilities in Kum Hamada Cultural House",
+    "slug": "feature-wall-magazine-celebrating-people-with-disabilities-in-kum-hamada-cultura-8160a1ff",
+    "lang": "en",
+    "summary": "A wall magazine has been published at the Kum Hamada Cultural House, showcasing the achievements and talents of individuals with disabilities. The publication aims to highlight their capabilities and contributions to the community.",
+    "category": "lifestyle-culture",
+    "tags": [
+      "disability",
+      "cultural-house",
+      "magazine",
+      "inclusion"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://darelhilal.com/News/3373799.aspx",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://darelhilal.com/News/3373799.aspx"
+      }
+    ],
+    "sourceCountry": "AE",
+    "queryRegion": "AE",
+    "region": "AE",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%22%D8%B0%D9%88%D9%8A+%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9%22&hl=ar&gl=AE&ceid=AE%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-8160a1ff",
+    "status": "published",
+    "translationOf": "feature-wall-magazine-celebrating-people-with-disabilities-in-kum-hamada-cultura-zh-8160a1ff",
+    "publishedAt": "2026-12-29T10:18:56.000Z",
+    "fetchedAt": "2026-12-29T18:17:25.765Z",
+    "body": "A wall magazine has been published at the Kum Hamada Cultural House, showcasing the achievements and talents of individuals with disabilities. The publication aims to highlight their capabilities and contributions to the community.\n\nRead more from the original source: [news.google.com](https://darelhilal.com/News/3373799.aspx)"
   }
 ]
