@@ -46059,5 +46059,175 @@
     "publishedAt": "2026-12-29T10:18:56.000Z",
     "fetchedAt": "2026-12-29T18:17:25.765Z",
     "body": "庫姆哈馬達文化之家出版了一份牆面雜誌，專門展示身障人士的成果與才藝。該出版物旨在突顯他們的社區貢獻與能力。\n\n原文來源： [news.google.com](https://darelhilal.com/News/3373799.aspx)"
+  },
+  {
+    "title": "Eggland’s Best 協助打造更友善身心障礙者的 Little League 挑戰者組體驗",
+    "slug": "how-egglands-best-helps-build-a-more-accessible-little-league-challenger-divisio-zh-0e1f18de",
+    "lang": "zh-TW",
+    "summary": "Eggland’s Best 與 Little League 合作，提升挑戰者組（為身心障礙兒童設計的棒球計畫）的可及性，提供資源與支援，使比賽與設施更具包容性，讓有障礙的球員能更便利參與。",
+    "category": "case-studies",
+    "tags": [
+      "Little League",
+      "Challenger Division",
+      "Eggland’s Best",
+      "inclusion",
+      "sports accessibility"
+    ],
+    "sourceName": "Little League",
+    "sourceUrl": "https://www.littleleague.org/news/how-egglands-best-helps-build-a-more-accessible-little-league-challenger-division-experience",
+    "relatedSources": [
+      {
+        "name": "Little League",
+        "url": "https://www.littleleague.org/news/how-egglands-best-helps-build-a-more-accessible-little-league-challenger-division-experience"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-0e1f18de",
+    "status": "published",
+    "translationOf": "how-egglands-best-helps-build-a-more-accessible-little-league-challenger-divisio-0e1f18de",
+    "publishedAt": "2026-12-29T08:44:00.000Z",
+    "fetchedAt": "2026-12-29T22:44:24.515Z",
+    "body": "Eggland’s Best 與 Little League 合作，提升挑戰者組（為身心障礙兒童設計的棒球計畫）的可及性，提供資源與支援，使比賽與設施更具包容性，讓有障礙的球員能更便利參與。\n\n原文來源： [Little League](https://www.littleleague.org/news/how-egglands-best-helps-build-a-more-accessible-little-league-challenger-division-experience)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "a11y-toolkit-59312-zh-11f2b66a",
+    "lang": "zh-TW",
+    "summary": "a11y‑toolkit 5.93.12 版本加入針對 AI 程式碼代理的 WCAG 2.2 可及性層，提供靜態與渲染稽核（對比、目標尺寸、焦點），以及對比度計算與 CSS 顏色分析功能。",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility",
+      "WCAG",
+      "toolkit",
+      "AI",
+      "audit"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/a11y-toolkit/5.93.12",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/a11y-toolkit/5.93.12"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-11f2b66a",
+    "status": "draft",
+    "translationOf": "a11y-toolkit-59312-11f2b66a",
+    "publishedAt": "2026-12-28T21:46:22.000Z",
+    "fetchedAt": "2026-12-29T22:46:36.574Z",
+    "body": "a11y‑toolkit 5.93.12 版本加入針對 AI 程式碼代理的 WCAG 2.2 可及性層，提供靜態與渲染稽核（對比、目標尺寸、焦點），以及對比度計算與 CSS 顏色分析功能。\n\n原文來源： [Pypi.org](https://pypi.org/project/a11y-toolkit/5.93.12)"
+  },
+  {
+    "title": "救命錢來了！郵局紓困貸款「每人最高10萬元」　申請資格曝光",
+    "slug": "10-zh-b76ec8cf",
+    "lang": "zh-TW",
+    "summary": "中華郵政推出2027年紓困貸款方案，年利率2.335%，期限三年，每人最高10萬元，對象包括低收入戶、身心障礙者及因失業等因素收入減少的民眾。",
+    "category": "laws-rights",
+    "tags": [
+      "financial aid",
+      "disability",
+      "policy",
+      "postal loan",
+      "Taiwan"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E6%95%91%E5%91%BD%E9%8C%A2%E4%BE%86%E4%BA%86-%E9%83%B5%E5%B1%80%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE-%E6%AF%8F%E4%BA%BA%E6%9C%80%E9%AB%9810%E8%90%AC%E5%85%83-%E7%94%B3%E8%AB%8B%E8%B3%87%E6%A0%BC%E6%9B%9D%E5%85%89-072200899.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E6%95%91%E5%91%BD%E9%8C%A2%E4%BE%86%E4%BA%86-%E9%83%B5%E5%B1%80%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE-%E6%AF%8F%E4%BA%BA%E6%9C%80%E9%AB%9810%E8%90%AC%E5%85%83-%E7%94%B3%E8%AB%8B%E8%B3%87%E6%A0%BC%E6%9B%9D%E5%85%89-072200899.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-b76ec8cf",
+    "status": "published",
+    "translationOf": "10-b76ec8cf",
+    "publishedAt": "2026-12-28T07:22:00.000Z",
+    "fetchedAt": "2026-12-29T22:46:36.632Z",
+    "body": "中華郵政推出2027年紓困貸款方案，年利率2.335%，期限三年，每人最高10萬元，對象包括低收入戶、身心障礙者及因失業等因素收入減少的民眾。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E6%95%91%E5%91%BD%E9%8C%A2%E4%BE%86%E4%BA%86-%E9%83%B5%E5%B1%80%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE-%E6%AF%8F%E4%BA%BA%E6%9C%80%E9%AB%9810%E8%90%AC%E5%85%83-%E7%94%B3%E8%AB%8B%E8%B3%87%E6%A0%BC%E6%9B%9D%E5%85%89-072200899.html)"
+  },
+  {
+    "title": "中山大學全新宿舍開箱：增設無障礙寢室與多元設施",
+    "slug": "sun-yatsen-university-launches-new-multipurpose-dormitory-with-accessible-rooms-zh-3c1932de",
+    "lang": "zh-TW",
+    "summary": "國立中山大學完成逾二點一億元的宿舍整修，更新衛浴、增設運動室、廚房、自習與展覽空間，並特別設置無障礙寢室，提升身心障礙學生的住宿友善度。",
+    "category": "physical-design",
+    "tags": [
+      "university",
+      "dormitory",
+      "accessible",
+      "physical design",
+      "Taiwan"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E6%89%93%E9%80%A0%E5%A4%9A%E5%85%83%E5%85%B1%E5%AD%B8%E5%84%AA%E8%B3%AA%E7%92%B0%E5%A2%83-%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E5%85%A8%E6%96%B0%E5%AE%BF%E8%88%8D%E9%96%8B%E7%AE%B1-095107489.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E6%89%93%E9%80%A0%E5%A4%9A%E5%85%83%E5%85%B1%E5%AD%B8%E5%84%AA%E8%B3%AA%E7%92%B0%E5%A2%83-%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E5%85%A8%E6%96%B0%E5%AE%BF%E8%88%8D%E9%96%8B%E7%AE%B1-095107489.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-3c1932de",
+    "status": "published",
+    "translationOf": "sun-yatsen-university-launches-new-multipurpose-dormitory-with-accessible-rooms-3c1932de",
+    "publishedAt": "2026-12-27T09:51:07.000Z",
+    "fetchedAt": "2026-12-29T22:46:51.513Z",
+    "body": "國立中山大學完成逾二點一億元的宿舍整修，更新衛浴、增設運動室、廚房、自習與展覽空間，並特別設置無障礙寢室，提升身心障礙學生的住宿友善度。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E6%89%93%E9%80%A0%E5%A4%9A%E5%85%83%E5%85%B1%E5%AD%B8%E5%84%AA%E8%B3%AA%E7%92%B0%E5%A2%83-%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E5%85%A8%E6%96%B0%E5%AE%BF%E8%88%8D%E9%96%8B%E7%AE%B1-095107489.html)"
+  },
+  {
+    "title": "勞保未滿15年也能領年金？家庭主婦32年沒勞保　靠「這一招」退休月領1.5萬元",
+    "slug": "can-you-receive-a-pension-without-15-years-of-labor-insurance-housewife-of-32-ye-zh-c3ee0a0a",
+    "lang": "zh-TW",
+    "summary": "文章說明台灣勞保與國民年金制度，指出國民年金包括老年、身心障礙與遺屬年金。舉例說明一名勞保年資僅11年、持續繳納國保32年的家庭主婦，最終月領8220元，顯示即使勞保年資不足，仍可透過法律規定取得身心障礙年金等權益。",
+    "category": "laws-rights",
+    "tags": [
+      "pension",
+      "disability-benefits",
+      "social-security",
+      "Taiwan",
+      "retirement"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d05278d2-8d43-4706-9524-a7fac5a08cf1",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d05278d2-8d43-4706-9524-a7fac5a08cf1"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-c3ee0a0a",
+    "status": "published",
+    "translationOf": "can-you-receive-a-pension-without-15-years-of-labor-insurance-housewife-of-32-ye-c3ee0a0a",
+    "publishedAt": "2026-12-27T06:35:02.000Z",
+    "fetchedAt": "2026-12-29T22:47:07.426Z",
+    "body": "文章說明台灣勞保與國民年金制度，指出國民年金包括老年、身心障礙與遺屬年金。舉例說明一名勞保年資僅11年、持續繳納國保32年的家庭主婦，最終月領8220元，顯示即使勞保年資不足，仍可透過法律規定取得身心障礙年金等權益。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d05278d2-8d43-4706-9524-a7fac5a08cf1)"
   }
 ]
