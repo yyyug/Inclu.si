@@ -46532,5 +46532,175 @@
     "publishedAt": "2026-12-27T22:32:17.000Z",
     "fetchedAt": "2026-12-29T23:55:20.871Z",
     "body": "澳洲已實施一套系統，用於每日預先審查大量殘障保險理賠，旨在提高殘障支持資金管理與監督的效率。\n\n原文來源： [news.google.com](https://capsulah.com/n/LbduGRe)"
+  },
+  {
+    "title": "雙溪落羽松秘境可近距離賞火車穿梭林間 設無障礙步道與觀景平台",
+    "slug": "accessible-trail-and-viewing-platform-at-shuangxi-liao-yu-song-scenic-area-zh-2cf8273a",
+    "lang": "zh-TW",
+    "summary": "該文章說明在雙溪落羽松秘境新設置無障礙步道與觀景平台，提供輪椅使用者及其他身障人士近距離欣賞火車穿梭林間的機會，包含坡道、觸覺磚與休憩設施。",
+    "category": "physical-design",
+    "tags": [
+      "Taiwan",
+      "accessibility",
+      "physical design",
+      "trail",
+      "wheelchair"
+    ],
+    "sourceName": "蕃新聞",
+    "sourceUrl": "https://n.yam.com/Article/20261230828563",
+    "relatedSources": [
+      {
+        "name": "蕃新聞",
+        "url": "https://n.yam.com/Article/20261230828563"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-2cf8273a",
+    "status": "published",
+    "translationOf": "accessible-trail-and-viewing-platform-at-shuangxi-liao-yu-song-scenic-area-2cf8273a",
+    "publishedAt": "2026-12-30T01:04:25.000Z",
+    "fetchedAt": "2026-12-30T16:09:23.723Z",
+    "body": "該文章說明在雙溪落羽松秘境新設置無障礙步道與觀景平台，提供輪椅使用者及其他身障人士近距離欣賞火車穿梭林間的機會，包含坡道、觸覺磚與休憩設施。\n\n原文來源： [蕃新聞](https://n.yam.com/Article/20261230828563)"
+  },
+  {
+    "title": "アクセシビリティとデザインの楽しさを両立。ギャラリーサイト「AAA11Y」が全面リニューアル｜WD CHECK",
+    "slug": "balancing-accessibility-and-design-fun-gallery-site-aaa11y-fully-revamped-zh-bb3788a2",
+    "lang": "zh-TW",
+    "summary": "文章介紹WD CHECK 為畫廊網站「AAA11Y」進行全新改版，結合 WCAG 無障礙規範（鍵盤操作、ARIA 標籤、高對比模式）與活潑設計，示範數位無障礙與美學的平衡。",
+    "category": "digital-a11y",
+    "tags": [
+      "web design",
+      "WCAG",
+      "digital-a11y",
+      "case study",
+      "Japan"
+    ],
+    "sourceName": "株式会社マイナビ",
+    "sourceUrl": "https://webdesigning.book.mynavi.jp/article/39727",
+    "relatedSources": [
+      {
+        "name": "株式会社マイナビ",
+        "url": "https://webdesigning.book.mynavi.jp/article/39727"
+      }
+    ],
+    "sourceCountry": "JP",
+    "queryRegion": "JP",
+    "region": "JP",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3&hl=ja&gl=JP&ceid=JP%3Aja",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-bb3788a2",
+    "status": "published",
+    "translationOf": "balancing-accessibility-and-design-fun-gallery-site-aaa11y-fully-revamped-bb3788a2",
+    "publishedAt": "2026-12-28T01:00:48.000Z",
+    "fetchedAt": "2026-12-30T16:09:23.819Z",
+    "body": "文章介紹WD CHECK 為畫廊網站「AAA11Y」進行全新改版，結合 WCAG 無障礙規範（鍵盤操作、ARIA 標籤、高對比模式）與活潑設計，示範數位無障礙與美學的平衡。\n\n原文來源： [株式会社マイナビ](https://webdesigning.book.mynavi.jp/article/39727)"
+  },
+  {
+    "title": "無障礙新聞",
+    "slug": "accessibility-devkit-121-zh-59e5d9d6",
+    "lang": "zh-TW",
+    "summary": "一個可攜式工具包，用於執行無障礙檢測，並為數位內容設定明確的人工審查界限。",
+    "category": "digital-a11y",
+    "tags": [
+      "accessibility",
+      "devkit",
+      "tool",
+      "digital",
+      "testing"
+    ],
+    "sourceName": "Pypi.org",
+    "sourceUrl": "https://pypi.org/project/accessibility-devkit/1.2.1",
+    "relatedSources": [
+      {
+        "name": "Pypi.org",
+        "url": "https://pypi.org/project/accessibility-devkit/1.2.1"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-59e5d9d6",
+    "status": "draft",
+    "translationOf": "accessibility-devkit-121-59e5d9d6",
+    "publishedAt": "2026-12-29T12:20:27.000Z",
+    "fetchedAt": "2026-12-30T16:09:39.337Z",
+    "body": "一個可攜式工具包，用於執行無障礙檢測，並為數位內容設定明確的人工審查界限。\n\n原文來源： [Pypi.org](https://pypi.org/project/accessibility-devkit/1.2.1)"
+  },
+  {
+    "title": "新北6大社福津貼最高調升23.5％ 半年差額12/30日一次入帳免申請",
+    "slug": "new-taipei-city-increases-six-major-social-welfare-subsidies-up-to-235-half-year-zh-e98a7fea",
+    "lang": "zh-TW",
+    "summary": "新北市自今年七月起將六大社會福利津貼調升最高23.5%，包括低收入戶、兒童及身心障礙者的每月補助金額均提升。七月至十二月的差額將於12月30日一次性匯入受惠者原有郵局帳戶，無需另行申請。調整項目涵蓋低收入戶生活補助、兒童生活補助、就學補助、中低收入老人補助、身心障礙者生活補助及弱勢兒童少年扶助。",
+    "category": "laws-rights",
+    "tags": [
+      "social-welfare",
+      "disability-benefits",
+      "subsidy",
+      "New Taipei",
+      "policy"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%976%E5%A4%A7%E7%A4%BE%E7%A6%8F%E6%B4%A5%E8%B2%BC%E6%9C%80%E9%AB%98%E8%AA%BF%E5%8D%8723-5-%E5%8D%8A%E5%B9%B4%E5%B7%AE%E9%A1%8D12-30%E6%97%A5-%E6%AC%A1%E5%85%A5%E5%B8%B3%E5%85%8D%E7%94%B3%E8%AB%8B-111959316.html",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%976%E5%A4%A7%E7%A4%BE%E7%A6%8F%E6%B4%A5%E8%B2%BC%E6%9C%80%E9%AB%98%E8%AA%BF%E5%8D%8723-5-%E5%8D%8A%E5%B9%B4%E5%B7%AE%E9%A1%8D12-30%E6%97%A5-%E6%AC%A1%E5%85%A5%E5%B8%B3%E5%85%8D%E7%94%B3%E8%AB%8B-111959316.html"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-e98a7fea",
+    "status": "published",
+    "translationOf": "new-taipei-city-increases-six-major-social-welfare-subsidies-up-to-235-half-year-e98a7fea",
+    "publishedAt": "2026-12-29T11:19:59.000Z",
+    "fetchedAt": "2026-12-30T16:10:48.196Z",
+    "body": "新北市自今年七月起將六大社會福利津貼調升最高23.5%，包括低收入戶、兒童及身心障礙者的每月補助金額均提升。七月至十二月的差額將於12月30日一次性匯入受惠者原有郵局帳戶，無需另行申請。調整項目涵蓋低收入戶生活補助、兒童生活補助、就學補助、中低收入老人補助、身心障礙者生活補助及弱勢兒童少年扶助。\n\n原文來源： [Yahoo Entertainment](https://tw.news.yahoo.com/%E6%96%B0%E5%8C%976%E5%A4%A7%E7%A4%BE%E7%A6%8F%E6%B4%A5%E8%B2%BC%E6%9C%80%E9%AB%98%E8%AA%BF%E5%8D%8723-5-%E5%8D%8A%E5%B9%B4%E5%B7%AE%E9%A1%8D12-30%E6%97%A5-%E6%AC%A1%E5%85%A5%E5%B8%B3%E5%85%8D%E7%94%B3%E8%AB%8B-111959316.html)"
+  },
+  {
+    "title": "打造安全友善如廁環境　竹市十八尖山第2、3號公廁全面開工",
+    "slug": "creating-safe-and-friendly-toilet-environment-construction-of-public-restrooms-n-zh-316a13f9",
+    "lang": "zh-TW",
+    "summary": "新竹市政府投入逾600萬元，全面升級十八尖山第2、3號公廁，改善空間配置、衛生設備、排水管線及無障礙設施。第2號公廁將由男女分設改為性別友善廁所，第3號則保留男女分設，同步進行翻新與外牆仿石漆美化，預計於2027年2月底完工。",
+    "category": "physical-design",
+    "tags": [
+      "public restroom",
+      "accessibility",
+      "gender-friendly",
+      "renovation",
+      "Hsinchu"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_878f4d42-844d-4a6d-833b-d758b6cff7a8",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_878f4d42-844d-4a6d-833b-d758b6cff7a8"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-316a13f9",
+    "status": "published",
+    "translationOf": "creating-safe-and-friendly-toilet-environment-construction-of-public-restrooms-n-316a13f9",
+    "publishedAt": "2026-12-29T02:21:26.000Z",
+    "fetchedAt": "2026-12-30T16:11:18.863Z",
+    "body": "新竹市政府投入逾600萬元，全面升級十八尖山第2、3號公廁，改善空間配置、衛生設備、排水管線及無障礙設施。第2號公廁將由男女分設改為性別友善廁所，第3號則保留男女分設，同步進行翻新與外牆仿石漆美化，預計於2027年2月底完工。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_878f4d42-844d-4a6d-833b-d758b6cff7a8)"
   }
 ]
