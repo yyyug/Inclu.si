@@ -7079,5 +7079,39 @@
     "publishedAt": "2026-04-29T07:00:00.000Z",
     "fetchedAt": "2026-11-14T16:43:25.090Z",
     "body": "沙迦大學在阿聯酋「意志強者」成就獎中獲得第二名，該獎項旨在表彰殘障人士的卓越表現與包容性。\n\n原文來源： [news.google.com](https://sharjah24.ae/ar/Articles/2026/04/29/Ma09)"
+  },
+  {
+    "title": "智能眼鏡數位還原視力",
+    "slug": "smart-glasses-restore-vision-digitally-zh-4c5bea1d",
+    "lang": "zh-TW",
+    "summary": "一款新型智能眼鏡設備利用數位技術為視力障礙人士還原視力，在數位輸入與視覺輸出之間起到橋樑作用。",
+    "category": "assistive-tech",
+    "tags": [
+      "smart-glasses",
+      "vision-impairment",
+      "assistive-tech",
+      "technology"
+    ],
+    "sourceName": "news.google.com",
+    "sourceUrl": "https://www.aljazeera.net/misc/2026/4/25/%D9%86%D8%B8%D8%A7%D8%B1%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82",
+    "relatedSources": [
+      {
+        "name": "news.google.com",
+        "url": "https://www.aljazeera.net/misc/2026/4/25/%D9%86%D8%B8%D8%A7%D8%B1%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82"
+      }
+    ],
+    "sourceCountry": "EG",
+    "queryRegion": "EG",
+    "region": "EG",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA+%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9&hl=ar&gl=EG&ceid=EG%3Aar",
+    "ingestProvider": "news.google.com",
+    "originalLang": "ar",
+    "clusterId": "cluster-4c5bea1d",
+    "status": "published",
+    "translationOf": "smart-glasses-restore-vision-digitally-4c5bea1d",
+    "publishedAt": "2026-04-25T07:00:00.000Z",
+    "fetchedAt": "2026-12-30T18:00:06.908Z",
+    "body": "一款新型智能眼鏡設備利用數位技術為視力障礙人士還原視力，在數位輸入與視覺輸出之間起到橋樑作用。\n\n原文來源： [news.google.com](https://www.aljazeera.net/misc/2026/4/25/%D9%86%D8%B8%D8%A7%D8%B1%D8%A9-%D8%B0%D9%83%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82)"
   }
 ]
