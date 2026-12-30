@@ -47721,5 +47721,209 @@
     "publishedAt": "2026-12-28T09:01:07.000Z",
     "fetchedAt": "2026-12-30T22:49:42.888Z",
     "body": "NVDA, the free Windows screen reader from NV Access, marks its 20th anniversary and highlights recent updates that introduced a built‑in magnifier, math‑reading support and faster performance, reinforcing its role as a core assistive technology for blind and low‑vision users.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/nvda-screen-reader-turns-20-after-a-year-that-added-a-magnifier-and-maths-reading)"
+  },
+  {
+    "title": "5 ESP32 accessibility projects that make life easier for a family member with limited mobility",
+    "slug": "5-esp32-accessibility-projects-that-make-life-easier-for-a-family-member-with-li-eb84d9ff",
+    "lang": "en",
+    "summary": "The article presents five ESP32‑based DIY projects that serve as assistive technology for a person with limited mobility, including automated door openers, voice‑controlled lighting, smart wheelchair controls, sensor‑triggered alerts, and a custom‑made lift system, all aimed at improving independence at home.",
+    "category": "assistive-tech",
+    "tags": [
+      "ESP32",
+      "IoT",
+      "mobility",
+      "assistive technology",
+      "DIY"
+    ],
+    "sourceName": "XDA",
+    "sourceUrl": "https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member",
+    "relatedSources": [
+      {
+        "name": "XDA",
+        "url": "https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-eb84d9ff",
+    "status": "published",
+    "translationOf": "5-esp32-accessibility-projects-that-make-life-easier-for-a-family-member-with-li-zh-eb84d9ff",
+    "publishedAt": "2026-12-30T16:00:22.000Z",
+    "fetchedAt": "2026-12-30T22:46:54.083Z",
+    "body": "The article presents five ESP32‑based DIY projects that serve as assistive technology for a person with limited mobility, including automated door openers, voice‑controlled lighting, smart wheelchair controls, sensor‑triggered alerts, and a custom‑made lift system, all aimed at improving independence at home.\n\nRead more from the original source: [XDA](https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member)"
+  },
+  {
+    "title": "Casper is taking a closer look at accessibility. These six facilities are in focus",
+    "slug": "casper-is-taking-a-closer-look-at-accessibility-these-six-facilities-are-in-focu-f036116e",
+    "lang": "en",
+    "summary": "The city of Casper is reviewing the accessibility of six public facilities, assessing compliance with disability standards and planning improvements to better serve people with disabilities.",
+    "category": "physical-design",
+    "tags": [
+      "Casper",
+      "accessibility audit",
+      "public facilities",
+      "ADA",
+      "physical design"
+    ],
+    "sourceName": "Casper Star-Tribune",
+    "sourceUrl": "https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html",
+    "relatedSources": [
+      {
+        "name": "Casper Star-Tribune",
+        "url": "https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-f036116e",
+    "status": "published",
+    "translationOf": "casper-is-taking-a-closer-look-at-accessibility-these-six-facilities-are-in-focu-zh-f036116e",
+    "publishedAt": "2026-12-30T17:15:00.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.375Z",
+    "body": "The city of Casper is reviewing the accessibility of six public facilities, assessing compliance with disability standards and planning improvements to better serve people with disabilities.\n\nRead more from the original source: [Casper Star-Tribune](https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html)"
+  },
+  {
+    "title": "6 myths about web accessibility lawsuits, debunked by 2026 data",
+    "slug": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-6e4b6db8",
+    "lang": "en",
+    "summary": "The article dispels six common myths about web accessibility litigation, using data up to 2026 to clarify legal risks and misconceptions for website owners and developers.",
+    "category": "digital-a11y",
+    "tags": [
+      "web accessibility",
+      "lawsuits",
+      "myths",
+      "legal risk",
+      "2026 data"
+    ],
+    "sourceName": "The Daily Progress",
+    "sourceUrl": "https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html",
+    "relatedSources": [
+      {
+        "name": "The Daily Progress",
+        "url": "https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-6e4b6db8",
+    "status": "published",
+    "translationOf": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-zh-6e4b6db8",
+    "publishedAt": "2026-12-30T15:19:46.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.428Z",
+    "body": "The article dispels six common myths about web accessibility litigation, using data up to 2026 to clarify legal risks and misconceptions for website owners and developers.\n\nRead more from the original source: [The Daily Progress](https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html)"
+  },
+  {
+    "title": "6 myths about web accessibility lawsuits, debunked by 2026 data",
+    "slug": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-f051a7df",
+    "lang": "en",
+    "summary": "The piece examines and refutes six prevalent myths surrounding web accessibility lawsuits, drawing on 2026 data to inform businesses about actual legal obligations and risks.",
+    "category": "digital-a11y",
+    "tags": [
+      "web accessibility",
+      "lawsuits",
+      "myths",
+      "legal compliance",
+      "2026 data"
+    ],
+    "sourceName": "Press of Atlantic City",
+    "sourceUrl": "https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html",
+    "relatedSources": [
+      {
+        "name": "Press of Atlantic City",
+        "url": "https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-f051a7df",
+    "status": "published",
+    "translationOf": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-zh-f051a7df",
+    "publishedAt": "2026-12-30T14:53:50.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.484Z",
+    "body": "The piece examines and refutes six prevalent myths surrounding web accessibility lawsuits, drawing on 2026 data to inform businesses about actual legal obligations and risks.\n\nRead more from the original source: [Press of Atlantic City](https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html)"
+  },
+  {
+    "title": "Accessible Trail at Shuangxi Bald Cypress Wetland",
+    "slug": "accessible-trail-at-shuangxi-bald-cypress-wetland-cac46170",
+    "lang": "en",
+    "summary": "The article reports a newly built wheelchair‑friendly trail in the Shuangxi Bald Cypress wetland area, enabling visitors with mobility impairments to enjoy the scenery and nearby train rides.",
+    "category": "physical-design",
+    "tags": [
+      "accessible trail",
+      "wetland",
+      "Taiwan",
+      "mobility",
+      "nature"
+    ],
+    "sourceName": "蕃新聞",
+    "sourceUrl": "https://n.yam.com/Article/20261230869960",
+    "relatedSources": [
+      {
+        "name": "蕃新聞",
+        "url": "https://n.yam.com/Article/20261230869960"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-cac46170",
+    "status": "published",
+    "translationOf": "accessible-trail-at-shuangxi-bald-cypress-wetland-zh-cac46170",
+    "publishedAt": "2026-12-30T05:54:47.000Z",
+    "fetchedAt": "2026-12-30T22:48:49.860Z",
+    "body": "The article reports a newly built wheelchair‑friendly trail in the Shuangxi Bald Cypress wetland area, enabling visitors with mobility impairments to enjoy the scenery and nearby train rides.\n\nRead more from the original source: [蕃新聞](https://n.yam.com/Article/20261230869960)"
+  },
+  {
+    "title": "Reconstruction of Nanhe Health Clinic in Laiyi Township, Pingtung Begins, Planned Completion End of 2027",
+    "slug": "reconstruction-of-nanhe-health-clinic-in-laiyi-township-pingtung-begins-planned--cce90b5c",
+    "lang": "en",
+    "summary": "The Pingtung County Government is rebuilding the aging Nanhe health clinic in Laiyi Township, incorporating universal‑design and barrier‑free features. Construction started today and the new facility is scheduled to be finished by the end of 2027, with the township office serving as a temporary service point.",
+    "category": "physical-design",
+    "tags": [
+      "Pingtung",
+      "health clinic",
+      "universal design",
+      "barrier-free",
+      "construction"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-cce90b5c",
+    "status": "published",
+    "translationOf": "reconstruction-of-nanhe-health-clinic-in-laiyi-township-pingtung-begins-planned--zh-cce90b5c",
+    "publishedAt": "2026-12-28T23:11:40.000Z",
+    "fetchedAt": "2026-12-30T22:51:58.614Z",
+    "body": "The Pingtung County Government is rebuilding the aging Nanhe health clinic in Laiyi Township, incorporating universal‑design and barrier‑free features. Construction started today and the new facility is scheduled to be finished by the end of 2027, with the township office serving as a temporary service point.\n\nRead more from the original source: [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695)"
   }
 ]

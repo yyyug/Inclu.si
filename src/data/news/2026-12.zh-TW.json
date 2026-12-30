@@ -47721,5 +47721,209 @@
     "publishedAt": "2026-12-28T09:01:07.000Z",
     "fetchedAt": "2026-12-30T22:49:42.888Z",
     "body": "NVDA 是 NV Access 開發的免費 Windows 螢幕閱讀器，已走過 20 年。最近的更新加入內建放大鏡、數學朗讀功能以及效能提升，持續為視障使用者提供關鍵的輔助科技。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/nvda-screen-reader-turns-20-after-a-year-that-added-a-magnifier-and-maths-reading)"
+  },
+  {
+    "title": "5 個 ESP32 無障礙專案，讓行動受限的家庭成員生活更便利",
+    "slug": "5-esp32-accessibility-projects-that-make-life-easier-for-a-family-member-with-li-zh-eb84d9ff",
+    "lang": "zh-TW",
+    "summary": "本文介紹了五個以 ESP32 為核心的自製專案，作為行動受限者的輔助科技，涵蓋自動門開關、語音控制照明、智慧輪椅控制、感測器警示以及客製化升降系統，旨在提升居家生活的自主性。",
+    "category": "assistive-tech",
+    "tags": [
+      "ESP32",
+      "IoT",
+      "mobility",
+      "assistive technology",
+      "DIY"
+    ],
+    "sourceName": "XDA",
+    "sourceUrl": "https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member",
+    "relatedSources": [
+      {
+        "name": "XDA",
+        "url": "https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-eb84d9ff",
+    "status": "published",
+    "translationOf": "5-esp32-accessibility-projects-that-make-life-easier-for-a-family-member-with-li-eb84d9ff",
+    "publishedAt": "2026-12-30T16:00:22.000Z",
+    "fetchedAt": "2026-12-30T22:46:54.083Z",
+    "body": "本文介紹了五個以 ESP32 為核心的自製專案，作為行動受限者的輔助科技，涵蓋自動門開關、語音控制照明、智慧輪椅控制、感測器警示以及客製化升降系統，旨在提升居家生活的自主性。\n\n原文來源： [XDA](https://www.xda-developers.com/esp32-make-home-accessible-limited-mobility-family-member)"
+  },
+  {
+    "title": "卡斯珀聚焦無障礙：六大設施檢視",
+    "slug": "casper-is-taking-a-closer-look-at-accessibility-these-six-facilities-are-in-focu-zh-f036116e",
+    "lang": "zh-TW",
+    "summary": "卡斯珀市正檢視六處公共設施的無障礙情況，評估是否符合殘障標準，並規劃改善措施以提升殘障人士的使用體驗。",
+    "category": "physical-design",
+    "tags": [
+      "Casper",
+      "accessibility audit",
+      "public facilities",
+      "ADA",
+      "physical design"
+    ],
+    "sourceName": "Casper Star-Tribune",
+    "sourceUrl": "https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html",
+    "relatedSources": [
+      {
+        "name": "Casper Star-Tribune",
+        "url": "https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-f036116e",
+    "status": "published",
+    "translationOf": "casper-is-taking-a-closer-look-at-accessibility-these-six-facilities-are-in-focu-f036116e",
+    "publishedAt": "2026-12-30T17:15:00.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.375Z",
+    "body": "卡斯珀市正檢視六處公共設施的無障礙情況，評估是否符合殘障標準，並規劃改善措施以提升殘障人士的使用體驗。\n\n原文來源： [Casper Star-Tribune](https://trib.com/news/local/government-politics/article_a866b8e3-a63f-4b88-8ee6-94679d14a455.html)"
+  },
+  {
+    "title": "2026 年資料破解網路無障礙訴訟六大迷思",
+    "slug": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-zh-6e4b6db8",
+    "lang": "zh-TW",
+    "summary": "本文以 2026 年的資料破解關於網路無障礙訴訟的六大常見迷思，說明網站擁有者與開發者面臨的法律風險與誤解。",
+    "category": "digital-a11y",
+    "tags": [
+      "web accessibility",
+      "lawsuits",
+      "myths",
+      "legal risk",
+      "2026 data"
+    ],
+    "sourceName": "The Daily Progress",
+    "sourceUrl": "https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html",
+    "relatedSources": [
+      {
+        "name": "The Daily Progress",
+        "url": "https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-6e4b6db8",
+    "status": "published",
+    "translationOf": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-6e4b6db8",
+    "publishedAt": "2026-12-30T15:19:46.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.428Z",
+    "body": "本文以 2026 年的資料破解關於網路無障礙訴訟的六大常見迷思，說明網站擁有者與開發者面臨的法律風險與誤解。\n\n原文來源： [The Daily Progress](https://dailyprogress.com/news/nation-world/business/article_013b1a31-4bf4-509f-8325-5a6d3787f7ed.html)"
+  },
+  {
+    "title": "2026 年資料破解網路無障礙訴訟六大迷思",
+    "slug": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-zh-f051a7df",
+    "lang": "zh-TW",
+    "summary": "本文檢視並駁斥六項關於網路無障礙訴訟的常見迷思，利用 2026 年資料說明企業實際的法律義務與風險。",
+    "category": "digital-a11y",
+    "tags": [
+      "web accessibility",
+      "lawsuits",
+      "myths",
+      "legal compliance",
+      "2026 data"
+    ],
+    "sourceName": "Press of Atlantic City",
+    "sourceUrl": "https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html",
+    "relatedSources": [
+      {
+        "name": "Press of Atlantic City",
+        "url": "https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html"
+      }
+    ],
+    "sourceCountry": "US",
+    "queryRegion": "US",
+    "region": "US",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=accessibility&hl=en-US&gl=US&ceid=US%3Aen",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-f051a7df",
+    "status": "published",
+    "translationOf": "6-myths-about-web-accessibility-lawsuits-debunked-by-2026-data-f051a7df",
+    "publishedAt": "2026-12-30T14:53:50.000Z",
+    "fetchedAt": "2026-12-30T22:47:47.484Z",
+    "body": "本文檢視並駁斥六項關於網路無障礙訴訟的常見迷思，利用 2026 年資料說明企業實際的法律義務與風險。\n\n原文來源： [Press of Atlantic City](https://pressofatlanticcity.com/news/nation-world/business/article_cea27028-b730-5db6-929c-1684b64db57f.html)"
+  },
+  {
+    "title": "雙溪落羽松秘境無障礙步道",
+    "slug": "accessible-trail-at-shuangxi-bald-cypress-wetland-zh-cac46170",
+    "lang": "zh-TW",
+    "summary": "報導雙溪落羽松濕地新設無障礙步道，讓行動不便者能親近濕地與賞火車。",
+    "category": "physical-design",
+    "tags": [
+      "accessible trail",
+      "wetland",
+      "Taiwan",
+      "mobility",
+      "nature"
+    ],
+    "sourceName": "蕃新聞",
+    "sourceUrl": "https://n.yam.com/Article/20261230869960",
+    "relatedSources": [
+      {
+        "name": "蕃新聞",
+        "url": "https://n.yam.com/Article/20261230869960"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "rss",
+    "ingestSource": "https://news.google.com/rss/search?q=%E7%84%A1%E9%9A%9C%E7%A4%99&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+    "ingestProvider": "news.google.com",
+    "clusterId": "cluster-cac46170",
+    "status": "published",
+    "translationOf": "accessible-trail-at-shuangxi-bald-cypress-wetland-cac46170",
+    "publishedAt": "2026-12-30T05:54:47.000Z",
+    "fetchedAt": "2026-12-30T22:48:49.860Z",
+    "body": "報導雙溪落羽松濕地新設無障礙步道，讓行動不便者能親近濕地與賞火車。\n\n原文來源： [蕃新聞](https://n.yam.com/Article/20261230869960)"
+  },
+  {
+    "title": "屏東來義鄉南和衛生室重建動土　預計2027年底完工",
+    "slug": "reconstruction-of-nanhe-health-clinic-in-laiyi-township-pingtung-begins-planned--zh-cce90b5c",
+    "lang": "zh-TW",
+    "summary": "屏東縣政府重建來義鄉南和衛生室，將導入無障礙設計，預計於2027年底完工，期間以來義鄉公所空間作為臨時服務據點。",
+    "category": "physical-design",
+    "tags": [
+      "Pingtung",
+      "health clinic",
+      "universal design",
+      "barrier-free",
+      "construction"
+    ],
+    "sourceName": "Yahoo Entertainment",
+    "sourceUrl": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695",
+    "relatedSources": [
+      {
+        "name": "Yahoo Entertainment",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695"
+      }
+    ],
+    "sourceCountry": "TW",
+    "queryRegion": "TW",
+    "region": "TW",
+    "ingestType": "newsapi",
+    "ingestSource": "newsapi.org",
+    "ingestProvider": "newsapi.org",
+    "clusterId": "cluster-cce90b5c",
+    "status": "published",
+    "translationOf": "reconstruction-of-nanhe-health-clinic-in-laiyi-township-pingtung-begins-planned--cce90b5c",
+    "publishedAt": "2026-12-28T23:11:40.000Z",
+    "fetchedAt": "2026-12-30T22:51:58.614Z",
+    "body": "屏東縣政府重建來義鄉南和衛生室，將導入無障礙設計，預計於2027年底完工，期間以來義鄉公所空間作為臨時服務據點。\n\n原文來源： [Yahoo Entertainment](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70eda822-7337-4015-996f-512404209695)"
   }
 ]
