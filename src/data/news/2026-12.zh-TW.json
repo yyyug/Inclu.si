@@ -50154,5 +50154,40 @@
     "publishedAt": "2026-12-31T16:00:00.000Z",
     "fetchedAt": "2027-01-02T15:21:07.736Z",
     "body": "報導指出 KISED 在 CES 2027 展示以人為本的數位創新，將無障礙作為建立數位信任與包容性技術體驗的核心。\n\n原文來源： [The Napa Valley Register](https://napavalleyregister.com/online_features/press_releases/from-accessibility-to-digital-trust-kised-showcases-human-centric-digital-innovation-at-ces-2027/article_59290f35-c536-5ee8-8c4a-1a416b204831.html)"
+  },
+  {
+    "title": "Ofcom 為 Netflix、Prime Video 與 Disney+ 設定音訊描述規範",
+    "slug": "ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney-zh-364149d8",
+    "lang": "zh-TW",
+    "summary": "英國監管機構 Ofcom 公布新規範，要求主要串流平台自 2027 年 12 月起提供音訊描述、字幕與手語服務。",
+    "category": "laws-rights",
+    "tags": [
+      "audio description",
+      "subtitles",
+      "sign language",
+      "streaming",
+      "UK",
+      "Ofcom"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-364149d8",
+    "status": "published",
+    "translationOf": "ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney-364149d8",
+    "publishedAt": "2026-12-29T09:00:37.000Z",
+    "fetchedAt": "2027-01-02T15:30:39.956Z",
+    "body": "英國監管機構 Ofcom 公布新規範，要求主要串流平台自 2027 年 12 月起提供音訊描述、字幕與手語服務。\n\n原文來源： [doubletaponair.com](https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney)"
   }
 ]

@@ -50154,5 +50154,40 @@
     "publishedAt": "2026-12-31T16:00:00.000Z",
     "fetchedAt": "2027-01-02T15:21:07.736Z",
     "body": "The article reports that KISED presented human‑centric digital innovation at CES 2027, emphasizing accessibility as a foundation for digital trust and inclusive technology experiences.\n\nRead more from the original source: [The Napa Valley Register](https://napavalleyregister.com/online_features/press_releases/from-accessibility-to-digital-trust-kised-showcases-human-centric-digital-innovation-at-ces-2027/article_59290f35-c536-5ee8-8c4a-1a416b204831.html)"
+  },
+  {
+    "title": "Ofcom sets audio description rules for Netflix, Prime Video and Disney+",
+    "slug": "ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney-364149d8",
+    "lang": "en",
+    "summary": "The UK regulator Ofcom announced new codes requiring major streaming platforms to provide audio description, subtitles and sign language from December 2027.",
+    "category": "laws-rights",
+    "tags": [
+      "audio description",
+      "subtitles",
+      "sign language",
+      "streaming",
+      "UK",
+      "Ofcom"
+    ],
+    "sourceName": "doubletaponair.com",
+    "sourceUrl": "https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney",
+    "relatedSources": [
+      {
+        "name": "doubletaponair.com",
+        "url": "https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney"
+      }
+    ],
+    "sourceCountry": null,
+    "queryRegion": null,
+    "region": null,
+    "ingestType": "rss",
+    "ingestSource": "https://doubletaponair.com/feed",
+    "ingestProvider": "doubletaponair.com",
+    "clusterId": "cluster-364149d8",
+    "status": "published",
+    "translationOf": "ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney-zh-364149d8",
+    "publishedAt": "2026-12-29T09:00:37.000Z",
+    "fetchedAt": "2027-01-02T15:30:39.956Z",
+    "body": "The UK regulator Ofcom announced new codes requiring major streaming platforms to provide audio description, subtitles and sign language from December 2027.\n\nRead more from the original source: [doubletaponair.com](https://doubletaponair.com/ofcom-sets-audio-description-rules-for-netflix-prime-video-and-disney)"
   }
 ]
